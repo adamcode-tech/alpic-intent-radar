@@ -1,5 +1,7 @@
 # Alpic Intent Radar
 
+**Start here: `python3 run_all.py`** runs the whole workflow and writes `output/crm_import.csv`, the file that feeds the CRM (Attio CSV import, or one POST per row to a Clay table). `--fast` reuses cached API answers.
+
 Finds the B2B SaaS and DevTool teams who are investing in **agent readiness this month**: they are shipping something meant for AI agents, but nothing in their repo shows they measure whether agents actually succeed with it. That gap is what Alpic sells (Agent Readiness: scanner, agent testing, MCP Cloud analytics, Build Studio).
 
 ## The thesis: the best intent signal lives in public repos, not in intent-data vendors

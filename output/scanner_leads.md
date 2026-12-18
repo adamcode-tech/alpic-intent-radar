@@ -1,4 +1,4 @@
-# Signal D: sites being tested on Alpic's scanner (2026-12-17)
+# Signal D: sites being tested on Alpic's scanner (2026-12-18)
 
 | # | Company | Person (role) | Contact | Signal | Last scan |
 |---|---|---|---|---|---|
