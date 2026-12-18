@@ -1,0 +1,38 @@
+# Runs the radar every weekday morning and commits the fresh lead files.
+# Secrets: GITHUB_TOKEN is provided by Actions (raises the GitHub API rate limit).
+# Next step in production: POST output/final_leads.csv rows to a Clay table webhook (CLAY_WEBHOOK_URL).
+name: daily-radar
+on:
+  schedule:
+    - cron: "17 6 * * 1-5"   # 07:17 Paris time in winter
+  workflow_dispatch: {}
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Signal A - B2B SaaS / DevTool repos
+        run: python3 run.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Signal B - Skybridge users
+        run: python3 run_skybridge.py --refresh --top 10
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Signal D - scanner leaderboard
+        run: python3 run_scanner.py --refresh
+      - name: Merge
+        run: python3 final/build_final.py
+      - name: Commit results
+        run: |
+          git config user.name "radar-bot"
+          git config user.email "radar-bot@users.noreply.github.com"
+          git add output data
+          git commit -m "radar: $(date -u +%F)" || echo "nothing new"
+          git push

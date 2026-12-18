@@ -1,0 +1,7 @@
+{
+ "domain": "fram.fr",
+ "pages": {
+  "https://www.fram.fr/": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"url\":\"https://www.fram.fr\",\"name\":\"Fram\",\"telephone\":\"01 42 28 33 33\",\"sameAs\":[\"https://fr-fr.facebook.com/VoyagesFram/\",\"https://www.instagram.com/fram_voyages/\",\"https://x.com/LesVoyagesFram\"]}</script>\n<a href=\"https://x.com/LesVoyagesFram\"></a>\n<a href=\"/information/#contact\">Contact</a>\n<a href=\"/qui-sommes-nous/\">Qui sommes nous ?</a>\n<a href=\"/information/#mentions-legales\">Mentions légales</a>\nLe traitement des ventes du site Internet Fram est assuré par Karavel, 17 rue de l’Echiquier 75010 Paris - SAS au capital de 86.506.179 euros - RCS Paris B 532 321 916 - Immatriculation n°IM075140042 auprès d’ATOUT France",
+  "https://www.fram.fr/information/": "La demande de remboursement devra être adressée dans les 48 heures suivant votre demande de réservation, par courrier électronique à meilleurprix@karavel.com\nLe traitement des ventes du site Internet Fram est assuré par Karavel, 17 rue de l’Echiquier 75010 Paris - SAS au capital de 86.506.179 euros - RCS Paris B 532 321 916"
+ }
+}

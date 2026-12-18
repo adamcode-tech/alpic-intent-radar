@@ -1,0 +1,7 @@
+{
+ "domain": "wecasa.fr",
+ "pages": {
+  "https://www.wecasa.fr/": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"name\":\"Wecasa\",\"url\":\"https://www.wecasa.fr/\",\"sameAs\":[\"https://x.com/Wecasa_fr\",\"https://www.linkedin.com/company/wecasa-sas/\"],\"contactPoint\":{\"@type\":\"ContactPoint\",\"telephone\":\"+33974594080\",\"contactType\":\"Customer service\"}}</script>\n<a href=\"/page/contact\">Nous contacter</a>\n<a href=\"/page/mentions-legales\">Mentions légales</a>",
+  "https://www.wecasa.fr/page/mentions-legales": "Le site https://www.wecasa.fr/ est édité par la société WECASA, société par actions simplifiée de droit français au capital social de 48 827,80 euros, immatriculée au RCS de Paris sous le numéro 822 686 788 - Numéro de TVA intracommunautaire : FR39822686788 - et dont le siège social se situe 46-48, rue René Clair 75018 Paris.\nLe directeur de la publication est Monsieur Antoine Chatelain. Le site est hébergé par la société SCALEWAY SAS."
+ }
+}

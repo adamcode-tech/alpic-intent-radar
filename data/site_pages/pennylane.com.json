@@ -1,0 +1,8 @@
+{
+ "domain": "pennylane.com",
+ "pages": {
+  "https://www.pennylane.com/fr": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"name\":\"Pennylane\",\"url\":\"https://pennylane.com/fr/\",\"foundingDate\":\"Janvier 2020\",\"address\":{\"@type\":\"PostalAddress\",\"addressLocality\":\"Paris\",\"addressCountry\":\"France\"},\"founders\":{\"@type\":\"Person\",\"name\":\"Arthur Waller\"},\"sameAs\":[\"https://twitter.com/Pennylane_tech\",\"https://www.linkedin.com/company/pennylaneaccounting/\"]}</script>\n<a href=\"https://www.linkedin.com/company/pennylaneaccounting\">footer.socials.linkedin</a>\n<a href=\"/fr/contact\">Contactez-nous !</a>\n<a href=\"/fr/legal/mentions-legales\">Mentions légales</a>",
+  "https://start.pennylane.com/contact-expert-comptable": "<a href=\"mailto:website@pennylane.com\">website@pennylane.com</a>",
+  "https://www.pennylane.com/fr/legal/mentions-legales": "<a href=\"mailto:contact@pennylane.com\">contact@pennylane.com</a>"
+ }
+}

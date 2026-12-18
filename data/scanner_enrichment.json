@@ -1,0 +1,12 @@
+{
+ "_note": "Lusha results for the people named on each site (contacts_search) and the account's decision maker (buying-group search, persona decision_maker). HR/ops picks are dropped. In production: scanner_radar/enrich.py calls Lusha directly.",
+ "homeexchange.com": {"site_person_check": "Emmanuel Arnaud (publication director): not found in Lusha",
+                      "buyer": {"name": "Thévi De Coninck", "role": "Head of Brand", "email": "thevi@homeexchange.com", "linkedin": "https://www.linkedin.com/in/th%C3%A9vi-de-coninck-49b18022"}},
+ "wecasa.fr":        {"site_person_check": "Antoine Chatelain confirmed: CEO & co-founder (Lusha); email only via a paid third-party waterfall, not revealed",
+                      "site_person_linkedin": "https://www.linkedin.com/in/antoinechatelain",
+                      "buyer": {"name": "Amandine Tonnet", "role": "VP Growth Marketing", "email": "", "linkedin": "https://www.linkedin.com/in/amandineperot"}},
+ "pennylane.com":    {"site_person_check": "Arthur Waller (founder, from JSON-LD): not found in Lusha; Lusha's decision maker was HR, dropped",
+                      "buyer": {}},
+ "fram.fr":          {"site_person_check": "No person on the site; sales run by Karavel SAS",
+                      "buyer": {"name": "Cyrille Fradin", "role": "CEO, Groupe Fram", "email": "cfradin@fram.fr", "linkedin": "https://www.linkedin.com/in/cyrille-fradin-22076a2"}}
+}

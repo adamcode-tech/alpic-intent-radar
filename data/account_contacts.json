@@ -1,0 +1,212 @@
+{
+ "_note": "Champion = person closest to the signal. Buyer = decision maker found with Lusha (buying-group search). Emails: Lusha work emails (A+). 'restricted' = Lusha withholds the contact for compliance: use LinkedIn only.",
+ "Kestra": {
+  "segment": "DevTool (orchestration)",
+  "champion": {
+   "name": "François Delbrayelle",
+   "role": "Lead Software Engineer",
+   "email": "fdelbrayelle@kestra.io",
+   "linkedin": "https://www.linkedin.com/in/fran%C3%A7ois-delbrayelle-35459b15"
+  },
+  "buyer": {
+   "name": "Emmanuel Darras",
+   "role": "CEO & co-founder",
+   "email": "edarras@kestra.io",
+   "linkedin": "https://www.linkedin.com/in/emmanuel-darras"
+  }
+ },
+ "Neon": {
+  "segment": "DevTool (Postgres)",
+  "champion": {
+   "name": "Andre Landgraf",
+   "role": "Owner of mcp-server-neon (GitHub)",
+   "email": "",
+   "linkedin": "",
+   "note": "restricted in Lusha"
+  },
+  "buyer": {}
+ },
+ "Mastra": {
+  "segment": "DevTool (agent framework)",
+  "champion": {
+   "name": "Lennart Jörgens",
+   "role": "Senior Software Engineer",
+   "email": "lennart@mastra.ai",
+   "linkedin": "https://www.linkedin.com/in/lennart-joergens"
+  },
+  "buyer": {
+   "name": "Jake Stone",
+   "role": "Founding General Manager",
+   "email": "",
+   "linkedin": "https://www.linkedin.com/in/jake-stone-8b6707159",
+   "note": "restricted in Lusha"
+  }
+ },
+ "Twenty": {
+  "segment": "B2B SaaS (CRM)",
+  "champion": {
+   "name": "Félix Malfait",
+   "role": "Co-founder & CEO",
+   "email": "",
+   "linkedin": "",
+   "x": "https://x.com/FelixMalfait"
+  },
+  "buyer": {
+   "name": "Thomas Des Francs",
+   "role": "Co-founder & CPO",
+   "email": "",
+   "linkedin": "https://www.linkedin.com/in/tdesfrancs"
+  }
+ },
+ "Apify": {
+  "segment": "DevTool (web data)",
+  "champion": {
+   "name": "Jan Čurn",
+   "role": "Founder & CEO",
+   "email": "",
+   "linkedin": "https://www.linkedin.com/in/jancurn"
+  },
+  "buyer": {}
+ },
+ "Novu": {
+  "segment": "DevTool (notifications)",
+  "champion": {
+   "name": "Victor Yakubu",
+   "role": "Senior Technical Writer",
+   "email": "victor_yakubu@novu.co",
+   "linkedin": "https://www.linkedin.com/in/victor-yakubu-652a0588"
+  },
+  "buyer": {}
+ },
+ "Lightdash": {
+  "segment": "B2B SaaS (BI)",
+  "champion": {
+   "name": "Tori Whaley",
+   "role": "Product (GitHub)",
+   "email": "",
+   "linkedin": "",
+   "note": "not found in Lusha"
+  },
+  "buyer": {
+   "name": "Hamzah Chaudhary",
+   "role": "Co-founder & CEO",
+   "email": "",
+   "linkedin": "https://www.linkedin.com/in/hamzahc",
+   "note": "restricted in Lusha"
+  }
+ },
+ "Tyk": {
+  "segment": "DevTool (API management)",
+  "champion": {
+   "name": "Martin Buhr",
+   "role": "Founder & CEO",
+   "email": "",
+   "linkedin": "",
+   "note": "restricted in Lusha"
+  },
+  "buyer": {}
+ },
+ "Langfuse": {
+  "segment": "DevTool (LLM observability)",
+  "champion": {
+   "name": "Hassieb Pakzad",
+   "role": "Founding Software Engineer",
+   "email": "hassieb@langfuse.com",
+   "linkedin": "https://www.linkedin.com/in/hassieb-pakzad-4a57a812a"
+  },
+  "buyer": {
+   "name": "Marc Klingen",
+   "role": "CEO & co-founder",
+   "email": "marc@langfuse.com",
+   "linkedin": "https://www.linkedin.com/in/marcklingen"
+  }
+ },
+ "Redis": {
+  "segment": "DevTool (database)",
+  "champion": {
+   "name": "Vishal Bala",
+   "role": "Senior Applied AI Engineer",
+   "email": "vishal.bala@redis.com",
+   "linkedin": "https://www.linkedin.com/in/vishalbala"
+  },
+  "buyer": {}
+ },
+ "Cube": {
+  "segment": "B2B SaaS (semantic layer)",
+  "champion": {
+   "name": "Igor Lukanin",
+   "role": "Head of Product",
+   "email": "igor@cube.dev",
+   "linkedin": "https://www.linkedin.com/in/igor-lukanin-7a553862"
+  },
+  "buyer": {
+   "name": "Artyom Keydunov",
+   "role": "Co-founder & CEO",
+   "email": "",
+   "linkedin": "https://www.linkedin.com/in/keydunov",
+   "note": "restricted in Lusha"
+  }
+ },
+ "Upstash": {
+  "segment": "DevTool (serverless data, Context7)",
+  "champion": {
+   "name": "Fahreddin Özcan",
+   "role": "Software Engineer (Context7)",
+   "email": "fahreddin@upstash.com",
+   "linkedin": "https://www.linkedin.com/in/fahreddin-ozcan"
+  },
+  "buyer": {}
+ },
+ "Vercel": {
+  "segment": "DevTool (platform)",
+  "champion": {
+   "name": "Ben Sabic",
+   "role": "External contributor (Lusha: fractional CTO at 224 Industries, not a Vercel employee)",
+   "email": "",
+   "linkedin": "https://www.linkedin.com/in/bensabic"
+  },
+  "buyer": {},
+  "demote": true
+ },
+ "Tessl": {
+  "segment": "DevTool (spec-driven AI dev)",
+  "champion": {
+   "name": "Baptiste Fernandez",
+   "role": "Developer relations",
+   "email": "baptiste@tessl.io",
+   "linkedin": "https://www.linkedin.com/in/baptiste-fernandez-0a958630"
+  },
+  "buyer": {}
+ },
+ "Yavio": {
+  "segment": "DevTool (analytics for MCP/ChatGPT apps)",
+  "champion": {
+   "name": "Marcel-Felix Krause",
+   "role": "Co-founder & CEO",
+   "email": "marcel@yavio.ai",
+   "linkedin": "https://www.linkedin.com/in/marcel-felix-krause-a67042237"
+  },
+  "buyer": {}
+ },
+ "Firecrawl": {
+  "segment": "DevTool (web data for agents)",
+  "champion": {
+   "name": "@hiba-firecrawl",
+   "role": "Docs (GitHub)",
+   "email": "",
+   "linkedin": "https://github.com/hiba-firecrawl"
+  },
+  "buyer": {}
+ },
+ "Fly.io": {
+  "segment": "DevTool (cloud platform)",
+  "champion": {
+   "name": "Jon Phenow (@jphenow)",
+   "role": "Engineer (GitHub)",
+   "email": "",
+   "linkedin": "https://github.com/jphenow",
+   "note": "restricted in Lusha"
+  },
+  "buyer": {}
+ }
+}

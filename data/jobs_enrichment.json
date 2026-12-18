@@ -1,0 +1,6 @@
+{
+ "_note": "Lusha buying-group search returned the wrong people for this signal (Cegid: VP digital marketing; ASI: HR director; Digital Spine: company not found). For job signals, target by title instead: see TARGET_TITLES in jobs_radar/classify.py.",
+ "CEGID": {"name": "", "role": "to find: Head of AI & Data / Agentic lead, Cegid Retail One", "email": "", "linkedin": ""},
+ "Digital Spine": {"name": "", "role": "to find: founder / CTO (company not in Lusha)", "email": "", "linkedin": ""},
+ "ASI FR": {"name": "", "role": "to find: head of the AI / data practice (partnership)", "email": "", "linkedin": ""}
+}

@@ -1,0 +1,69 @@
+{
+ "MarwanMashra": {
+  "name": "Marwan Mashra",
+  "role": "Founding Lead AI Engineer",
+  "linkedin": "https://www.linkedin.com/in/marwan-mashra-824869152",
+  "contact": "work email (Lusha, A+)",
+  "source": "Lusha + mashra.dev",
+  "company": "Lucis (YC P25)",
+  "work_email": "marwan@lucis.life"
+ },
+ "marselsel": {
+  "company": "Yavio (yavio.ai)",
+  "contact": "work email (Lusha, A+)",
+  "source": "Lusha + GitHub profile",
+  "name": "Marcel-Felix Krause",
+  "role": "Co-founder & CEO",
+  "linkedin": "https://www.linkedin.com/in/marcel-felix-krause-a67042237",
+  "work_email": "marcel@yavio.ai"
+ },
+ "catlan": {
+  "company": "Letter Opener GmbH (winmail.help, Austria)",
+  "contact": "winmail.help/support or LinkedIn",
+  "source": "winmail.help"
+ },
+ "benorama": {
+  "company": "Globetrotters.ai (founder); ex-CTO & co-founder Agorapulse",
+  "role": "Founder / ex-CTO",
+  "x": "https://x.com/benorama",
+  "contact": "X @benorama",
+  "source": "Lusha + GitHub profile",
+  "linkedin": "https://www.linkedin.com/in/benorama"
+ },
+ "akremziani": {
+  "role": "Applied AI / forward deployed engineer, creator of Onzaris (ChatGPT app)",
+  "company": "Onzaris",
+  "linkedin": "https://www.linkedin.com/in/akrem-ziani-678093408",
+  "work_email": "akrem@akremziani.com",
+  "contact": "email published on akremziani.com",
+  "source": "akremziani.com"
+ },
+ "fernandezbaptiste": {
+  "name": "Baptiste Fernandez",
+  "role": "Developer relations",
+  "contact": "work email (Lusha, A+) or X @FernandezBap",
+  "source": "Lusha + GitHub profile",
+  "company": "Tessl",
+  "linkedin": "https://www.linkedin.com/in/baptiste-fernandez-0a958630",
+  "work_email": "baptiste@tessl.io"
+ },
+ "volkan": {
+  "contact": "X @volkanaltan or volkanaltan.com",
+  "source": "GitHub profile"
+ },
+ "eric-burel": {
+  "role": "Co-founder, LBKE (agentic AI training and consulting)",
+  "company": "LBKE",
+  "linkedin": "https://www.linkedin.com/in/ericburel/",
+  "work_email": "eb@lebrun-burel.com",
+  "contact": "work email (Lusha, A+); company inbox contact@lbke.fr",
+  "source": "Lusha + lbke.fr"
+ },
+ "pldesch-chift": {
+  "company": "Lagma (co-founder, per Lusha; Chift link unverified)",
+  "contact": "LinkedIn (no email in Lusha)",
+  "source": "Lusha",
+  "role": "Co-founder",
+  "linkedin": "https://www.linkedin.com/in/pierre-lo%C3%AFc-de-schaetzen-7b7791211"
+ }
+}

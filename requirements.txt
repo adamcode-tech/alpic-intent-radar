@@ -1,0 +1,1 @@
+# stdlib only. Optional: a GitHub token (GITHUB_TOKEN) for 5,000 req/h and the /users + /orgs endpoints.

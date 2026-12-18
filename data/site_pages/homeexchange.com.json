@@ -1,0 +1,7 @@
+{
+ "domain": "homeexchange.com",
+ "pages": {
+  "https://www.homeexchange.com/": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://www.homeexchange.com/#organization\",\"name\":\"HomeExchange\",\"url\":\"https://www.homeexchange.com/\",\"foundingDate\":\"1992\",\"sameAs\":[\"https://www.linkedin.com/company/homeexchange-com/\",\"https://www.facebook.com/homeexchangecom/\"]}]}</script>\n<a href=\"/p/about-us\">About us</a>\n<a href=\"/contact-us-homeexchange\">Contact us</a>\n<a href=\"https://www.linkedin.com/company/homeexchange-com\"></a>\n<a href=\"/p/legal-notice\">Legal Notice</a>",
+  "https://www.homeexchange.com/p/legal-notice": "The platform www.homeexchange.com (the \"Platform\") is operated by the company TUKAZZA! SAS, a company registered with the Paris RCS under number 532 000 783, with a share capital of EUR 228,258, having its registered office located at 45 rue de Chabrol, 75010 Paris, France.\nPublication & Hosting\nDirector of the publication: Emmanuel Arnaud\nSite Host: AWS Amazon Web Services, Inc.\nE-mail : contact@homeexchange.com Phone number : + 33 7 59 51 05 86"
+ }
+}

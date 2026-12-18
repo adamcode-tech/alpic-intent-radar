@@ -1,0 +1,15 @@
+{
+ "_note": "GitHub orgs never turned into leads. competitor = hosts MCP servers itself (competes with Alpic Cloud); customer = already an Alpic customer.",
+ "vercel": "competitor",
+ "cloudflare": "competitor",
+ "superfly": "competitor",
+ "netlify": "competitor",
+ "mcp-use": "competitor",
+ "mintlify": "competitor",
+ "smithery-ai": "competitor",
+ "ArcadeAI": "competitor",
+ "MCPJam": "competitor",
+ "bitmovin": "customer",
+ "alpic-ai": "self",
+ "PrefectHQ": "competitor (FastMCP hosting)"
+}

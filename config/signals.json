@@ -1,0 +1,53 @@
+{
+  "window_days": 30,
+  "signals": [
+    {
+      "id": "agent_interface_shipped",
+      "label": "Team is shipping an agent interface (MCP server, llms.txt, AGENTS.md, agent skills, WebMCP)",
+      "type": "pr",
+      "query": "(\"MCP server\" OR \"llms.txt\" OR \"agent skills\" OR \"WebMCP\" OR \"MCP\")",
+      "must_match": "(?i)\\bmcp\\b(?!-\\d)|llms(-full)?\\.txt|agent[- ]skills?|skill\\.md|webmcp|server[- ]card|\\.well-known",
+      "internal_only": true,
+      "weight": 10,
+      "why_now": "They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it.",
+      "match_on": "title"
+    },
+    {
+      "id": "agent_docs_work",
+      "label": "Docs being rewritten for coding agents (markdown routes, agent instructions, 'for LLMs' pages)",
+      "type": "pr",
+      "query": "(\"coding agent\" OR \"coding agents\" OR \"for LLMs\" OR \"agent-friendly\" OR \"Claude Code\")",
+      "must_match": "(?i)(docs?|guide|quickstart|markdown|readme|tutorial).{0,60}(agents?\\b|llms?\\b|\\bai\\b|claude|cursor|codex)|(agents?\\b|llms?\\b|claude|cursor|codex).{0,60}(docs?|guide|quickstart|markdown|tutorial)",
+      "internal_only": true,
+      "weight": 8,
+      "why_now": "Docs are being rewritten for agents. Without evals, every docs change is a guess.",
+      "match_on": "title"
+    },
+    {
+      "id": "agent_failure_reported",
+      "label": "Users report that an AI agent fails with the product (wrong code, outdated API, hallucinated params)",
+      "type": "issue",
+      "query": "(\"Claude Code\" OR \"Cursor\" OR \"Copilot\" OR \"Codex\" OR \"AI agent\")",
+      "must_match": "(?i)((?-i:Cursor)|claude|copilot|codex|llms?\\b|ai agents?|coding agents?|gpt|gemini).{0,160}(hallucinat|wrong|outdated|deprecated|incorrect|fails?\\b|broken|doesn'?t work|invalid|confus|made up|non-?existent)|(hallucinat|outdated|deprecated|incorrect).{0,160}((?-i:Cursor)|claude|copilot|codex|llms?\\b|ai agents?|coding agents?)",
+      "internal_only": false,
+      "weight": 12,
+      "why_now": "A real agent failure is now public on their repo. That is the exact problem Alpic's agent testing reproduces at scale.",
+      "match_on": "title+body"
+    },
+    {
+      "id": "mcp_in_production_issues",
+      "label": "Their MCP server is live and users are filing bugs / requests against it",
+      "type": "issue",
+      "query": "MCP in:title",
+      "must_match": "(?i)\\bmcp\\b(?!-\\d)",
+      "internal_only": false,
+      "weight": 7,
+      "why_now": "Their MCP server has real users and real bugs. They need regression checks and analytics on it, not more guesses.",
+      "match_on": "title"
+    }
+  ],
+  "pain_regex_exclude": "(?i)dependabot|renovate|bump |chore\\(deps",
+  "bot_login_regex": "(?i)\\[bot\\]$|-bot$|^bot-|dependabot|renovate|github-actions",
+  "footer_regex": "(?im)^.*(generated with|co-authored-by|claude\\.com/claude-code|claude\\.ai/code|\ud83e\udd16|session_[a-z0-9]).*$",
+  "max_signals_per_family": 3
+}
