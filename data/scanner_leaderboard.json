@@ -2,13 +2,24 @@
  {
   "domain": "mercury.com",
   "name": "Mercury",
-  "scan_count": 18,
-  "last_scan": "2026-12-14",
+  "scan_count": 19,
+  "last_scan": "2026-12-17",
   "tier": "B",
-  "score": 71,
+  "score": 73,
   "sector": "finance-payments",
   "listing": "traffic",
-  "scan_id": "3d994126-6a16-452a-8b8b-13febe57d913"
+  "scan_id": "07c08aeb-67f2-4b75-af30-5ebf62edee03"
+ },
+ {
+  "domain": "att.com",
+  "name": "AT&T",
+  "scan_count": 7,
+  "last_scan": "2026-12-17",
+  "tier": "B",
+  "score": 70,
+  "sector": null,
+  "listing": "ranked-company",
+  "scan_id": "a569c1a9-1804-48c8-aa6f-028694d194e8"
  },
  {
   "domain": "apple.com",
@@ -44,26 +55,37 @@
   "scan_id": "61d44f23-c0ba-4545-9533-1fdcd1c9f64b"
  },
  {
-  "domain": "allbirds.com",
-  "name": "Allbirds",
-  "scan_count": 7,
-  "last_scan": "2026-12-15",
-  "tier": "C",
-  "score": 67,
-  "sector": "retail-ecommerce",
-  "listing": "traffic",
-  "scan_id": "a62c81c8-7385-4427-a570-63a97b93c8f3"
- },
- {
   "domain": "google.com",
   "name": "Google",
-  "scan_count": 8,
-  "last_scan": "2026-12-14",
+  "scan_count": 9,
+  "last_scan": "2026-12-18",
   "tier": "C",
-  "score": 65,
+  "score": 67,
   "sector": "consumer-apps",
   "listing": "traffic",
-  "scan_id": "0d5ed375-3c78-4a49-ae51-834a6828441e"
+  "scan_id": "91f2064f-2cc5-4f94-8f47-ad619dec28ec"
+ },
+ {
+  "domain": "allbirds.com",
+  "name": "Allbirds",
+  "scan_count": 9,
+  "last_scan": "2026-12-17",
+  "tier": "C",
+  "score": 66,
+  "sector": "retail-ecommerce",
+  "listing": "traffic",
+  "scan_id": "da760816-b8cd-4828-af8d-d8fdd6b370cb"
+ },
+ {
+  "domain": "adobe.com",
+  "name": "Adobe",
+  "scan_count": 11,
+  "last_scan": "2026-12-17",
+  "tier": "C",
+  "score": 65,
+  "sector": "work-collaboration",
+  "listing": "ranked-company",
+  "scan_id": "df3511d2-c1c9-4e93-ba70-d1484a2d853f"
  },
  {
   "domain": "apollo.io",
@@ -93,21 +115,10 @@
   "scan_count": 18,
   "last_scan": "2026-12-14",
   "tier": "C",
-  "score": 63,
+  "score": 62,
   "sector": "travel-hospitality",
   "listing": "traffic",
   "scan_id": "e22c4f00-b58d-4fc0-9ac4-d1741c75064b"
- },
- {
-  "domain": "brevo.com",
-  "name": "Brevo",
-  "scan_count": 7,
-  "last_scan": "2026-12-14",
-  "tier": "C",
-  "score": 63,
-  "sector": "sales-marketing",
-  "listing": "traffic",
-  "scan_id": "c8dc11a7-8d96-4cea-b553-4cdb56827711"
  },
  {
   "domain": "pennylane.com",
@@ -121,26 +132,26 @@
   "scan_id": "552e5db5-7e39-4866-98df-75cd29807127"
  },
  {
-  "domain": "adobe.com",
-  "name": "Adobe",
-  "scan_count": 8,
-  "last_scan": "2026-12-14",
-  "tier": "C",
-  "score": 58,
-  "sector": "work-collaboration",
-  "listing": "ranked-company",
-  "scan_id": "9474a72d-fef4-4c7e-86b8-7297f1a0c2d9"
- },
- {
   "domain": "wecasa.fr",
   "name": "Wecasa",
-  "scan_count": 9,
-  "last_scan": "2026-12-15",
+  "scan_count": 10,
+  "last_scan": "2026-12-21",
   "tier": "C",
-  "score": 57,
+  "score": 59,
   "sector": "property-construction",
   "listing": "traffic",
-  "scan_id": "76d53812-3170-403a-ab71-eea2b0ba53a7"
+  "scan_id": "fa70117a-6761-46d1-ac97-293d08521fb8"
+ },
+ {
+  "domain": "1stdibs.com",
+  "name": "1stDibs",
+  "scan_count": 7,
+  "last_scan": "2026-12-17",
+  "tier": "C",
+  "score": 56,
+  "sector": "retail-ecommerce",
+  "listing": "ranked-company",
+  "scan_id": "0353b3e2-14f5-489a-b065-b2dc7aa0dc08"
  },
  {
   "domain": "homeexchange.com",
@@ -154,15 +165,26 @@
   "scan_id": "2b56b984-39df-43d1-ac72-143588a8e384"
  },
  {
-  "domain": "turkishairlines.com",
-  "name": "",
-  "scan_count": 12,
-  "last_scan": "2026-12-15",
-  "tier": "E",
-  "score": 24,
-  "sector": "travel-hospitality",
+  "domain": "geico.com",
+  "name": "GEICO",
+  "scan_count": 4,
+  "last_scan": "2026-12-17",
+  "tier": "B",
+  "score": 79,
+  "sector": "finance-payments",
   "listing": "traffic",
-  "scan_id": "023c16ef-3669-465e-a748-100de656c56a"
+  "scan_id": "ca0ed96c-1e5f-4270-8e3c-49c5925f83b7"
+ },
+ {
+  "domain": "insurify.com",
+  "name": "Insurify",
+  "scan_count": 3,
+  "last_scan": "2026-12-17",
+  "tier": "B",
+  "score": 77,
+  "sector": "finance-payments",
+  "listing": "traffic",
+  "scan_id": "298f45e3-e46a-45d4-82bf-9582331b1e35"
  },
  {
   "domain": "circle.com",
@@ -196,17 +218,6 @@
   "sector": "finance-payments",
   "listing": "ranked-company",
   "scan_id": "0a2b8add-60d7-4773-9370-7bf226cf6b9c"
- },
- {
-  "domain": "abtc.com",
-  "name": "American Bitcoin",
-  "scan_count": 1,
-  "last_scan": "2026-12-16",
-  "tier": "B",
-  "score": 73,
-  "sector": "finance-payments",
-  "listing": "ranked-company",
-  "scan_id": "6da026f0-47fa-40e2-a6b8-92c5bf21bc00"
  },
  {
   "domain": "metamask.io",
@@ -253,17 +264,6 @@
   "scan_id": "8045a124-b55b-4fce-a987-448a1cc5d120"
  },
  {
-  "domain": "aercap.com",
-  "name": "AerCap Holdings N.V.",
-  "scan_count": 1,
-  "last_scan": "2026-12-15",
-  "tier": "C",
-  "score": 69,
-  "sector": "finance-payments",
-  "listing": "ranked-company",
-  "scan_id": "b25eeefd-08c4-4c4c-886e-f513308c97a8"
- },
- {
   "domain": "abacusgm.com",
   "name": "Abacus Global Management, Inc.",
   "scan_count": 1,
@@ -284,6 +284,17 @@
   "sector": "finance-payments",
   "listing": "traffic",
   "scan_id": "249257d4-44ee-4e9d-adf7-fdb4f52a28a9"
+ },
+ {
+  "domain": "lemonade.com",
+  "name": "Lemonade",
+  "scan_count": 3,
+  "last_scan": "2026-12-17",
+  "tier": "C",
+  "score": 66,
+  "sector": "finance-payments",
+  "listing": "ranked-company",
+  "scan_id": "7178f187-be17-4532-8d88-a950bdf5f9ab"
  },
  {
   "domain": "monzo.com",
@@ -319,15 +330,26 @@
   "scan_id": "1bec1787-f80d-4969-b91d-f6075bc851c8"
  },
  {
-  "domain": "acadian-inc.com",
-  "name": "Acadian Asset Management Inc.",
-  "scan_count": 1,
-  "last_scan": "2026-12-15",
+  "domain": "kkr.com",
+  "name": "KKR",
+  "scan_count": 2,
+  "last_scan": "2026-12-18",
   "tier": "C",
   "score": 65,
   "sector": "finance-payments",
   "listing": "ranked-company",
-  "scan_id": "9f70d69e-2fa7-4fab-982b-445d0746f081"
+  "scan_id": "53cbfebf-0b15-4fb0-bdc2-8b1e216a5a1c"
+ },
+ {
+  "domain": "gofundme.com",
+  "name": "GoFundMe",
+  "scan_count": 7,
+  "last_scan": "2026-12-18",
+  "tier": "C",
+  "score": 65,
+  "sector": "finance-payments",
+  "listing": "traffic",
+  "scan_id": "4c9ec5aa-13df-4ae2-8dc5-c50ecdc20c9c"
  },
  {
   "domain": "bluevine.com",
@@ -363,17 +385,6 @@
   "scan_id": "9a591f3d-a890-4d2e-a6d5-17a13fa74c83"
  },
  {
-  "domain": "aciworldwide.com",
-  "name": "ACI Worldwide",
-  "scan_count": 1,
-  "last_scan": "2026-12-15",
-  "tier": "C",
-  "score": 65,
-  "sector": "finance-payments",
-  "listing": "ranked-company",
-  "scan_id": "fbecf95e-5323-4169-8b5c-7fe63b154d9d"
- },
- {
   "domain": "acumatica.com",
   "name": "Acumatica",
   "scan_count": 3,
@@ -405,17 +416,6 @@
   "sector": "finance-payments",
   "listing": "ranked-company",
   "scan_id": "f73d2f49-f31e-4a60-a2e7-13fd33cd6dda"
- },
- {
-  "domain": "gofundme.com",
-  "name": "GoFundMe",
-  "scan_count": 4,
-  "last_scan": "2026-12-14",
-  "tier": "C",
-  "score": 64,
-  "sector": "finance-payments",
-  "listing": "traffic",
-  "scan_id": "abc0b1f6-aefe-4f11-84ba-2f601a424e25"
  },
  {
   "domain": "moderntreasury.com",
@@ -473,6 +473,17 @@
   "scan_id": "d8ea8200-c476-4829-b77a-bb759fcaf9d6"
  },
  {
+  "domain": "chargebee.com",
+  "name": "Chargebee",
+  "scan_count": 5,
+  "last_scan": "2026-12-18",
+  "tier": "C",
+  "score": 62,
+  "sector": "finance-payments",
+  "listing": "traffic",
+  "scan_id": "fb64bb28-30fe-42b1-92b6-d6363a547b70"
+ },
+ {
   "domain": "brex.com",
   "name": "Brex",
   "scan_count": 4,
@@ -482,6 +493,17 @@
   "sector": "finance-payments",
   "listing": "traffic",
   "scan_id": "cb4a8d5d-aa1d-4bfa-95b2-e9ab9e35cc7c"
+ },
+ {
+  "domain": "thezebra.com",
+  "name": "The Zebra",
+  "scan_count": 3,
+  "last_scan": "2026-12-18",
+  "tier": "C",
+  "score": 62,
+  "sector": "finance-payments",
+  "listing": "traffic",
+  "scan_id": "370e251a-996c-49a0-a9b2-ecfd2b02a6da"
  },
  {
   "domain": "bankofamerica.com",
@@ -559,6 +581,17 @@
   "sector": "finance-payments",
   "listing": "traffic",
   "scan_id": "cecbf697-eb1b-4b05-9bba-1f57def7eb49"
+ },
+ {
+  "domain": "groupama.fr",
+  "name": "Groupama",
+  "scan_count": 2,
+  "last_scan": "2026-12-21",
+  "tier": "C",
+  "score": 61,
+  "sector": "finance-payments",
+  "listing": "traffic",
+  "scan_id": "b44745c1-90f5-4749-8c0d-9259749d5893"
  },
  {
   "domain": "alpaca.markets",
@@ -694,7 +727,7 @@
  },
  {
   "domain": "cbl.gov.ly",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-14",
   "tier": "C",
@@ -742,25 +775,14 @@
   "scan_count": 4,
   "last_scan": "2026-12-14",
   "tier": "C",
-  "score": 53,
+  "score": 52,
   "sector": "finance-payments",
   "listing": "traffic",
   "scan_id": "173e43be-10b6-436c-a91d-a49476f406db"
  },
  {
-  "domain": "admiral.com",
-  "name": "Admiral",
-  "scan_count": 1,
-  "last_scan": "2026-12-15",
-  "tier": "C",
-  "score": 52,
-  "sector": "finance-payments",
-  "listing": "traffic",
-  "scan_id": "55a9b3c2-67d6-49a1-810d-ab14d30bc7eb"
- },
- {
   "domain": "rakuten-sec.co.jp",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-15",
   "tier": "C",
@@ -891,17 +913,6 @@
   "scan_id": "dc529863-c0bd-4140-93cd-146d7c926762"
  },
  {
-  "domain": "acresreit.com",
-  "name": "ACRES REIT",
-  "scan_count": 1,
-  "last_scan": "2026-12-16",
-  "tier": "D",
-  "score": 46,
-  "sector": "finance-payments",
-  "listing": "ranked-company",
-  "scan_id": "d3ab89e4-7d99-4f6b-9131-007288af998a"
- },
- {
   "domain": "gcash.com",
   "name": "GCash",
   "scan_count": 4,
@@ -957,17 +968,6 @@
   "scan_id": "0a63af67-1e11-4521-a175-ced2ca11278c"
  },
  {
-  "domain": "aegon.com",
-  "name": "Aegon Group Corporate Website | Aegon",
-  "scan_count": 1,
-  "last_scan": "2026-12-15",
-  "tier": "D",
-  "score": 38,
-  "sector": "finance-payments",
-  "listing": "ranked-company",
-  "scan_id": "e26be2f1-7db3-4e89-a6ca-d8a1808d3673"
- },
- {
   "domain": "rocketmoney.dev",
   "name": "Rocket Money",
   "scan_count": 4,
@@ -991,7 +991,7 @@
  },
  {
   "domain": "barclays.com",
-  "name": "",
+  "name": null,
   "scan_count": 2,
   "last_scan": "2026-12-15",
   "tier": "D",
@@ -1002,7 +1002,7 @@
  },
  {
   "domain": "555.co.il",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-15",
   "tier": "E",
@@ -1013,7 +1013,7 @@
  },
  {
   "domain": "53.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-15",
   "tier": "E",
@@ -1035,7 +1035,7 @@
  },
  {
   "domain": "alipay.com",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-14",
   "tier": "E",
@@ -1046,7 +1046,7 @@
  },
  {
   "domain": "schwab.com",
-  "name": "",
+  "name": null,
   "scan_count": 2,
   "last_scan": "2026-12-15",
   "tier": "E",
@@ -1057,7 +1057,7 @@
  },
  {
   "domain": "americanexpress.com",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-14",
   "tier": "E",
@@ -1091,13 +1091,24 @@
  {
   "domain": "adapthealth.com",
   "name": "AdaptHealth.com",
-  "scan_count": 1,
-  "last_scan": "2026-12-15",
+  "scan_count": 2,
+  "last_scan": "2026-12-17",
   "tier": "B",
-  "score": 77,
+  "score": 76,
   "sector": "health-life-sciences",
   "listing": "ranked-company",
-  "scan_id": "dea59efd-38b5-4f6e-83bc-7825ec85c000"
+  "scan_id": "aaa61fd0-93d6-436f-bcfd-3c85f39cb2b0"
+ },
+ {
+  "domain": "siga.com",
+  "name": "SIGA",
+  "scan_count": 2,
+  "last_scan": "2026-12-17",
+  "tier": "B",
+  "score": 75,
+  "sector": "health-life-sciences",
+  "listing": "ranked-company",
+  "scan_id": "c9f5181d-5573-4155-a1ef-7ec897fb8fe6"
  },
  {
   "domain": "sanofi.com",
@@ -1109,6 +1120,17 @@
   "sector": "health-life-sciences",
   "listing": "ranked-company",
   "scan_id": "a0bd3ce8-4a2f-4753-b016-a36ba6b2cddb"
+ },
+ {
+  "domain": "serinatx.com",
+  "name": "Serina Therapeutics",
+  "scan_count": 2,
+  "last_scan": "2026-12-17",
+  "tier": "B",
+  "score": 73,
+  "sector": "health-life-sciences",
+  "listing": "ranked-company",
+  "scan_id": "bd578862-d20e-468f-87bb-91ddf90a969b"
  },
  {
   "domain": "merck.com",
@@ -1131,17 +1153,6 @@
   "sector": "health-life-sciences",
   "listing": "ranked-company",
   "scan_id": "46c8207f-3eec-4d58-a524-00be60448535"
- },
- {
-  "domain": "anika.com",
-  "name": "Anika",
-  "scan_count": 1,
-  "last_scan": "2026-12-16",
-  "tier": "B",
-  "score": 70,
-  "sector": "health-life-sciences",
-  "listing": "ranked-company",
-  "scan_id": "a60a7dfb-eed9-4886-95f9-3224f6492860"
  },
  {
   "domain": "adarx.com",
@@ -1254,26 +1265,26 @@
   "scan_id": "269fdbc3-f9a6-4223-b164-5295f5945cce"
  },
  {
-  "domain": "annovisbio.com",
-  "name": "Annovis Bio, Inc.",
-  "scan_count": 1,
-  "last_scan": "2026-12-16",
+  "domain": "niagenbioscience.com",
+  "name": "Niagen Bioscience",
+  "scan_count": 4,
+  "last_scan": "2026-12-17",
   "tier": "C",
   "score": 66,
   "sector": "health-life-sciences",
   "listing": "ranked-company",
-  "scan_id": "aa463d6f-029d-4fb4-ade3-fb321d007a19"
+  "scan_id": "eb55f9d7-42ac-4f73-bb67-0ce03a7a3d69"
  },
  {
-  "domain": "an2therapeutics.com",
-  "name": "AN2 Therapeutics",
-  "scan_count": 1,
-  "last_scan": "2026-12-16",
+  "domain": "cytekbio.com",
+  "name": "Cytek Biosciences",
+  "scan_count": 3,
+  "last_scan": "2026-12-17",
   "tier": "C",
-  "score": 65,
+  "score": 66,
   "sector": "health-life-sciences",
   "listing": "ranked-company",
-  "scan_id": "9e7ef990-63d9-4c22-bd97-a52fea2a3ca8"
+  "scan_id": "d8ddef3c-08b2-49b7-9b54-dcb1270524aa"
  },
  {
   "domain": "elationhealth.com",
@@ -1519,7 +1530,7 @@
  },
  {
   "domain": "admabiologics.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-15",
   "tier": "C",
@@ -1563,7 +1574,7 @@
  },
  {
   "domain": "agrana.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-16",
   "tier": "C",
@@ -1571,17 +1582,6 @@
   "sector": "health-life-sciences",
   "listing": "ranked-company",
   "scan_id": "c228cc8d-dd2c-4069-8c3f-1941efdf89ce"
- },
- {
-  "domain": "anaptysbio.com",
-  "name": "Anaptys Royalty Co -",
-  "scan_count": 1,
-  "last_scan": "2026-12-15",
-  "tier": "C",
-  "score": 56,
-  "sector": "health-life-sciences",
-  "listing": "ranked-company",
-  "scan_id": "70a63211-cc51-4ad1-b23b-510779393b9c"
  },
  {
   "domain": "acrivon.com",
@@ -1639,6 +1639,17 @@
   "scan_id": "ae15670a-f942-49c3-8d58-cd6eae910fb9"
  },
  {
+  "domain": "enfamil.com",
+  "name": "Enfamil",
+  "scan_count": 4,
+  "last_scan": "2026-12-18",
+  "tier": "C",
+  "score": 55,
+  "sector": "health-life-sciences",
+  "listing": "traffic",
+  "scan_id": "f1c15c0e-b1f8-43a4-8b91-fbcf480e4acb"
+ },
+ {
   "domain": "lyrahealth.com",
   "name": "Lyra Health",
   "scan_count": 4,
@@ -1659,28 +1670,6 @@
   "sector": "health-life-sciences",
   "listing": "traffic",
   "scan_id": "dba1a9d8-ebf6-431d-b30f-c5878e45688a"
- },
- {
-  "domain": "anixa.com",
-  "name": "Anixa Biosciences",
-  "scan_count": 1,
-  "last_scan": "2026-12-16",
-  "tier": "C",
-  "score": 54,
-  "sector": "health-life-sciences",
-  "listing": "ranked-company",
-  "scan_id": "3f72a20b-7106-4c4d-8bee-6a18aab1d8c5"
- },
- {
-  "domain": "annexonbio.com",
-  "name": "Annexon Biosciences",
-  "scan_count": 1,
-  "last_scan": "2026-12-16",
-  "tier": "C",
-  "score": 54,
-  "sector": "health-life-sciences",
-  "listing": "ranked-company",
-  "scan_id": "836a3efe-012c-4d66-9362-6d0a09fdccfb"
  },
  {
   "domain": "abbott.com",
@@ -1717,7 +1706,7 @@
  },
  {
   "domain": "agomab.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-16",
   "tier": "C",
@@ -1749,17 +1738,6 @@
   "scan_id": "f6e6031f-e003-4e93-b095-3fa9e615e7ba"
  },
  {
-  "domain": "anavex.com",
-  "name": "",
-  "scan_count": 1,
-  "last_scan": "2026-12-16",
-  "tier": "C",
-  "score": 52,
-  "sector": "health-life-sciences",
-  "listing": "ranked-company",
-  "scan_id": "f6f13b4f-0855-4544-a585-cdb96fab137c"
- },
- {
   "domain": "ro.co",
   "name": "Ro",
   "scan_count": 4,
@@ -1783,7 +1761,7 @@
  },
  {
   "domain": "flatiron.com",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-14",
   "tier": "C",
@@ -1805,7 +1783,7 @@
  },
  {
   "domain": "accendrahealth.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-16",
   "tier": "C",
@@ -1816,7 +1794,7 @@
  },
  {
   "domain": "aligntech.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-15",
   "tier": "C",
@@ -1882,7 +1860,7 @@
  },
  {
   "domain": "american-vanguard.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-16",
   "tier": "D",
@@ -1914,6 +1892,17 @@
   "scan_id": "b1d29543-12fa-487d-ac78-cd84bc6f7445"
  },
  {
+  "domain": "organigram.ca",
+  "name": "Organigram Global",
+  "scan_count": 2,
+  "last_scan": "2026-12-17",
+  "tier": "D",
+  "score": 46,
+  "sector": "health-life-sciences",
+  "listing": "ranked-company",
+  "scan_id": "2e87b493-e862-443e-8eda-7a6fbb061805"
+ },
+ {
   "domain": "adicetbio.com",
   "name": "Adicet Bio",
   "scan_count": 1,
@@ -1937,7 +1926,7 @@
  },
  {
   "domain": "alumis.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-16",
   "tier": "D",
@@ -1958,6 +1947,17 @@
   "scan_id": "8c50ddba-687e-43ac-ab5a-50333c575262"
  },
  {
+  "domain": "neclife.com",
+  "name": "My Site",
+  "scan_count": 2,
+  "last_scan": "2026-12-17",
+  "tier": "D",
+  "score": 46,
+  "sector": "health-life-sciences",
+  "listing": "ranked-company",
+  "scan_id": "ad2cffb1-e152-4b9b-9bcd-7033e68d7d81"
+ },
+ {
   "domain": "doximity.com",
   "name": "Doximity API",
   "scan_count": 4,
@@ -1970,7 +1970,7 @@
  },
  {
   "domain": "alihealth.cn",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-15",
   "tier": "D",
@@ -2046,17 +2046,6 @@
   "scan_id": "915d537c-7019-44ef-8546-1c31c452797d"
  },
  {
-  "domain": "anipharmaceuticals.com",
-  "name": "ANI Pharmaceuticals",
-  "scan_count": 1,
-  "last_scan": "2026-12-15",
-  "tier": "D",
-  "score": 42,
-  "sector": "health-life-sciences",
-  "listing": "ranked-company",
-  "scan_id": "0d8312fd-f097-4310-b8e6-f3c890134401"
- },
- {
   "domain": "meditech.com",
   "name": "MEDITECH",
   "scan_count": 4,
@@ -2066,6 +2055,17 @@
   "sector": "health-life-sciences",
   "listing": "traffic",
   "scan_id": "9c382606-ff52-45cf-b81a-2a6c8253d922"
+ },
+ {
+  "domain": "retensionpharmaceuticals.com",
+  "name": "Retension Pharmaceuticals",
+  "scan_count": 3,
+  "last_scan": "2026-12-17",
+  "tier": "D",
+  "score": 41,
+  "sector": "health-life-sciences",
+  "listing": "ranked-company",
+  "scan_id": "d0f4f9f6-cb54-4fbd-bc4e-ee5d4396adae"
  },
  {
   "domain": "aarti-industries.com",
@@ -2113,7 +2113,7 @@
  },
  {
   "domain": "aclaristx.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-16",
   "tier": "D",
@@ -2135,7 +2135,7 @@
  },
  {
   "domain": "aftpharm.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-16",
   "tier": "D",
@@ -2168,7 +2168,7 @@
  },
  {
   "domain": "kinnser.net",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-14",
   "tier": "E",
@@ -2187,6 +2187,17 @@
   "sector": "hardware-devices",
   "listing": "ranked-company",
   "scan_id": "6fe27b43-94f1-48d8-94e9-4f2b7677565d"
+ },
+ {
+  "domain": "ondas.com",
+  "name": "Ondas inc.",
+  "scan_count": 2,
+  "last_scan": "2026-12-17",
+  "tier": "B",
+  "score": 76,
+  "sector": "hardware-devices",
+  "listing": "ranked-company",
+  "scan_id": "6fa563d1-0ffb-497d-91d4-1076952bf57f"
  },
  {
   "domain": "mediatek.com",
@@ -2231,6 +2242,17 @@
   "sector": "hardware-devices",
   "listing": "traffic",
   "scan_id": "2d952d34-c7bb-4c54-b3f6-3a3a296efa3f"
+ },
+ {
+  "domain": "vuzix.com",
+  "name": "Vuzix",
+  "scan_count": 3,
+  "last_scan": "2026-12-17",
+  "tier": "B",
+  "score": 71,
+  "sector": "hardware-devices",
+  "listing": "ranked-company",
+  "scan_id": "2d423158-dacf-4ffa-bf20-043b54f26376"
  },
  {
   "domain": "wyzecam.com",
@@ -2530,17 +2552,6 @@
   "scan_id": "3c47af24-1f2d-4c8e-b739-37ef2163fb65"
  },
  {
-  "domain": "applied-ad.com",
-  "name": "1ae79cc072.nxcli.io",
-  "scan_count": 1,
-  "last_scan": "2026-12-15",
-  "tier": "C",
-  "score": 61,
-  "sector": "hardware-devices",
-  "listing": "ranked-company",
-  "scan_id": "7f435bff-3cc3-4fd4-a119-b5cd671a73cc"
- },
- {
   "domain": "aisglass.com",
   "name": "AIS Glass",
   "scan_count": 1,
@@ -2728,17 +2739,6 @@
   "scan_id": "85118f19-359f-4947-b20d-58948c437a4a"
  },
  {
-  "domain": "aperam.com",
-  "name": "aperam",
-  "scan_count": 1,
-  "last_scan": "2026-12-15",
-  "tier": "C",
-  "score": 56,
-  "sector": "hardware-devices",
-  "listing": "ranked-company",
-  "scan_id": "d1cb90b6-dbef-4e06-a61d-9f5b2ff467a9"
- },
- {
   "domain": "opentrons.com",
   "name": "Opentrons.com",
   "scan_count": 4,
@@ -2751,7 +2751,7 @@
  },
  {
   "domain": "boeing.com",
-  "name": "",
+  "name": null,
   "scan_count": 2,
   "last_scan": "2026-12-15",
   "tier": "C",
@@ -2872,7 +2872,7 @@
  },
  {
   "domain": "yokogawa.com",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-15",
   "tier": "C",
@@ -3004,7 +3004,7 @@
  },
  {
   "domain": "amcx.ai",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-16",
   "tier": "D",
@@ -3012,17 +3012,6 @@
   "sector": "hardware-devices",
   "listing": "ranked-company",
   "scan_id": "6e23eb9a-1e17-4ba1-986e-04fb12c54993"
- },
- {
-  "domain": "aptiv.com",
-  "name": "Aptiv",
-  "scan_count": 1,
-  "last_scan": "2026-12-15",
-  "tier": "D",
-  "score": 46,
-  "sector": "hardware-devices",
-  "listing": "ranked-company",
-  "scan_id": "9e409a19-39cb-4e4e-88f6-36a4e17d0dfb"
  },
  {
   "domain": "mikrotik.com",
@@ -3070,7 +3059,7 @@
  },
  {
   "domain": "addtech.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-15",
   "tier": "D",
@@ -3081,7 +3070,7 @@
  },
  {
   "domain": "allegromicro.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-15",
   "tier": "D",
@@ -3089,6 +3078,17 @@
   "sector": "hardware-devices",
   "listing": "ranked-company",
   "scan_id": "5194afe1-5506-4a9f-a44b-11d2615704d0"
+ },
+ {
+  "domain": "yorkspacesystems.com",
+  "name": "York Space Systems",
+  "scan_count": 2,
+  "last_scan": "2026-12-17",
+  "tier": "D",
+  "score": 41,
+  "sector": "hardware-devices",
+  "listing": "ranked-company",
+  "scan_id": "39b98bfa-8a39-4fdc-a861-a0699001f702"
  },
  {
   "domain": "garmin.com",
@@ -3114,7 +3114,7 @@
  },
  {
   "domain": "agcocorp.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-15",
   "tier": "D",
@@ -3158,7 +3158,7 @@
  },
  {
   "domain": "acerinox.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-15",
   "tier": "D",
@@ -3235,7 +3235,7 @@
  },
  {
   "domain": "agfa.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-16",
   "tier": "E",
@@ -3246,7 +3246,7 @@
  },
  {
   "domain": "vivoglobal.com",
-  "name": "",
+  "name": null,
   "scan_count": 3,
   "last_scan": "2026-12-15",
   "tier": "E",
@@ -3257,7 +3257,7 @@
  },
  {
   "domain": "ezvizlife.com",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-14",
   "tier": "E",
@@ -3265,6 +3265,28 @@
   "sector": "hardware-devices",
   "listing": "traffic",
   "scan_id": "432bac2a-67ca-4bae-b811-8ac725ee6d3b"
+ },
+ {
+  "domain": "comstock.inc",
+  "name": "Comstock Inc.",
+  "scan_count": 2,
+  "last_scan": "2026-12-17",
+  "tier": "B",
+  "score": 80,
+  "sector": "energy-climate",
+  "listing": "ranked-company",
+  "scan_id": "3cc9f7e0-f759-4ef9-96f3-84388a8790e0"
+ },
+ {
+  "domain": "gwresources.com",
+  "name": "globalwater",
+  "scan_count": 2,
+  "last_scan": "2026-12-17",
+  "tier": "B",
+  "score": 74,
+  "sector": "energy-climate",
+  "listing": "ranked-company",
+  "scan_id": "04e72d44-9c13-40ca-b5c6-aea7b714b75d"
  },
  {
   "domain": "aris-mining.com",
@@ -3276,17 +3298,6 @@
   "sector": "energy-climate",
   "listing": "ranked-company",
   "scan_id": "549493ee-9b91-4cd6-bff1-699fe9cb197d"
- },
- {
-  "domain": "biolargo.com",
-  "name": "BioLargo",
-  "scan_count": 1,
-  "last_scan": "2026-12-16",
-  "tier": "B",
-  "score": 71,
-  "sector": "energy-climate",
-  "listing": "ranked-company",
-  "scan_id": "b5e58c68-6c9b-4b34-8409-75f41082464b"
  },
  {
   "domain": "anteromidstream.com",
@@ -3323,7 +3334,7 @@
  },
  {
   "domain": "banpu.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-15",
   "tier": "C",
@@ -3353,17 +3364,6 @@
   "sector": "energy-climate",
   "listing": "traffic",
   "scan_id": "3a9b45df-7ad1-42dd-be96-305e069b9d13"
- },
- {
-  "domain": "bypresidio.com",
-  "name": "Engineered by Presidio",
-  "scan_count": 1,
-  "last_scan": "2026-12-16",
-  "tier": "C",
-  "score": 67,
-  "sector": "energy-climate",
-  "listing": "ranked-company",
-  "scan_id": "264644ca-9b82-48e0-87cb-142af0980333"
  },
  {
   "domain": "374water.com",
@@ -3663,17 +3663,6 @@
   "scan_id": "404b0f5f-e389-42ad-9cda-60b026b0b91f"
  },
  {
-  "domain": "cactuswhd.com",
-  "name": "Cactus Wellhead™",
-  "scan_count": 1,
-  "last_scan": "2026-12-15",
-  "tier": "C",
-  "score": 57,
-  "sector": "energy-climate",
-  "listing": "ranked-company",
-  "scan_id": "dd59ea40-ca43-4f04-ab01-41ed1ad33884"
- },
- {
   "domain": "5eadvancedmaterials.com",
   "name": "5E Advanced Materials",
   "scan_count": 1,
@@ -3774,7 +3763,7 @@
  },
  {
   "domain": "enel.com",
-  "name": "",
+  "name": null,
   "scan_count": 2,
   "last_scan": "2026-12-15",
   "tier": "C",
@@ -3917,7 +3906,7 @@
  },
  {
   "domain": "albemarle.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-15",
   "tier": "C",
@@ -4016,7 +4005,7 @@
  },
  {
   "domain": "amereninvestors.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-15",
   "tier": "D",
@@ -4049,7 +4038,7 @@
  },
  {
   "domain": "avino.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-16",
   "tier": "D",
@@ -4060,7 +4049,7 @@
  },
  {
   "domain": "barrick.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-15",
   "tier": "D",
@@ -4071,7 +4060,7 @@
  },
  {
   "domain": "bhel.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-15",
   "tier": "D",
@@ -4114,19 +4103,8 @@
   "scan_id": "545f844b-63aa-4edc-8ed8-78bde415461e"
  },
  {
-  "domain": "cabotcorp.com",
-  "name": "Cabot Corporation",
-  "scan_count": 1,
-  "last_scan": "2026-12-15",
-  "tier": "D",
-  "score": 46,
-  "sector": "energy-climate",
-  "listing": "ranked-company",
-  "scan_id": "e0777901-4eb6-43bd-8df1-ba7c97b3e8b2"
- },
- {
   "domain": "2-g.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-16",
   "tier": "D",
@@ -4158,6 +4136,28 @@
   "scan_id": "bc6ff258-debf-45aa-8b69-c0a6917fe157"
  },
  {
+  "domain": "chilwaminerals.com",
+  "name": "Chilwa Minerals",
+  "scan_count": 2,
+  "last_scan": "2026-12-17",
+  "tier": "D",
+  "score": 43,
+  "sector": "energy-climate",
+  "listing": "ranked-company",
+  "scan_id": "1861c9f6-aea1-4617-93a4-10d8cfbe85f4"
+ },
+ {
+  "domain": "biolargo.com",
+  "name": "BioLargo",
+  "scan_count": 2,
+  "last_scan": "2026-12-17",
+  "tier": "D",
+  "score": 42,
+  "sector": "energy-climate",
+  "listing": "ranked-company",
+  "scan_id": "90e1608a-e259-4e0e-99ff-6c0346aba0ad"
+ },
+ {
   "domain": "alamosgold.com",
   "name": "Alamos Gold",
   "scan_count": 1,
@@ -4170,7 +4170,7 @@
  },
  {
   "domain": "americanresourcescorp.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-16",
   "tier": "D",
@@ -4214,7 +4214,7 @@
  },
  {
   "domain": "agnicoeagle.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-15",
   "tier": "D",
@@ -4236,7 +4236,7 @@
  },
  {
   "domain": "atmosenergy.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-15",
   "tier": "D",
@@ -4291,7 +4291,7 @@
  },
  {
   "domain": "adurocleantech.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-16",
   "tier": "D",
@@ -4302,7 +4302,7 @@
  },
  {
   "domain": "algonquinpower.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-15",
   "tier": "D",
@@ -4313,7 +4313,7 @@
  },
  {
   "domain": "alphametresources.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-15",
   "tier": "D",
@@ -4357,7 +4357,7 @@
  },
  {
   "domain": "shell.com",
-  "name": "",
+  "name": null,
   "scan_count": 2,
   "last_scan": "2026-12-15",
   "tier": "E",
@@ -4365,17 +4365,6 @@
   "sector": "energy-climate",
   "listing": "traffic",
   "scan_id": "cbe31df4-b20f-4732-a456-5a258faf594a"
- },
- {
-  "domain": "smile.io",
-  "name": "Smile.io",
-  "scan_count": 3,
-  "last_scan": "2026-12-10",
-  "tier": "A",
-  "score": 85,
-  "sector": "retail-ecommerce",
-  "listing": "traffic",
-  "scan_id": "093f3d49-8007-401f-92a0-fcef9afc4fc0"
  },
  {
   "domain": "sellfy.com",
@@ -4387,6 +4376,39 @@
   "sector": "retail-ecommerce",
   "listing": "traffic",
   "scan_id": "3b36a259-996d-4b30-8b99-4f91b9551483"
+ },
+ {
+  "domain": "hourloop.com",
+  "name": "Hour Loop",
+  "scan_count": 4,
+  "last_scan": "2026-12-17",
+  "tier": "B",
+  "score": 78,
+  "sector": "retail-ecommerce",
+  "listing": "ranked-company",
+  "scan_id": "c1a8c07a-d7d6-4e29-b9cb-a17fe6aee82d"
+ },
+ {
+  "domain": "chaumet.com",
+  "name": "Chaumet",
+  "scan_count": 3,
+  "last_scan": "2026-12-17",
+  "tier": "B",
+  "score": 78,
+  "sector": "retail-ecommerce",
+  "listing": "traffic",
+  "scan_id": "60b90f0d-f5c4-4175-8cec-b20b86682f69"
+ },
+ {
+  "domain": "ollies.com",
+  "name": "Ollie's",
+  "scan_count": 3,
+  "last_scan": "2026-12-17",
+  "tier": "B",
+  "score": 78,
+  "sector": "retail-ecommerce",
+  "listing": "ranked-company",
+  "scan_id": "dc7b3dd7-d3a3-48e3-b480-4d80f094a8be"
  },
  {
   "domain": "bazaarvoice.com",
@@ -4411,6 +4433,39 @@
   "scan_id": "9c8f96ac-cd20-4185-a381-ed71a0cc81de"
  },
  {
+  "domain": "lovisa.com",
+  "name": "Lovisa",
+  "scan_count": 5,
+  "last_scan": "2026-12-17",
+  "tier": "B",
+  "score": 76,
+  "sector": "retail-ecommerce",
+  "listing": "ranked-company",
+  "scan_id": "63eadd3c-17ac-4794-957f-527612ae952d"
+ },
+ {
+  "domain": "flexsteel.com",
+  "name": "Flexsteel",
+  "scan_count": 4,
+  "last_scan": "2026-12-17",
+  "tier": "B",
+  "score": 76,
+  "sector": "retail-ecommerce",
+  "listing": "ranked-company",
+  "scan_id": "9cb500ab-979b-4b2c-bbb1-c8353c5e5b84"
+ },
+ {
+  "domain": "voltas.com",
+  "name": "Voltas",
+  "scan_count": 4,
+  "last_scan": "2026-12-17",
+  "tier": "B",
+  "score": 75,
+  "sector": "retail-ecommerce",
+  "listing": "ranked-company",
+  "scan_id": "d380b0c7-65e7-4edf-a8f5-184e2b614b4f"
+ },
+ {
   "domain": "printify.com",
   "name": "Printify",
   "scan_count": 4,
@@ -4420,28 +4475,6 @@
   "sector": "retail-ecommerce",
   "listing": "traffic",
   "scan_id": "1103e9c9-8455-4d4f-b351-e7e28327033a"
- },
- {
-  "domain": "brooklinen.com",
-  "name": "Brooklinen",
-  "scan_count": 2,
-  "last_scan": "2026-12-15",
-  "tier": "B",
-  "score": 74,
-  "sector": "retail-ecommerce",
-  "listing": "traffic",
-  "scan_id": "a427cd84-0323-4131-8a6b-95a735e1ebe6"
- },
- {
-  "domain": "casper.com",
-  "name": "Casper",
-  "scan_count": 2,
-  "last_scan": "2026-12-15",
-  "tier": "B",
-  "score": 74,
-  "sector": "retail-ecommerce",
-  "listing": "traffic",
-  "scan_id": "89faab33-f61d-497d-a9f7-227aeba1f8ec"
  },
  {
   "domain": "loyaltylion.com",
@@ -4455,37 +4488,136 @@
   "scan_id": "2886a186-0d12-48ad-8774-0fd8dbafded0"
  },
  {
-  "domain": "decathlon.com",
-  "name": "Decathlon",
-  "scan_count": 2,
-  "last_scan": "2026-12-15",
+  "domain": "lifetimebrands.com",
+  "name": "Lifetime Brands, Inc",
+  "scan_count": 5,
+  "last_scan": "2026-12-17",
   "tier": "B",
-  "score": 71,
+  "score": 73,
   "sector": "retail-ecommerce",
-  "listing": "traffic",
-  "scan_id": "f48739cd-9726-428e-ad36-ab4a6d209659"
+  "listing": "ranked-company",
+  "scan_id": "68dd0b25-5b1f-4586-895d-ef85b621842c"
  },
  {
-  "domain": "cratejoy.com",
-  "name": "Cratejoy",
+  "domain": "casper.com",
+  "name": "Casper",
   "scan_count": 4,
-  "last_scan": "2026-12-14",
+  "last_scan": "2026-12-17",
+  "tier": "B",
+  "score": 73,
+  "sector": "retail-ecommerce",
+  "listing": "traffic",
+  "scan_id": "03b2d2df-71e6-47fa-b378-9440be11e64c"
+ },
+ {
+  "domain": "ecp.co.il",
+  "name": "Electra Consumer Products",
+  "scan_count": 4,
+  "last_scan": "2026-12-17",
+  "tier": "B",
+  "score": 73,
+  "sector": "retail-ecommerce",
+  "listing": "ranked-company",
+  "scan_id": "dd465816-a85f-4f47-a170-5386f7b2f981"
+ },
+ {
+  "domain": "massimomotor.com",
+  "name": "Massimo Motor",
+  "scan_count": 4,
+  "last_scan": "2026-12-17",
+  "tier": "B",
+  "score": 73,
+  "sector": "retail-ecommerce",
+  "listing": "ranked-company",
+  "scan_id": "d0731efe-a9f4-4481-8a83-8a1d949f8592"
+ },
+ {
+  "domain": "bajajelectricals.com",
+  "name": "Bajaj Electricals",
+  "scan_count": 3,
+  "last_scan": "2026-12-17",
+  "tier": "B",
+  "score": 73,
+  "sector": "retail-ecommerce",
+  "listing": "ranked-company",
+  "scan_id": "94a33793-b51d-4ed1-9a5f-210aaa070e14"
+ },
+ {
+  "domain": "brooklinen.com",
+  "name": "Brooklinen",
+  "scan_count": 3,
+  "last_scan": "2026-12-17",
+  "tier": "B",
+  "score": 73,
+  "sector": "retail-ecommerce",
+  "listing": "traffic",
+  "scan_id": "c5d1b8d4-1d19-4cb4-973c-ea77f9c66c00"
+ },
+ {
+  "domain": "honest.com",
+  "name": "The Honest Company",
+  "scan_count": 4,
+  "last_scan": "2026-12-17",
+  "tier": "B",
+  "score": 71,
+  "sector": "retail-ecommerce",
+  "listing": "ranked-company",
+  "scan_id": "54392469-137a-4efc-96b6-3405b8aa5f61"
+ },
+ {
+  "domain": "decathlon.com",
+  "name": "Decathlon",
+  "scan_count": 3,
+  "last_scan": "2026-12-17",
   "tier": "B",
   "score": 71,
   "sector": "retail-ecommerce",
   "listing": "traffic",
-  "scan_id": "4af9466c-5457-46d3-986b-de84ef045ce0"
+  "scan_id": "0709c2f0-c283-49ee-8b8c-bfe989e1d989"
+ },
+ {
+  "domain": "koss.com",
+  "name": "Koss Stereophones",
+  "scan_count": 5,
+  "last_scan": "2026-12-17",
+  "tier": "B",
+  "score": 70,
+  "sector": "retail-ecommerce",
+  "listing": "ranked-company",
+  "scan_id": "8f0d2f2e-00e0-44fc-b013-0e056398c35c"
+ },
+ {
+  "domain": "betterware.com.mx",
+  "name": "Betterware",
+  "scan_count": 4,
+  "last_scan": "2026-12-17",
+  "tier": "B",
+  "score": 70,
+  "sector": "retail-ecommerce",
+  "listing": "ranked-company",
+  "scan_id": "3c217c7c-493c-46f1-9f3e-755503a1993c"
  },
  {
   "domain": "bonobos.com",
   "name": "Bonobos",
-  "scan_count": 2,
-  "last_scan": "2026-12-15",
+  "scan_count": 3,
+  "last_scan": "2026-12-17",
   "tier": "B",
   "score": 70,
   "sector": "retail-ecommerce",
   "listing": "traffic",
-  "scan_id": "de6975c7-9e58-4382-8068-1c9359f98189"
+  "scan_id": "5f4ca98c-1f0f-42f2-9de2-9a0368d78dd2"
+ },
+ {
+  "domain": "cratejoy.com",
+  "name": "Cratejoy",
+  "scan_count": 5,
+  "last_scan": "2026-12-17",
+  "tier": "B",
+  "score": 70,
+  "sector": "retail-ecommerce",
+  "listing": "traffic",
+  "scan_id": "30bb8769-bdfa-40a0-a132-a1b6a0a0f654"
  },
  {
   "domain": "printful.com",
@@ -4499,6 +4631,61 @@
   "scan_id": "b989c4b4-3306-4b39-875c-d02852e3e035"
  },
  {
+  "domain": "lairdsuperfood.com",
+  "name": "Laird Superfood",
+  "scan_count": 5,
+  "last_scan": "2026-12-17",
+  "tier": "C",
+  "score": 69,
+  "sector": "retail-ecommerce",
+  "listing": "ranked-company",
+  "scan_id": "9cdb0894-1cad-4b61-9b4b-06b5c3ffdb4a"
+ },
+ {
+  "domain": "piquadro.com",
+  "name": "Piquadro",
+  "scan_count": 4,
+  "last_scan": "2026-12-17",
+  "tier": "C",
+  "score": 69,
+  "sector": "retail-ecommerce",
+  "listing": "ranked-company",
+  "scan_id": "bb40d7f9-be76-4d89-9ca2-9339b5d85458"
+ },
+ {
+  "domain": "relaxofootwear.com",
+  "name": "Relaxo Footwears",
+  "scan_count": 4,
+  "last_scan": "2026-12-17",
+  "tier": "C",
+  "score": 69,
+  "sector": "retail-ecommerce",
+  "listing": "ranked-company",
+  "scan_id": "6a5b9ec8-aa8f-4ee3-9172-754a96a507cd"
+ },
+ {
+  "domain": "reebok.com",
+  "name": "Reebok",
+  "scan_count": 4,
+  "last_scan": "2026-12-17",
+  "tier": "C",
+  "score": 68,
+  "sector": "retail-ecommerce",
+  "listing": "traffic",
+  "scan_id": "f88ef46a-8c2e-487c-b7b2-937329bd8408"
+ },
+ {
+  "domain": "onceuponafarmorganics.com",
+  "name": "Once Upon a Farm",
+  "scan_count": 3,
+  "last_scan": "2026-12-17",
+  "tier": "C",
+  "score": 68,
+  "sector": "retail-ecommerce",
+  "listing": "ranked-company",
+  "scan_id": "c041d9a0-993c-4ba1-96fc-5cdec63f3228"
+ },
+ {
   "domain": "loopreturns.com",
   "name": "Loop",
   "scan_count": 4,
@@ -4508,6 +4695,28 @@
   "sector": "retail-ecommerce",
   "listing": "traffic",
   "scan_id": "27cc82a5-fe27-49d0-9af4-cf1b9a31d9c6"
+ },
+ {
+  "domain": "cbrands.com",
+  "name": "Constellation Brands Corporate Website",
+  "scan_count": 3,
+  "last_scan": "2026-12-17",
+  "tier": "C",
+  "score": 68,
+  "sector": "retail-ecommerce",
+  "listing": "ranked-company",
+  "scan_id": "e250fa97-2a40-4f2f-9ee5-23740fce6223"
+ },
+ {
+  "domain": "glossier.com",
+  "name": "Glossier",
+  "scan_count": 3,
+  "last_scan": "2026-12-17",
+  "tier": "C",
+  "score": 68,
+  "sector": "retail-ecommerce",
+  "listing": "traffic",
+  "scan_id": "9862230c-c971-4cf9-812d-e5f1a50b07b9"
  },
  {
   "domain": "finn.no",
@@ -4521,15 +4730,59 @@
   "scan_id": "c9839a64-482d-4b74-a5b9-e9ddb325f6c2"
  },
  {
-  "domain": "glossier.com",
-  "name": "Glossier",
-  "scan_count": 2,
-  "last_scan": "2026-12-15",
+  "domain": "jbhifi.com.au",
+  "name": "JB Hi-Fi",
+  "scan_count": 3,
+  "last_scan": "2026-12-17",
+  "tier": "C",
+  "score": 67,
+  "sector": "retail-ecommerce",
+  "listing": "traffic",
+  "scan_id": "9f4cc980-69ca-44df-8a64-28d56750ee1b"
+ },
+ {
+  "domain": "leons.ca",
+  "name": "Leon's",
+  "scan_count": 3,
+  "last_scan": "2026-12-17",
+  "tier": "C",
+  "score": 67,
+  "sector": "retail-ecommerce",
+  "listing": "ranked-company",
+  "scan_id": "fb75fa50-7b2a-4d16-ba97-1bb2a1adf2bf"
+ },
+ {
+  "domain": "jockey.in",
+  "name": "Jockey India",
+  "scan_count": 3,
+  "last_scan": "2026-12-17",
   "tier": "C",
   "score": 66,
   "sector": "retail-ecommerce",
-  "listing": "traffic",
-  "scan_id": "21590dd3-ea77-41ab-8c43-b70e1274f56b"
+  "listing": "ranked-company",
+  "scan_id": "d00c4215-6ca0-458d-adc4-c908d7bb8032"
+ },
+ {
+  "domain": "marinemax.com",
+  "name": "MarineMax",
+  "scan_count": 4,
+  "last_scan": "2026-12-17",
+  "tier": "C",
+  "score": 65,
+  "sector": "retail-ecommerce",
+  "listing": "ranked-company",
+  "scan_id": "a8b5644e-459e-4f47-9fd1-25c806d62234"
+ },
+ {
+  "domain": "harveynormanholdings.com.au",
+  "name": "Harvey Norman Holdings",
+  "scan_count": 3,
+  "last_scan": "2026-12-17",
+  "tier": "C",
+  "score": 65,
+  "sector": "retail-ecommerce",
+  "listing": "ranked-company",
+  "scan_id": "7764a661-000e-4a9a-823b-9a845d1d02aa"
  },
  {
   "domain": "rebuyengine.com",
@@ -4543,28 +4796,6 @@
   "scan_id": "8f1a5ec7-86ce-4241-964a-bf17f9754147"
  },
  {
-  "domain": "jbhifi.com.au",
-  "name": "JB Hi-Fi",
-  "scan_count": 2,
-  "last_scan": "2026-12-15",
-  "tier": "C",
-  "score": 65,
-  "sector": "retail-ecommerce",
-  "listing": "traffic",
-  "scan_id": "0d23da65-530f-4db7-9cfb-900e9f7d2e31"
- },
- {
-  "domain": "ae.com",
-  "name": "American Eagle Outfitters",
-  "scan_count": 2,
-  "last_scan": "2026-12-15",
-  "tier": "C",
-  "score": 64,
-  "sector": "retail-ecommerce",
-  "listing": "traffic",
-  "scan_id": "e0f4b2e8-57c9-4f42-b355-bd6a3bedfa4a"
- },
- {
   "domain": "prestashop.com",
   "name": "PrestaShop",
   "scan_count": 4,
@@ -4576,8 +4807,19 @@
   "scan_id": "a857cbf4-9afa-4252-aaec-70ec19c5c78c"
  },
  {
+  "domain": "canadagoose.com",
+  "name": "Canada Goose Inc.",
+  "scan_count": 5,
+  "last_scan": "2026-12-17",
+  "tier": "C",
+  "score": 63,
+  "sector": "retail-ecommerce",
+  "listing": "ranked-company",
+  "scan_id": "3e66ce61-74db-4150-94d7-657488c29160"
+ },
+ {
   "domain": "magnit.ru",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-15",
   "tier": "C",
@@ -4585,17 +4827,6 @@
   "sector": "retail-ecommerce",
   "listing": "traffic",
   "scan_id": "5f1b8b67-53c9-41c0-a50d-9678c9a13453"
- },
- {
-  "domain": "lookfantastic.com",
-  "name": "LOOKFANTASTIC",
-  "scan_count": 2,
-  "last_scan": "2026-12-15",
-  "tier": "C",
-  "score": 62,
-  "sector": "retail-ecommerce",
-  "listing": "traffic",
-  "scan_id": "9b4e3fc5-827c-46cb-845a-3ecf1bdcb49d"
  },
  {
   "domain": "otto.de",
@@ -4642,37 +4873,15 @@
   "scan_id": "9e544dbc-f3fa-48b9-88cd-6268db4c20f1"
  },
  {
-  "domain": "reviews.io",
-  "name": "REVIEWS.io",
-  "scan_count": 3,
-  "last_scan": "2026-12-15",
-  "tier": "C",
-  "score": 60,
-  "sector": "retail-ecommerce",
-  "listing": "traffic",
-  "scan_id": "eb9de919-8848-4ee0-9f8b-0445564dfc25"
- },
- {
-  "domain": "backmarket.com",
-  "name": "Back Market",
-  "scan_count": 2,
-  "last_scan": "2026-12-15",
-  "tier": "C",
-  "score": 60,
-  "sector": "retail-ecommerce",
-  "listing": "traffic",
-  "scan_id": "86d8e248-ef84-4042-82a4-6869d07247c4"
- },
- {
-  "domain": "flooranddecor.com",
-  "name": "Floor and Decor",
-  "scan_count": 2,
-  "last_scan": "2026-12-15",
+  "domain": "verabradley.com",
+  "name": "Vera Bradley",
+  "scan_count": 4,
+  "last_scan": "2026-12-17",
   "tier": "C",
   "score": 59,
   "sector": "retail-ecommerce",
   "listing": "ranked-company",
-  "scan_id": "fcf6fb66-bea4-4172-bbec-e9701d3c77d3"
+  "scan_id": "e6359c1f-77f7-4919-88bd-63a9cf008bf5"
  },
  {
   "domain": "yotpo.com",
@@ -4708,41 +4917,19 @@
   "scan_id": "d75d7421-fbef-48ef-a5b5-85513d7d4a90"
  },
  {
-  "domain": "gamestop.com",
-  "name": "GameStop, Inc.",
-  "scan_count": 2,
-  "last_scan": "2026-12-15",
-  "tier": "C",
-  "score": 57,
-  "sector": "retail-ecommerce",
-  "listing": "ranked-company",
-  "scan_id": "bf64528d-cf0e-4023-811e-d12d1276e066"
- },
- {
-  "domain": "johnlewis.com",
-  "name": "John Lewis & Partners",
-  "scan_count": 2,
-  "last_scan": "2026-12-15",
+  "domain": "nescafe.com",
+  "name": "Nescafé USA",
+  "scan_count": 3,
+  "last_scan": "2026-12-18",
   "tier": "C",
   "score": 57,
   "sector": "retail-ecommerce",
   "listing": "traffic",
-  "scan_id": "bb82fe51-a02b-4560-bc69-0cb2370b9493"
- },
- {
-  "domain": "ldlc.com",
-  "name": "LDLC",
-  "scan_count": 2,
-  "last_scan": "2026-12-15",
-  "tier": "C",
-  "score": 57,
-  "sector": "retail-ecommerce",
-  "listing": "traffic",
-  "scan_id": "9144788d-aefd-42a7-ab93-6eab4bb32abb"
+  "scan_id": "69afba00-9080-4281-88da-8ff80fb458df"
  },
  {
   "domain": "getshogun.com",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-14",
   "tier": "C",
@@ -4785,39 +4972,6 @@
   "scan_id": "c8b8564b-addb-496c-a8d4-d19ca287cafc"
  },
  {
-  "domain": "bricodepot.fr",
-  "name": "Brico Dépôt",
-  "scan_count": 2,
-  "last_scan": "2026-12-15",
-  "tier": "C",
-  "score": 55,
-  "sector": "retail-ecommerce",
-  "listing": "traffic",
-  "scan_id": "b8e8493d-f910-4f2a-993d-78eda2aae6aa"
- },
- {
-  "domain": "columbia.com",
-  "name": "Columbia Sportswear",
-  "scan_count": 2,
-  "last_scan": "2026-12-15",
-  "tier": "C",
-  "score": 55,
-  "sector": "retail-ecommerce",
-  "listing": "ranked-company",
-  "scan_id": "18db2a30-488b-48b1-99c2-30f0fc7836b4"
- },
- {
-  "domain": "lidl.fr",
-  "name": "Lidl",
-  "scan_count": 2,
-  "last_scan": "2026-12-15",
-  "tier": "C",
-  "score": 55,
-  "sector": "retail-ecommerce",
-  "listing": "traffic",
-  "scan_id": "6375d439-e3ab-4da9-a4ed-a00eff626798"
- },
- {
   "domain": "otomoto.pl",
   "name": "otomoto.pl",
   "scan_count": 4,
@@ -4840,28 +4994,6 @@
   "scan_id": "3f2f521e-5e09-4f75-9a28-ddbf14c99074"
  },
  {
-  "domain": "1stdibs.com",
-  "name": "1stDibs",
-  "scan_count": 4,
-  "last_scan": "2026-12-14",
-  "tier": "C",
-  "score": 54,
-  "sector": "retail-ecommerce",
-  "listing": "ranked-company",
-  "scan_id": "3ccfbd0d-b53c-42df-9650-3823028cc843"
- },
- {
-  "domain": "keter.com",
-  "name": "Keter",
-  "scan_count": 2,
-  "last_scan": "2026-12-10",
-  "tier": "C",
-  "score": 54,
-  "sector": "retail-ecommerce",
-  "listing": "traffic",
-  "scan_id": "9f92892d-536a-49e6-967a-4ff88b50176a"
- },
- {
   "domain": "homedepot.com",
   "name": "The Home Depot",
   "scan_count": 4,
@@ -4874,7 +5006,7 @@
  },
  {
   "domain": "recharge.com",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-15",
   "tier": "C",
@@ -4882,28 +5014,6 @@
   "sector": "retail-ecommerce",
   "listing": "traffic",
   "scan_id": "96b2821c-fdaf-421e-b672-e7ed93774f45"
- },
- {
-  "domain": "americanas.com.br",
-  "name": "Americanas",
-  "scan_count": 2,
-  "last_scan": "2026-12-15",
-  "tier": "C",
-  "score": 53,
-  "sector": "retail-ecommerce",
-  "listing": "traffic",
-  "scan_id": "4802673c-85b7-4e8c-b1bf-bd480483eefb"
- },
- {
-  "domain": "bedbathandbeyond.com",
-  "name": "bedbathandbeyond.com",
-  "scan_count": 2,
-  "last_scan": "2026-12-14",
-  "tier": "C",
-  "score": 53,
-  "sector": "retail-ecommerce",
-  "listing": "traffic",
-  "scan_id": "91182056-7063-40df-9b29-8075fd945c1c"
  },
  {
   "domain": "ss.com",
@@ -4939,28 +5049,6 @@
   "scan_id": "77d48ed4-66e7-40de-8b49-3742d23eba22"
  },
  {
-  "domain": "auchan.fr",
-  "name": "Auchan.fr",
-  "scan_count": 2,
-  "last_scan": "2026-12-15",
-  "tier": "C",
-  "score": 52,
-  "sector": "retail-ecommerce",
-  "listing": "traffic",
-  "scan_id": "f0356dc4-0216-4d6c-ad76-4a40f92e5471"
- },
- {
-  "domain": "loreal.com",
-  "name": "L'Oréal",
-  "scan_count": 2,
-  "last_scan": "2026-12-15",
-  "tier": "C",
-  "score": 52,
-  "sector": "retail-ecommerce",
-  "listing": "traffic",
-  "scan_id": "27aaf914-a607-4682-9e2b-19c4c4f448f5"
- },
- {
   "domain": "ecwid.com",
   "name": "Ecwid Inc",
   "scan_count": 3,
@@ -4983,17 +5071,6 @@
   "scan_id": "3baa5733-488a-4af7-abdb-4c226e06f79a"
  },
  {
-  "domain": "gap.com",
-  "name": "Gap",
-  "scan_count": 2,
-  "last_scan": "2026-12-15",
-  "tier": "C",
-  "score": 50,
-  "sector": "retail-ecommerce",
-  "listing": "traffic",
-  "scan_id": "69847974-f37f-4ff4-a881-65e76912633c"
- },
- {
   "domain": "opensea.io",
   "name": "OpenSea",
   "scan_count": 4,
@@ -5014,28 +5091,6 @@
   "sector": "retail-ecommerce",
   "listing": "traffic",
   "scan_id": "9e3cb0f4-978a-4ff5-9ca0-bec692fc65bf"
- },
- {
-  "domain": "burberry.com",
-  "name": "",
-  "scan_count": 2,
-  "last_scan": "2026-12-15",
-  "tier": "D",
-  "score": 48,
-  "sector": "retail-ecommerce",
-  "listing": "traffic",
-  "scan_id": "2870e008-21c9-44b9-8845-f62a5e72889b"
- },
- {
-  "domain": "lorealparisusa.com",
-  "name": "L'Oreal Paris",
-  "scan_count": 2,
-  "last_scan": "2026-12-15",
-  "tier": "D",
-  "score": 47,
-  "sector": "retail-ecommerce",
-  "listing": "traffic",
-  "scan_id": "d9cbc0fb-754c-44d9-b2a2-3eba847043ce"
  },
  {
   "domain": "whatnot.com",
@@ -5071,28 +5126,6 @@
   "scan_id": "535cd2f7-ce4e-4d5b-8035-bf401f7a1d1c"
  },
  {
-  "domain": "albertsons.com",
-  "name": "",
-  "scan_count": 2,
-  "last_scan": "2026-12-15",
-  "tier": "D",
-  "score": 45,
-  "sector": "retail-ecommerce",
-  "listing": "traffic",
-  "scan_id": "c4e60d37-501f-46f7-be88-2a4676046a55"
- },
- {
-  "domain": "boucheron.com",
-  "name": "",
-  "scan_count": 2,
-  "last_scan": "2026-12-08",
-  "tier": "D",
-  "score": 44,
-  "sector": "retail-ecommerce",
-  "listing": "traffic",
-  "scan_id": "372a8e95-2ab3-44ee-a91a-5dad332e3986"
- },
- {
   "domain": "kleinanzeigen.de",
   "name": "Kleinanzeigen",
   "scan_count": 4,
@@ -5126,30 +5159,8 @@
   "scan_id": "c1111516-b0e0-4d6d-8fab-55e7de240429"
  },
  {
-  "domain": "abercrombie.com",
-  "name": "",
-  "scan_count": 2,
-  "last_scan": "2026-12-15",
-  "tier": "D",
-  "score": 43,
-  "sector": "retail-ecommerce",
-  "listing": "traffic",
-  "scan_id": "98a6b40e-46a8-4a7b-9a9c-364eb6b7fef8"
- },
- {
-  "domain": "harborfreight.com",
-  "name": "Harbor Freight",
-  "scan_count": 2,
-  "last_scan": "2026-12-15",
-  "tier": "D",
-  "score": 43,
-  "sector": "retail-ecommerce",
-  "listing": "traffic",
-  "scan_id": "84b87f5c-1513-491c-a5cb-1b8052ee519a"
- },
- {
   "domain": "cartier.com",
-  "name": "",
+  "name": null,
   "scan_count": 3,
   "last_scan": "2026-12-15",
   "tier": "D",
@@ -5204,7 +5215,7 @@
  },
  {
   "domain": "cafe24.com",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-14",
   "tier": "D",
@@ -5212,17 +5223,6 @@
   "sector": "retail-ecommerce",
   "listing": "traffic",
   "scan_id": "a2a6424c-c46f-4d40-a2c4-ce1ad0650eab"
- },
- {
-  "domain": "e.leclerc",
-  "name": "",
-  "scan_count": 2,
-  "last_scan": "2026-12-15",
-  "tier": "D",
-  "score": 34,
-  "sector": "retail-ecommerce",
-  "listing": "traffic",
-  "scan_id": "0fd318b8-3d4e-47ff-92de-67b7d9e32429"
  },
  {
   "domain": "trendyol.com",
@@ -5256,6 +5256,17 @@
   "sector": "retail-ecommerce",
   "listing": "traffic",
   "scan_id": "08a4151e-52e5-427a-bdf5-074b150d354f"
+ },
+ {
+  "domain": "parachutehome.com",
+  "name": "Parachute Home",
+  "scan_count": 4,
+  "last_scan": "2026-12-17",
+  "tier": "D",
+  "score": 30,
+  "sector": "retail-ecommerce",
+  "listing": "traffic",
+  "scan_id": "da15b571-14ec-477c-948e-22d2586e0fa1"
  },
  {
   "domain": "amazonalexa.com",
@@ -5292,7 +5303,7 @@
  },
  {
   "domain": "taobao.com",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-15",
   "tier": "E",
@@ -5300,28 +5311,6 @@
   "sector": "retail-ecommerce",
   "listing": "traffic",
   "scan_id": "f428816a-35de-41a1-a56f-837cba26cc30"
- },
- {
-  "domain": "harveynorman.com.au",
-  "name": "",
-  "scan_count": 2,
-  "last_scan": "2026-12-15",
-  "tier": "E",
-  "score": 25,
-  "sector": "retail-ecommerce",
-  "listing": "traffic",
-  "scan_id": "77d09867-4428-43ed-af59-0c90db321cc3"
- },
- {
-  "domain": "mango.com",
-  "name": "",
-  "scan_count": 2,
-  "last_scan": "2026-12-14",
-  "tier": "E",
-  "score": 7,
-  "sector": "retail-ecommerce",
-  "listing": "traffic",
-  "scan_id": "6f34c76b-4732-492b-87f4-92dad376893b"
  },
  {
   "domain": "rentmanager.com",
@@ -5929,17 +5918,6 @@
   "scan_id": "9bb1780a-ac90-4b3b-a840-c8d352d5dc5c"
  },
  {
-  "domain": "caesarstone.com",
-  "name": "Caesarstone",
-  "scan_count": 1,
-  "last_scan": "2026-12-16",
-  "tier": "C",
-  "score": 56,
-  "sector": "property-construction",
-  "listing": "ranked-company",
-  "scan_id": "379ebb0a-0d1e-4a2b-a688-378ef9dd160e"
- },
- {
   "domain": "alpinereit.com",
   "name": "Alpine Income Property Trust, Inc.",
   "scan_count": 1,
@@ -6083,17 +6061,6 @@
   "scan_id": "53afd6fa-8308-4f6d-a4c6-21913bc78c45"
  },
  {
-  "domain": "caimmo.com",
-  "name": "",
-  "scan_count": 1,
-  "last_scan": "2026-12-15",
-  "tier": "D",
-  "score": 48,
-  "sector": "property-construction",
-  "listing": "ranked-company",
-  "scan_id": "00395b64-f19f-412a-b6af-cad9506f8410"
- },
- {
   "domain": "aplapollo.com",
   "name": "APL Apollo",
   "scan_count": 1,
@@ -6117,7 +6084,7 @@
  },
  {
   "domain": "acc.com.tw",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-15",
   "tier": "D",
@@ -6172,7 +6139,7 @@
  },
  {
   "domain": "athos.at",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-16",
   "tier": "D",
@@ -6215,8 +6182,19 @@
   "scan_id": "6dddb5d9-d79c-4903-9905-372ca56d4815"
  },
  {
+  "domain": "finbar.com.au",
+  "name": "Finbar",
+  "scan_count": 2,
+  "last_scan": "2026-12-17",
+  "tier": "D",
+  "score": 44,
+  "sector": "property-construction",
+  "listing": "ranked-company",
+  "scan_id": "ef71da10-d162-4268-9cfa-5a5ffcd896b3"
+ },
+ {
   "domain": "aarsleff.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-15",
   "tier": "D",
@@ -6224,6 +6202,17 @@
   "sector": "property-construction",
   "listing": "ranked-company",
   "scan_id": "882f05af-cb26-4f81-8d93-f20f9b162a2f"
+ },
+ {
+  "domain": "simpple.ai",
+  "name": "SIMPPLE",
+  "scan_count": 2,
+  "last_scan": "2026-12-17",
+  "tier": "D",
+  "score": 43,
+  "sector": "property-construction",
+  "listing": "ranked-company",
+  "scan_id": "cd0bb126-0fea-4efb-b3a3-7d2f06ba322a"
  },
  {
   "domain": "acadiantimber.com",
@@ -6238,7 +6227,7 @@
  },
  {
   "domain": "argosy.co.nz",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-16",
   "tier": "D",
@@ -6282,7 +6271,7 @@
  },
  {
   "domain": "amh.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-15",
   "tier": "D",
@@ -6304,7 +6293,7 @@
  },
  {
   "domain": "boardwalkreit.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-15",
   "tier": "D",
@@ -6325,8 +6314,19 @@
   "scan_id": "b8eabb37-d98a-429f-bd67-f33cecba4730"
  },
  {
+  "domain": "mauiland.com",
+  "name": "Mauiland",
+  "scan_count": 2,
+  "last_scan": "2026-12-17",
+  "tier": "D",
+  "score": 40,
+  "sector": "property-construction",
+  "listing": "ranked-company",
+  "scan_id": "66ddb4c7-ac2b-40bd-ad59-dd8db99321d1"
+ },
+ {
   "domain": "brandywinerealty.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-16",
   "tier": "D",
@@ -6337,7 +6337,7 @@
  },
  {
   "domain": "ashokabuildcon.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-16",
   "tier": "D",
@@ -6381,7 +6381,7 @@
  },
  {
   "domain": "century21.com",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-14",
   "tier": "D",
@@ -6389,17 +6389,6 @@
   "sector": "property-construction",
   "listing": "traffic",
   "scan_id": "4edd01ce-d4b2-42ac-b695-22a0ab2ba817"
- },
- {
-  "domain": "byggma.no",
-  "name": "Byggma",
-  "scan_count": 1,
-  "last_scan": "2026-12-16",
-  "tier": "D",
-  "score": 31,
-  "sector": "property-construction",
-  "listing": "ranked-company",
-  "scan_id": "48d4160f-ce8a-4f32-abb2-7ac763d19d56"
  },
  {
   "domain": "americanrealtyinvest.com",
@@ -6534,17 +6523,6 @@
   "scan_id": "bbdd6f8c-b47e-4170-9665-60001671143c"
  },
  {
-  "domain": "eimskip.com",
-  "name": "Eimskip",
-  "scan_count": 1,
-  "last_scan": "2026-12-16",
-  "tier": "C",
-  "score": 67,
-  "sector": "supply-chain-mobility",
-  "listing": "ranked-company",
-  "scan_id": "a2353fbd-5028-4480-ae75-d5d1108b8dfd"
- },
- {
   "domain": "keeptruckin.com",
   "name": "Motive",
   "scan_count": 4,
@@ -6594,7 +6572,7 @@
   "scan_count": 4,
   "last_scan": "2026-12-15",
   "tier": "C",
-  "score": 63,
+  "score": 62,
   "sector": "supply-chain-mobility",
   "listing": "ranked-company",
   "scan_id": "c798ec26-1875-474e-b6f9-db33228aee17"
@@ -6612,7 +6590,7 @@
  },
  {
   "domain": "descartes.com",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-14",
   "tier": "C",
@@ -6766,7 +6744,7 @@
  },
  {
   "domain": "bufabgroup.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-15",
   "tier": "C",
@@ -6796,6 +6774,17 @@
   "sector": "supply-chain-mobility",
   "listing": "ranked-company",
   "scan_id": "fe428d9d-2bc8-49c3-b3dc-a28c2a26c6fb"
+ },
+ {
+  "domain": "dpd.com",
+  "name": "DPD",
+  "scan_count": 1,
+  "last_scan": "2026-12-20",
+  "tier": "C",
+  "score": 58,
+  "sector": "supply-chain-mobility",
+  "listing": "traffic",
+  "scan_id": "e700e9fc-deb4-4b40-b7d0-ec7d2839cf44"
  },
  {
   "domain": "shipbob.com",
@@ -6887,7 +6876,7 @@
  },
  {
   "domain": "alstom.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-15",
   "tier": "C",
@@ -6997,7 +6986,7 @@
  },
  {
   "domain": "adaniports.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-15",
   "tier": "C",
@@ -7085,7 +7074,7 @@
  },
  {
   "domain": "andersonsinc.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-15",
   "tier": "C",
@@ -7195,7 +7184,7 @@
  },
  {
   "domain": "danaos.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-15",
   "tier": "D",
@@ -7304,17 +7293,6 @@
   "scan_id": "be75c8a6-b406-40e7-9dc4-bbbd1f9eec5c"
  },
  {
-  "domain": "elementfleet.com",
-  "name": "Element",
-  "scan_count": 1,
-  "last_scan": "2026-12-15",
-  "tier": "D",
-  "score": 44,
-  "sector": "supply-chain-mobility",
-  "listing": "ranked-company",
-  "scan_id": "0acbf477-fc28-4351-a41c-86facf604f67"
- },
- {
   "domain": "usps.com",
   "name": "USPS",
   "scan_count": 4,
@@ -7382,7 +7360,7 @@
  },
  {
   "domain": "btsgroup.co.th",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-16",
   "tier": "D",
@@ -7437,7 +7415,7 @@
  },
  {
   "domain": "avisbudgetgroup.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-15",
   "tier": "D",
@@ -7459,7 +7437,7 @@
  },
  {
   "domain": "autoaxle.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-16",
   "tier": "D",
@@ -7478,6 +7456,17 @@
   "sector": "supply-chain-mobility",
   "listing": "ranked-company",
   "scan_id": "18d18ebc-248f-4ee2-8f18-0e37c2bb698f"
+ },
+ {
+  "domain": "dhl24.com.pl",
+  "name": "DHL24",
+  "scan_count": 1,
+  "last_scan": "2026-12-20",
+  "tier": "D",
+  "score": 33,
+  "sector": "supply-chain-mobility",
+  "listing": "traffic",
+  "scan_id": "8bbfe061-8918-465f-b980-5a9574bd6fec"
  },
  {
   "domain": "bilia.com",
@@ -7503,7 +7492,7 @@
  },
  {
   "domain": "didiglobal.com",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-14",
   "tier": "E",
@@ -7635,7 +7624,7 @@
  },
  {
   "domain": "inevent.com",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-14",
   "tier": "C",
@@ -7690,7 +7679,7 @@
  },
  {
   "domain": "piccoma.com",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-15",
   "tier": "C",
@@ -7767,7 +7756,7 @@
  },
  {
   "domain": "mechacomic.jp",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-15",
   "tier": "C",
@@ -7777,19 +7766,8 @@
   "scan_id": "52e1a480-efd5-4478-bcd5-b0a6d2b930c6"
  },
  {
-  "domain": "angel.com",
-  "name": "Angel",
-  "scan_count": 1,
-  "last_scan": "2026-12-15",
-  "tier": "C",
-  "score": 57,
-  "sector": "media-entertainment",
-  "listing": "ranked-company",
-  "scan_id": "b90f56ba-bee6-4490-9456-879584f9e7ab"
- },
- {
   "domain": "alphapolis.co.jp",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-14",
   "tier": "C",
@@ -7797,6 +7775,17 @@
   "sector": "media-entertainment",
   "listing": "traffic",
   "scan_id": "d780aefc-05de-406d-b9f3-947d9501791c"
+ },
+ {
+  "domain": "gclglobalholdings.com",
+  "name": "GCL Global Holdings",
+  "scan_count": 2,
+  "last_scan": "2026-12-17",
+  "tier": "C",
+  "score": 56,
+  "sector": "media-entertainment",
+  "listing": "ranked-company",
+  "scan_id": "b44dee3b-2064-44ec-9d50-fb81377c38da"
  },
  {
   "domain": "skysports.com",
@@ -7888,7 +7877,7 @@
  },
  {
   "domain": "hopin.com",
-  "name": "",
+  "name": null,
   "scan_count": 3,
   "last_scan": "2026-12-14",
   "tier": "C",
@@ -8030,6 +8019,17 @@
   "scan_id": "96c741a8-ccc5-4174-8975-7f119e436455"
  },
  {
+  "domain": "espn.com",
+  "name": "ESPN.com",
+  "scan_count": 6,
+  "last_scan": "2026-12-17",
+  "tier": "D",
+  "score": 48,
+  "sector": "media-entertainment",
+  "listing": "traffic",
+  "scan_id": "5940276c-620f-43e3-bc9a-4804f649d2ff"
+ },
+ {
   "domain": "soundcloud.com",
   "name": "SoundCloud",
   "scan_count": 5,
@@ -8072,17 +8072,6 @@
   "sector": "media-entertainment",
   "listing": "traffic",
   "scan_id": "1699de9a-9376-4611-a594-aac4c9b2b6e3"
- },
- {
-  "domain": "espn.com",
-  "name": "ESPN.com",
-  "scan_count": 5,
-  "last_scan": "2026-12-14",
-  "tier": "D",
-  "score": 46,
-  "sector": "media-entertainment",
-  "listing": "traffic",
-  "scan_id": "6165c29e-eda5-4741-bbeb-0b0ccec30621"
  },
  {
   "domain": "pluto.tv",
@@ -8207,7 +8196,7 @@
  },
  {
   "domain": "ruliweb.com",
-  "name": "",
+  "name": null,
   "scan_count": 3,
   "last_scan": "2026-12-15",
   "tier": "D",
@@ -8262,7 +8251,7 @@
  },
  {
   "domain": "fmkorea.com",
-  "name": "",
+  "name": null,
   "scan_count": 3,
   "last_scan": "2026-12-14",
   "tier": "D",
@@ -8394,7 +8383,7 @@
  },
  {
   "domain": "kakuyomu.jp",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-14",
   "tier": "D",
@@ -8427,7 +8416,7 @@
  },
  {
   "domain": "steampowered.com",
-  "name": "",
+  "name": null,
   "scan_count": 5,
   "last_scan": "2026-12-15",
   "tier": "D",
@@ -8482,7 +8471,7 @@
  },
  {
   "domain": "agtslots.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-16",
   "tier": "E",
@@ -8515,7 +8504,7 @@
  },
  {
   "domain": "live-video.net",
-  "name": "",
+  "name": null,
   "scan_count": 3,
   "last_scan": "2026-12-15",
   "tier": "E",
@@ -8910,6 +8899,17 @@
   "scan_id": "0beb9637-03be-475e-9748-0d34dd9b374d"
  },
  {
+  "domain": "brevo.com",
+  "name": "Brevo",
+  "scan_count": 7,
+  "last_scan": "2026-12-14",
+  "tier": "C",
+  "score": 62,
+  "sector": "sales-marketing",
+  "listing": "traffic",
+  "scan_id": "c8dc11a7-8d96-4cea-b553-4cdb56827711"
+ },
+ {
   "domain": "onesignal.com",
   "name": "OneSignal",
   "scan_count": 5,
@@ -9230,7 +9230,7 @@
  },
  {
   "domain": "braze.com",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-14",
   "tier": "C",
@@ -9285,7 +9285,7 @@
  },
  {
   "domain": "keap.com",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-14",
   "tier": "C",
@@ -9340,7 +9340,7 @@
  },
  {
   "domain": "clearbit.com",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-14",
   "tier": "C",
@@ -9417,7 +9417,7 @@
  },
  {
   "domain": "adsrvr.org",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-14",
   "tier": "E",
@@ -9428,7 +9428,7 @@
  },
  {
   "domain": "feedburner.com",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-14",
   "tier": "E",
@@ -9447,6 +9447,17 @@
   "sector": "travel-hospitality",
   "listing": "traffic",
   "scan_id": "5b0a1ce1-0cf1-4e26-b123-bda28de770a7"
+ },
+ {
+  "domain": "orior.ch",
+  "name": "ORIOR AG",
+  "scan_count": 3,
+  "last_scan": "2026-12-17",
+  "tier": "B",
+  "score": 72,
+  "sector": "travel-hospitality",
+  "listing": "ranked-company",
+  "scan_id": "8d59a326-3b09-4da8-bfde-a5913012863a"
  },
  {
   "domain": "hospitable.com",
@@ -9491,6 +9502,17 @@
   "sector": "travel-hospitality",
   "listing": "ranked-company",
   "scan_id": "abbc8d95-5921-4409-9ead-b9aea73ad601"
+ },
+ {
+  "domain": "discovercars.com",
+  "name": "Discover Cars",
+  "scan_count": 3,
+  "last_scan": "2026-12-17",
+  "tier": "C",
+  "score": 66,
+  "sector": "travel-hospitality",
+  "listing": "traffic",
+  "scan_id": "1e3f7a2e-54ab-4d1d-94f6-ca17bd41e30e"
  },
  {
   "domain": "guesty.com",
@@ -9553,7 +9575,7 @@
   "scan_count": 4,
   "last_scan": "2026-12-14",
   "tier": "C",
-  "score": 63,
+  "score": 62,
   "sector": "travel-hospitality",
   "listing": "traffic",
   "scan_id": "5a060f1f-5bed-47e8-9213-173140cc3870"
@@ -9669,6 +9691,17 @@
   "scan_id": "9c034bc1-3411-498d-8105-5cbacd140de9"
  },
  {
+  "domain": "bluelagoon.com",
+  "name": "Blue Lagoon Iceland",
+  "scan_count": 1,
+  "last_scan": "2026-12-18",
+  "tier": "C",
+  "score": 57,
+  "sector": "travel-hospitality",
+  "listing": "traffic",
+  "scan_id": "afa10054-4054-4f80-8166-3c4389535205"
+ },
+ {
   "domain": "dutchbros.com",
   "name": "Dutch Bros",
   "scan_count": 1,
@@ -9747,7 +9780,7 @@
  },
  {
   "domain": "danhotels.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-16",
   "tier": "C",
@@ -9802,7 +9835,7 @@
  },
  {
   "domain": "collinsfoods.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-16",
   "tier": "C",
@@ -9868,7 +9901,7 @@
  },
  {
   "domain": "daveandbusters.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-16",
   "tier": "D",
@@ -9879,7 +9912,7 @@
  },
  {
   "domain": "foodtravelexperts.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-15",
   "tier": "D",
@@ -9901,7 +9934,7 @@
  },
  {
   "domain": "aeropuertosgap.com.mx",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-15",
   "tier": "D",
@@ -9912,7 +9945,7 @@
  },
  {
   "domain": "carnivalcorp.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-15",
   "tier": "D",
@@ -9933,15 +9966,15 @@
   "scan_id": "8a1907a1-5adf-47ae-99eb-e4b7a26933cc"
  },
  {
-  "domain": "hiltongrandvacations.com",
-  "name": "Hilton Grand Vacations",
-  "scan_count": 1,
-  "last_scan": "2026-12-15",
+  "domain": "homeexchange.fr",
+  "name": "HomeExchange",
+  "scan_count": 3,
+  "last_scan": "2026-12-18",
   "tier": "D",
   "score": 46,
   "sector": "travel-hospitality",
-  "listing": "ranked-company",
-  "scan_id": "520c4b55-27c5-4987-abe0-2657327c8e8a"
+  "listing": "traffic",
+  "scan_id": "5c71319e-db57-4f75-a2e0-cc4ea0cfbd8f"
  },
  {
   "domain": "choiceadvantage.com",
@@ -9953,17 +9986,6 @@
   "sector": "travel-hospitality",
   "listing": "traffic",
   "scan_id": "cb363181-e9b6-4a21-98d0-80ca958facbe"
- },
- {
-  "domain": "homeexchange.fr",
-  "name": "HomeExchange",
-  "scan_count": 2,
-  "last_scan": "2026-12-16",
-  "tier": "D",
-  "score": 44,
-  "sector": "travel-hospitality",
-  "listing": "traffic",
-  "scan_id": "28ba4e1d-b97c-4c65-94ee-e1e2ea1e107d"
  },
  {
   "domain": "aena.es",
@@ -9978,7 +10000,7 @@
  },
  {
   "domain": "ch.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-15",
   "tier": "D",
@@ -10000,7 +10022,7 @@
  },
  {
   "domain": "drhc.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-15",
   "tier": "D",
@@ -10066,7 +10088,7 @@
  },
  {
   "domain": "helloworldlimited.com.au",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-16",
   "tier": "D",
@@ -10132,7 +10154,7 @@
  },
  {
   "domain": "asur.com.mx",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-15",
   "tier": "D",
@@ -10143,7 +10165,7 @@
  },
  {
   "domain": "998.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-16",
   "tier": "D",
@@ -10154,7 +10176,7 @@
  },
  {
   "domain": "cottages.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-15",
   "tier": "D",
@@ -10186,17 +10208,6 @@
   "scan_id": "15522cbb-eeea-42c2-a9bb-ae9e86182f9b"
  },
  {
-  "domain": "hnair.com",
-  "name": "",
-  "scan_count": 1,
-  "last_scan": "2026-12-15",
-  "tier": "E",
-  "score": 28,
-  "sector": "travel-hospitality",
-  "listing": "ranked-company",
-  "scan_id": "93ed2d56-0e16-4bc4-8993-d2ea600ceeff"
- },
- {
   "domain": "aircanada.com",
   "name": "Air Canada",
   "scan_count": 1,
@@ -10220,7 +10231,7 @@
  },
  {
   "domain": "aeromexico.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-15",
   "tier": "E",
@@ -10231,7 +10242,7 @@
  },
  {
   "domain": "airchina.com.cn",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-15",
   "tier": "E",
@@ -10242,7 +10253,7 @@
  },
  {
   "domain": "brinker.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-15",
   "tier": "E",
@@ -10253,7 +10264,7 @@
  },
  {
   "domain": "ana.co.jp",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-15",
   "tier": "E",
@@ -10264,7 +10275,7 @@
  },
  {
   "domain": "csair.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-15",
   "tier": "E",
@@ -10275,7 +10286,7 @@
  },
  {
   "domain": "compass-group.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-15",
   "tier": "E",
@@ -10287,13 +10298,13 @@
  {
   "domain": "ngrok.com",
   "name": "ngrok",
-  "scan_count": 4,
-  "last_scan": "2026-12-15",
+  "scan_count": 5,
+  "last_scan": "2026-12-17",
   "tier": "B",
   "score": 82,
   "sector": "cloud-infrastructure",
   "listing": "traffic",
-  "scan_id": "83110445-2f5b-4e80-b78e-d1f66bc2b9ea"
+  "scan_id": "5b0bcd8d-f21f-42c8-8937-2b236108cb16"
  },
  {
   "domain": "canonical.com",
@@ -10307,15 +10318,15 @@
   "scan_id": "b618f505-0986-48ad-8d50-13f748b4d33b"
  },
  {
-  "domain": "pulumi.com",
-  "name": "Pulumi",
-  "scan_count": 4,
-  "last_scan": "2026-12-15",
+  "domain": "gcore.com",
+  "name": "Gcore",
+  "scan_count": 5,
+  "last_scan": "2026-12-17",
   "tier": "B",
-  "score": 74,
+  "score": 75,
   "sector": "cloud-infrastructure",
   "listing": "traffic",
-  "scan_id": "0469882f-2652-41dc-8888-8de0c7b76c14"
+  "scan_id": "c486e496-8e4c-4a52-9de9-353881dae6bf"
  },
  {
   "domain": "digitaloceanspaces.com",
@@ -10329,15 +10340,15 @@
   "scan_id": "07be1aa0-d4b6-47fc-809a-02a3a3826f6c"
  },
  {
-  "domain": "gcore.com",
-  "name": "Gcore",
-  "scan_count": 4,
-  "last_scan": "2026-12-14",
+  "domain": "pulumi.com",
+  "name": "Pulumi",
+  "scan_count": 7,
+  "last_scan": "2026-12-17",
   "tier": "B",
   "score": 74,
   "sector": "cloud-infrastructure",
   "listing": "traffic",
-  "scan_id": "af9b7378-02dc-4ac6-933f-4a24ded43945"
+  "scan_id": "998bb1f8-c9dc-4b18-b016-013b574a2a77"
  },
  {
   "domain": "cpanel.net",
@@ -10543,7 +10554,7 @@
   "scan_count": 5,
   "last_scan": "2026-12-14",
   "tier": "C",
-  "score": 63,
+  "score": 62,
   "sector": "cloud-infrastructure",
   "listing": "traffic",
   "scan_id": "1a6f558f-14a6-4a3b-89e9-6f9b74b3cc67"
@@ -10792,7 +10803,7 @@
  },
  {
   "domain": "cloud.com",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-14",
   "tier": "C",
@@ -10935,7 +10946,7 @@
  },
  {
   "domain": "cloudflare-dns.com",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-14",
   "tier": "D",
@@ -10957,7 +10968,7 @@
  },
  {
   "domain": "telekom.net",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-15",
   "tier": "D",
@@ -10990,7 +11001,7 @@
  },
  {
   "domain": "he.net",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-14",
   "tier": "D",
@@ -11001,7 +11012,7 @@
  },
  {
   "domain": "vmware.com",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-15",
   "tier": "D",
@@ -11045,7 +11056,7 @@
  },
  {
   "domain": "telekom.com",
-  "name": "",
+  "name": null,
   "scan_count": 2,
   "last_scan": "2026-12-15",
   "tier": "D",
@@ -11067,7 +11078,7 @@
  },
  {
   "domain": "dnsmadeeasy.com",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-14",
   "tier": "D",
@@ -11078,7 +11089,7 @@
  },
  {
   "domain": "romarg.com",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-15",
   "tier": "D",
@@ -11089,7 +11100,7 @@
  },
  {
   "domain": "constellix.com",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-14",
   "tier": "D",
@@ -11144,7 +11155,7 @@
  },
  {
   "domain": "arrayinc.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-15",
   "tier": "D",
@@ -11166,7 +11177,7 @@
  },
  {
   "domain": "aliyun.com",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-14",
   "tier": "D",
@@ -11188,7 +11199,7 @@
  },
  {
   "domain": "axiata.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-15",
   "tier": "D",
@@ -11199,7 +11210,7 @@
  },
  {
   "domain": "quickconnect.to",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-15",
   "tier": "E",
@@ -11210,7 +11221,7 @@
  },
  {
   "domain": "dns.google",
-  "name": "",
+  "name": null,
   "scan_count": 3,
   "last_scan": "2026-12-14",
   "tier": "E",
@@ -11254,7 +11265,7 @@
  },
  {
   "domain": "misprint.com",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-15",
   "tier": "E",
@@ -11500,7 +11511,7 @@
   "scan_count": 4,
   "last_scan": "2026-12-14",
   "tier": "C",
-  "score": 63,
+  "score": 62,
   "sector": "news-publishing",
   "listing": "traffic",
   "scan_id": "c50b7cf2-d7fd-4f1a-afd6-ae1da03dffe6"
@@ -11837,7 +11848,7 @@
  },
  {
   "domain": "rambler.ru",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-15",
   "tier": "C",
@@ -11958,7 +11969,7 @@
  },
  {
   "domain": "arxiv.org",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-14",
   "tier": "D",
@@ -11980,7 +11991,7 @@
  },
  {
   "domain": "rfc-editor.org",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-15",
   "tier": "D",
@@ -11991,7 +12002,7 @@
  },
  {
   "domain": "nikkei.com",
-  "name": "",
+  "name": null,
   "scan_count": 5,
   "last_scan": "2026-12-15",
   "tier": "D",
@@ -12046,7 +12057,7 @@
  },
  {
   "domain": "hbr.org",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-14",
   "tier": "D",
@@ -12057,7 +12068,7 @@
  },
  {
   "domain": "wikipedia.org",
-  "name": "",
+  "name": null,
   "scan_count": 6,
   "last_scan": "2026-12-15",
   "tier": "D",
@@ -12076,6 +12087,17 @@
   "sector": "news-publishing",
   "listing": "traffic",
   "scan_id": "49f370c2-1e8c-4592-9ab4-b985d2a079f9"
+ },
+ {
+  "domain": "lemonde.fr",
+  "name": "Le Monde.fr",
+  "scan_count": 6,
+  "last_scan": "2026-12-18",
+  "tier": "D",
+  "score": 43,
+  "sector": "news-publishing",
+  "listing": "traffic",
+  "scan_id": "70fbcef8-3f76-408a-8af2-b90b21545d64"
  },
  {
   "domain": "corriere.it",
@@ -12200,7 +12222,7 @@
  },
  {
   "domain": "ninisite.com",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-15",
   "tier": "D",
@@ -12222,7 +12244,7 @@
  },
  {
   "domain": "qq.com",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-15",
   "tier": "D",
@@ -12233,7 +12255,7 @@
  },
  {
   "domain": "cctv.com",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-14",
   "tier": "D",
@@ -12243,19 +12265,8 @@
   "scan_id": "6c8db12e-bf5c-4bec-86ce-0d3d9ab533d7"
  },
  {
-  "domain": "telegra.ph",
-  "name": "Telegraph",
-  "scan_count": 4,
-  "last_scan": "2026-12-15",
-  "tier": "D",
-  "score": 32,
-  "sector": "news-publishing",
-  "listing": "traffic",
-  "scan_id": "a73a2f4e-b182-41be-ae4e-301cff171fa2"
- },
- {
   "domain": "jstor.org",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-14",
   "tier": "E",
@@ -12321,7 +12332,7 @@
  },
  {
   "domain": "ciandt.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-16",
   "tier": "B",
@@ -12661,17 +12672,6 @@
   "scan_id": "438329a3-711c-42e6-873f-800a1d5d0adc"
  },
  {
-  "domain": "rgp.com",
-  "name": "RGP",
-  "scan_count": 1,
-  "last_scan": "2026-12-16",
-  "tier": "C",
-  "score": 63,
-  "sector": "professional-services",
-  "listing": "ranked-company",
-  "scan_id": "860bb9ea-e86e-4374-8aae-ccdbb4936082"
- },
- {
   "domain": "huronconsultinggroup.com",
   "name": "Huron",
   "scan_count": 1,
@@ -12771,6 +12771,17 @@
   "scan_id": "0c8ccff1-f4a2-4854-ad8e-c924b8547f67"
  },
  {
+  "domain": "keyrus.com",
+  "name": "Keyrus",
+  "scan_count": 2,
+  "last_scan": "2026-12-18",
+  "tier": "C",
+  "score": 59,
+  "sector": "professional-services",
+  "listing": "ranked-company",
+  "scan_id": "3376945b-06eb-4317-8cbd-d8a6aa6529a4"
+ },
+ {
   "domain": "econocom.com",
   "name": "Econocom - Corporate",
   "scan_count": 1,
@@ -12868,17 +12879,6 @@
   "sector": "professional-services",
   "listing": "ranked-company",
   "scan_id": "06880a69-fdd4-4d9a-818c-e90ef8167182"
- },
- {
-  "domain": "keyrus.com",
-  "name": "Keyrus",
-  "scan_count": 1,
-  "last_scan": "2026-12-16",
-  "tier": "C",
-  "score": 57,
-  "sector": "professional-services",
-  "listing": "ranked-company",
-  "scan_id": "9d3a4656-709a-45aa-8392-c7ffc413fdc2"
  },
  {
   "domain": "adesso.de",
@@ -13014,7 +13014,7 @@
  },
  {
   "domain": "boozallen.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-15",
   "tier": "C",
@@ -13058,7 +13058,7 @@
  },
  {
   "domain": "bertrandt.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-16",
   "tier": "D",
@@ -13110,6 +13110,17 @@
   "sector": "professional-services",
   "listing": "ranked-company",
   "scan_id": "c1aaf5d9-5860-4d07-b348-e3c4ea92e52e"
+ },
+ {
+  "domain": "wherefoodcomesfrom.com",
+  "name": "Where Food Comes From",
+  "scan_count": 2,
+  "last_scan": "2026-12-17",
+  "tier": "D",
+  "score": 48,
+  "sector": "professional-services",
+  "listing": "ranked-company",
+  "scan_id": "558b30d8-7ee3-4768-b54a-a781bb1cfd76"
  },
  {
   "domain": "gft.com",
@@ -13223,7 +13234,7 @@
  },
  {
   "domain": "caci.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-15",
   "tier": "D",
@@ -13245,7 +13256,7 @@
  },
  {
   "domain": "eplus.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-15",
   "tier": "D",
@@ -13289,7 +13300,7 @@
  },
  {
   "domain": "intertek.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-15",
   "tier": "D",
@@ -13311,7 +13322,7 @@
  },
  {
   "domain": "formulasystems.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-15",
   "tier": "D",
@@ -13645,7 +13656,7 @@
   "scan_count": 4,
   "last_scan": "2026-12-14",
   "tier": "C",
-  "score": 63,
+  "score": 62,
   "sector": "learning-education",
   "listing": "traffic",
   "scan_id": "075c9f2a-65ca-484e-b504-ab3daafafd85"
@@ -13707,7 +13718,7 @@
  },
  {
   "domain": "asu.edu",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-14",
   "tier": "C",
@@ -13949,7 +13960,7 @@
  },
  {
   "domain": "unc.edu",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-15",
   "tier": "C",
@@ -14015,7 +14026,7 @@
  },
  {
   "domain": "mheducation.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-15",
   "tier": "C",
@@ -14048,7 +14059,7 @@
  },
  {
   "domain": "upenn.edu",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-15",
   "tier": "C",
@@ -14059,7 +14070,7 @@
  },
  {
   "domain": "utexas.edu",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-15",
   "tier": "C",
@@ -14092,7 +14103,7 @@
  },
  {
   "domain": "leifras.co.jp",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-16",
   "tier": "C",
@@ -14158,7 +14169,7 @@
  },
  {
   "domain": "ucsd.edu",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-15",
   "tier": "C",
@@ -14180,7 +14191,7 @@
  },
  {
   "domain": "lincolntech.edu",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-16",
   "tier": "C",
@@ -14235,7 +14246,7 @@
  },
  {
   "domain": "ubc.ca",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-15",
   "tier": "D",
@@ -14433,7 +14444,7 @@
  },
  {
   "domain": "gce.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-15",
   "tier": "D",
@@ -14444,7 +14455,7 @@
  },
  {
   "domain": "laureate.net",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-15",
   "tier": "D",
@@ -14641,6 +14652,17 @@
   "scan_id": "fd2daa87-1622-4c61-9466-9d44669e8d92"
  },
  {
+  "domain": "redditinc.com",
+  "name": null,
+  "scan_count": 1,
+  "last_scan": "2026-12-15",
+  "tier": "C",
+  "score": 61,
+  "sector": "consumer-apps",
+  "listing": "ranked-company",
+  "scan_id": "75cad602-9f02-42e6-aede-af144b659cec"
+ },
+ {
   "domain": "safety.google",
   "name": "Safety Center",
   "scan_count": 4,
@@ -14653,7 +14675,7 @@
  },
  {
   "domain": "ecnavi.jp",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-14",
   "tier": "C",
@@ -14686,7 +14708,7 @@
  },
  {
   "domain": "gdemoideti.ru",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-14",
   "tier": "C",
@@ -14895,7 +14917,7 @@
  },
  {
   "domain": "mirtesen.ru",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-15",
   "tier": "D",
@@ -14917,7 +14939,7 @@
  },
  {
   "domain": "dcinside.com",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-14",
   "tier": "D",
@@ -14928,7 +14950,7 @@
  },
  {
   "domain": "ab-inbev.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-15",
   "tier": "D",
@@ -14936,6 +14958,17 @@
   "sector": "consumer-apps",
   "listing": "ranked-company",
   "scan_id": "42de1a8e-9192-49db-954e-cd0857f2924f"
+ },
+ {
+  "domain": "snap.com",
+  "name": null,
+  "scan_count": 1,
+  "last_scan": "2026-12-15",
+  "tier": "D",
+  "score": 46,
+  "sector": "consumer-apps",
+  "listing": "ranked-company",
+  "scan_id": "3466a25d-015e-4da9-9420-ee3e73e13511"
  },
  {
   "domain": "goodreads.com",
@@ -14983,7 +15016,7 @@
  },
  {
   "domain": "wunderground.com",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-15",
   "tier": "D",
@@ -15071,7 +15104,7 @@
  },
  {
   "domain": "theqoo.net",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-15",
   "tier": "D",
@@ -15082,7 +15115,7 @@
  },
  {
   "domain": "2gis.ru",
-  "name": "",
+  "name": null,
   "scan_count": 2,
   "last_scan": "2026-12-09",
   "tier": "D",
@@ -15115,7 +15148,7 @@
  },
  {
   "domain": "yandex.net",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-15",
   "tier": "D",
@@ -15126,7 +15159,7 @@
  },
  {
   "domain": "ya.ru",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-15",
   "tier": "D",
@@ -15170,7 +15203,7 @@
  },
  {
   "domain": "auone.jp",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-14",
   "tier": "D",
@@ -15312,28 +15345,6 @@
   "scan_id": "6f5e2be8-3e4c-46c9-b940-261a0fc63286"
  },
  {
-  "domain": "fbcdn.net",
-  "name": "Facebook",
-  "scan_count": 4,
-  "last_scan": "2026-12-14",
-  "tier": "E",
-  "score": 30,
-  "sector": "consumer-apps",
-  "listing": "traffic",
-  "scan_id": "961c2170-6cbf-42b0-b7b3-a80b96570100"
- },
- {
-  "domain": "fb.com",
-  "name": "Facebook",
-  "scan_count": 4,
-  "last_scan": "2026-12-14",
-  "tier": "E",
-  "score": 30,
-  "sector": "consumer-apps",
-  "listing": "traffic",
-  "scan_id": "9ad9c1d1-0f89-4153-939f-d4671778ad1a"
- },
- {
   "domain": "livejournal.com",
   "name": "LiveJournal",
   "scan_count": 4,
@@ -15346,7 +15357,7 @@
  },
  {
   "domain": "share.google",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-15",
   "tier": "E",
@@ -15379,7 +15390,7 @@
  },
  {
   "domain": "photobucket.com",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-15",
   "tier": "E",
@@ -15445,7 +15456,7 @@
  },
  {
   "domain": "grubhub.com",
-  "name": "",
+  "name": null,
   "scan_count": 2,
   "last_scan": "2026-12-15",
   "tier": "E",
@@ -15467,7 +15478,7 @@
  },
  {
   "domain": "t.co",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-15",
   "tier": "E",
@@ -15489,7 +15500,7 @@
  },
  {
   "domain": "weibo.cn",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-15",
   "tier": "E",
@@ -15500,7 +15511,7 @@
  },
  {
   "domain": "sogou.com",
-  "name": "",
+  "name": null,
   "scan_count": 3,
   "last_scan": "2026-12-15",
   "tier": "E",
@@ -15511,7 +15522,7 @@
  },
  {
   "domain": "g.co",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-14",
   "tier": "E",
@@ -15522,7 +15533,7 @@
  },
  {
   "domain": "amap.com",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-14",
   "tier": "E",
@@ -15533,7 +15544,7 @@
  },
  {
   "domain": "fb.watch",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-14",
   "tier": "E",
@@ -15544,7 +15555,7 @@
  },
  {
   "domain": "xiaohongshu.com",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-15",
   "tier": "E",
@@ -16027,6 +16038,17 @@
   "scan_id": "f42bd64e-90f5-4b6a-88ae-155a4b0d67bb"
  },
  {
+  "domain": "bitdefender.com",
+  "name": "Bitdefender",
+  "scan_count": 4,
+  "last_scan": "2026-12-17",
+  "tier": "C",
+  "score": 61,
+  "sector": "cybersecurity",
+  "listing": "traffic",
+  "scan_id": "73e1db41-9685-46b0-965f-9f30d7bf426c"
+ },
+ {
   "domain": "sophos.com",
   "name": "SOPHOS",
   "scan_count": 5,
@@ -16325,7 +16347,7 @@
  },
  {
   "domain": "digimarc.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-16",
   "tier": "C",
@@ -16369,7 +16391,7 @@
  },
  {
   "domain": "nagra.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-16",
   "tier": "D",
@@ -16479,7 +16501,7 @@
  },
  {
   "domain": "pki.goog",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-15",
   "tier": "D",
@@ -16501,7 +16523,7 @@
  },
  {
   "domain": "amazontrust.com",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-14",
   "tier": "D",
@@ -16523,7 +16545,7 @@
  },
  {
   "domain": "lghnh.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-15",
   "tier": "E",
@@ -16534,7 +16556,7 @@
  },
  {
   "domain": "bat.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-15",
   "tier": "E",
@@ -16556,7 +16578,7 @@
  },
  {
   "domain": "bjc.co.th",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-15",
   "tier": "E",
@@ -16655,7 +16677,7 @@
  },
  {
   "domain": "uidai.gov.in",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-15",
   "tier": "C",
@@ -16714,7 +16736,7 @@
   "scan_count": 4,
   "last_scan": "2026-12-14",
   "tier": "C",
-  "score": 63,
+  "score": 62,
   "sector": "public-nonprofit",
   "listing": "traffic",
   "scan_id": "7b908a31-8b77-4158-8908-8925b1ee84d2"
@@ -16776,7 +16798,7 @@
  },
  {
   "domain": "admin.ch",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-14",
   "tier": "C",
@@ -16809,7 +16831,7 @@
  },
  {
   "domain": "irs.gov",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-14",
   "tier": "C",
@@ -16919,7 +16941,7 @@
  },
  {
   "domain": "doi.org",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-14",
   "tier": "C",
@@ -16941,7 +16963,7 @@
  },
  {
   "domain": "nps.gov",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-15",
   "tier": "C",
@@ -16963,7 +16985,7 @@
  },
  {
   "domain": "justice.gov",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-14",
   "tier": "C",
@@ -17018,7 +17040,7 @@
  },
  {
   "domain": "geogroup.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-15",
   "tier": "D",
@@ -17073,7 +17095,7 @@
  },
  {
   "domain": "ico.org.uk",
-  "name": "",
+  "name": null,
   "scan_count": 3,
   "last_scan": "2026-12-09",
   "tier": "D",
@@ -17084,7 +17106,7 @@
  },
  {
   "domain": "maricopa.gov",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-15",
   "tier": "D",
@@ -17095,7 +17117,7 @@
  },
  {
   "domain": "meteofrance.com",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-15",
   "tier": "D",
@@ -17150,7 +17172,7 @@
  },
  {
   "domain": "turkiye.gov.tr",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-15",
   "tier": "D",
@@ -17161,7 +17183,7 @@
  },
  {
   "domain": "weather.gov",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-15",
   "tier": "D",
@@ -17172,7 +17194,7 @@
  },
  {
   "domain": "apache.org",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-14",
   "tier": "D",
@@ -17194,7 +17216,7 @@
  },
  {
   "domain": "rcfltd.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-16",
   "tier": "D",
@@ -17205,7 +17227,7 @@
  },
  {
   "domain": "tylertech.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-15",
   "tier": "D",
@@ -17216,7 +17238,7 @@
  },
  {
   "domain": "iana.org",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-14",
   "tier": "D",
@@ -17227,7 +17249,7 @@
  },
  {
   "domain": "who.int",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-15",
   "tier": "D",
@@ -17282,7 +17304,7 @@
  },
  {
   "domain": "archive.org",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-14",
   "tier": "D",
@@ -17326,7 +17348,7 @@
  },
  {
   "domain": "nationalfertilizers.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-16",
   "tier": "D",
@@ -17337,7 +17359,7 @@
  },
  {
   "domain": "crpt.ru",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-14",
   "tier": "D",
@@ -17348,7 +17370,7 @@
  },
  {
   "domain": "gst.gov.in",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-14",
   "tier": "D",
@@ -17359,7 +17381,7 @@
  },
  {
   "domain": "meb.gov.tr",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-15",
   "tier": "D",
@@ -17381,7 +17403,7 @@
  },
  {
   "domain": "osym.gov.tr",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-15",
   "tier": "D",
@@ -17414,7 +17436,7 @@
  },
  {
   "domain": "senate.gov",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-15",
   "tier": "E",
@@ -17425,7 +17447,7 @@
  },
  {
   "domain": "gosuslugi.ru",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-14",
   "tier": "E",
@@ -17436,7 +17458,7 @@
  },
  {
   "domain": "moil.nic.in",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-16",
   "tier": "E",
@@ -17568,7 +17590,7 @@
  },
  {
   "domain": "voiceflow.com",
-  "name": "",
+  "name": null,
   "scan_count": 2,
   "last_scan": "2026-12-15",
   "tier": "C",
@@ -17763,6 +17785,17 @@
   "sector": "agents-automation",
   "listing": "traffic",
   "scan_id": "8bf7dc7c-67ac-4c4b-906b-c5264e8ad579"
+ },
+ {
+  "domain": "muse.ai",
+  "name": "Muse",
+  "scan_count": 1,
+  "last_scan": "2026-12-17",
+  "tier": "C",
+  "score": 53,
+  "sector": "agents-automation",
+  "listing": "traffic",
+  "scan_id": "aacdba24-246f-4cd0-bd59-908e04ec7c02"
  },
  {
   "domain": "genpact.com",
@@ -18470,7 +18503,7 @@
  },
  {
   "domain": "infoedge.in",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-15",
   "tier": "D",
@@ -18525,7 +18558,7 @@
  },
  {
   "domain": "mturk.com",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-15",
   "tier": "D",
@@ -18536,7 +18569,7 @@
  },
  {
   "domain": "groupe-crit.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-16",
   "tier": "D",
@@ -18793,7 +18826,7 @@
   "scan_count": 4,
   "last_scan": "2026-12-15",
   "tier": "C",
-  "score": 63,
+  "score": 62,
   "sector": "ai-platforms",
   "listing": "ranked-company",
   "scan_id": "f2e09495-cc8e-441e-868f-56e399b0f123"
@@ -18804,7 +18837,7 @@
   "scan_count": 2,
   "last_scan": "2026-12-15",
   "tier": "C",
-  "score": 63,
+  "score": 62,
   "sector": "ai-platforms",
   "listing": "traffic",
   "scan_id": "b86c6c90-9d17-4df7-834a-83121a5a4387"
@@ -18965,7 +18998,7 @@
  },
  {
   "domain": "labs.google",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-14",
   "tier": "D",
@@ -18998,7 +19031,7 @@
  },
  {
   "domain": "duostechnologies.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-16",
   "tier": "E",
@@ -19317,7 +19350,7 @@
  },
  {
   "domain": "acaciaresearch.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-16",
   "tier": "C",
@@ -19339,7 +19372,7 @@
  },
  {
   "domain": "bcommunications.co.il",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-15",
   "tier": "C",
@@ -19361,7 +19394,7 @@
  },
  {
   "domain": "meglmagic.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-16",
   "tier": "C",
@@ -19427,7 +19460,7 @@
  },
  {
   "domain": "gbk-ag.de",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-16",
   "tier": "D",
@@ -19493,7 +19526,7 @@
  },
  {
   "domain": "indoritel.co.id",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-15",
   "tier": "D",
@@ -19526,7 +19559,7 @@
  },
  {
   "domain": "openviewpartners.com",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-15",
   "tier": "D",
@@ -19537,7 +19570,7 @@
  },
  {
   "domain": "500.co",
-  "name": "",
+  "name": null,
   "scan_count": 3,
   "last_scan": "2026-12-14",
   "tier": "D",
@@ -19559,7 +19592,7 @@
  },
  {
   "domain": "xmax.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-16",
   "tier": "D",
@@ -19933,7 +19966,7 @@
  },
  {
   "domain": "tresorit.com",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-15",
   "tier": "C",
@@ -20021,7 +20054,7 @@
  },
  {
   "domain": "microsoft365.com",
-  "name": "",
+  "name": null,
   "scan_count": 5,
   "last_scan": "2026-12-09",
   "tier": "C",
@@ -20043,7 +20076,7 @@
  },
  {
   "domain": "office.com",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-09",
   "tier": "C",
@@ -20131,7 +20164,7 @@
  },
  {
   "domain": "skype.com",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-15",
   "tier": "D",
@@ -20175,7 +20208,7 @@
  },
  {
   "domain": "outlook.com",
-  "name": "",
+  "name": null,
   "scan_count": 5,
   "last_scan": "2026-12-15",
   "tier": "E",
@@ -20186,7 +20219,7 @@
  },
  {
   "domain": "draw.io",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-14",
   "tier": "E",
@@ -20197,7 +20230,7 @@
  },
  {
   "domain": "hotmail.com",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-14",
   "tier": "E",
@@ -20208,7 +20241,7 @@
  },
  {
   "domain": "live.com",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-15",
   "tier": "E",
@@ -20219,7 +20252,7 @@
  },
  {
   "domain": "kingsoft.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-15",
   "tier": "E",
@@ -20328,6 +20361,17 @@
   "scan_id": "3ad91e9c-408c-4e3c-a6e2-f19f1b1c4221"
  },
  {
+  "domain": "intercom.com",
+  "name": "Intercom",
+  "scan_count": 7,
+  "last_scan": "2026-12-17",
+  "tier": "B",
+  "score": 72,
+  "sector": "messaging-support",
+  "listing": "traffic",
+  "scan_id": "a1f7c006-f459-4053-8db4-d74794582acc"
+ },
+ {
   "domain": "helpscout.com",
   "name": "Help Scout",
   "scan_count": 4,
@@ -20348,17 +20392,6 @@
   "sector": "messaging-support",
   "listing": "ranked-company",
   "scan_id": "0c7433a2-7561-4f60-b8af-f36cd1887572"
- },
- {
-  "domain": "intercom.com",
-  "name": "Intercom",
-  "scan_count": 5,
-  "last_scan": "2026-12-14",
-  "tier": "B",
-  "score": 70,
-  "sector": "messaging-support",
-  "listing": "traffic",
-  "scan_id": "e0bfa7df-aa05-452f-b2d9-fa020f35b867"
  },
  {
   "domain": "crisp.chat",
@@ -20498,7 +20531,7 @@
   "scan_count": 4,
   "last_scan": "2026-12-15",
   "tier": "C",
-  "score": 63,
+  "score": 62,
   "sector": "messaging-support",
   "listing": "traffic",
   "scan_id": "a9c15dda-e0d6-4805-9aeb-023a89f99887"
@@ -20571,7 +20604,7 @@
  },
  {
   "domain": "mailgun.com",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-15",
   "tier": "C",
@@ -20670,7 +20703,7 @@
  },
  {
   "domain": "five9.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-15",
   "tier": "C",
@@ -20813,7 +20846,7 @@
  },
  {
   "domain": "gmail.com",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-14",
   "tier": "D",
@@ -20846,7 +20879,7 @@
  },
  {
   "domain": "line.me",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-15",
   "tier": "E",
@@ -21308,7 +21341,7 @@
  },
  {
   "domain": "mode.com",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-15",
   "tier": "D",
@@ -21407,7 +21440,7 @@
  },
  {
   "domain": "artprice.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-16",
   "tier": "D",
@@ -21510,7 +21543,7 @@
   "scan_count": 4,
   "last_scan": "2026-12-14",
   "tier": "B",
-  "score": 73,
+  "score": 72,
   "sector": "developer-platforms",
   "listing": "traffic",
   "scan_id": "1543f753-a4fe-4678-a18c-550efd2b8591"
@@ -21637,8 +21670,19 @@
   "scan_id": "ea5e2046-b527-4350-a65b-2d6fdc77a72c"
  },
  {
+  "domain": "blazemeter.com",
+  "name": "BlazeMeter",
+  "scan_count": 1,
+  "last_scan": "2026-12-17",
+  "tier": "C",
+  "score": 62,
+  "sector": "developer-platforms",
+  "listing": "traffic",
+  "scan_id": "94c7cb6b-a607-40c1-bc6b-5aa81886034a"
+ },
+ {
   "domain": "snapkit.com",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-15",
   "tier": "C",
@@ -21693,7 +21737,7 @@
  },
  {
   "domain": "visualstudio.com",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-15",
   "tier": "C",
@@ -21715,7 +21759,7 @@
  },
  {
   "domain": "adobe.io",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-14",
   "tier": "D",
@@ -21759,7 +21803,7 @@
  },
  {
   "domain": "gitpod.io",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-15",
   "tier": "D",
@@ -22144,7 +22188,7 @@
  },
  {
   "domain": "weibo.com",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-15",
   "tier": "E",
@@ -22331,7 +22375,7 @@
  },
  {
   "domain": "uptime.com",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-15",
   "tier": "C",
@@ -22364,7 +22408,7 @@
  },
  {
   "domain": "appcenter.ms",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-14",
   "tier": "D",
@@ -22423,7 +22467,7 @@
   "scan_count": 4,
   "last_scan": "2026-12-14",
   "tier": "C",
-  "score": 63,
+  "score": 62,
   "sector": "web-frameworks",
   "listing": "traffic",
   "scan_id": "70bbd406-3592-4397-b27b-ecc029b63c9e"
@@ -22474,7 +22518,7 @@
  },
  {
   "domain": "getbootstrap.com",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-14",
   "tier": "D",
@@ -22507,7 +22551,7 @@
  },
  {
   "domain": "farmmi.com",
-  "name": "",
+  "name": null,
   "scan_count": 1,
   "last_scan": "2026-12-16",
   "tier": "D",
@@ -22826,7 +22870,7 @@
  },
  {
   "domain": "hln.be",
-  "name": "",
+  "name": null,
   "scan_count": 4,
   "last_scan": "2026-12-14",
   "tier": "E",
@@ -23072,7 +23116,7 @@
   "scan_count": 4,
   "last_scan": "2026-12-14",
   "tier": "C",
-  "score": 63,
+  "score": 62,
   "sector": "cdn-edge",
   "listing": "traffic",
   "scan_id": "cc61e04b-9592-401a-91ce-b8ad539d15a8"
