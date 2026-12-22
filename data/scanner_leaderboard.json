@@ -57,13 +57,13 @@
  {
   "domain": "google.com",
   "name": "Google",
-  "scan_count": 9,
-  "last_scan": "2026-12-18",
+  "scan_count": 10,
+  "last_scan": "2026-12-21",
   "tier": "C",
   "score": 67,
   "sector": "consumer-apps",
   "listing": "traffic",
-  "scan_id": "91f2064f-2cc5-4f94-8f47-ad619dec28ec"
+  "scan_id": "4c950f60-2659-49a2-9e83-775bbca76baf"
  },
  {
   "domain": "allbirds.com",
@@ -145,13 +145,24 @@
  {
   "domain": "1stdibs.com",
   "name": "1stDibs",
-  "scan_count": 7,
-  "last_scan": "2026-12-17",
+  "scan_count": 9,
+  "last_scan": "2026-12-21",
   "tier": "C",
   "score": 56,
   "sector": "retail-ecommerce",
   "listing": "ranked-company",
-  "scan_id": "0353b3e2-14f5-489a-b065-b2dc7aa0dc08"
+  "scan_id": "52992735-cfb3-41df-b076-6aab0d5258b0"
+ },
+ {
+  "domain": "direct-assurance.fr",
+  "name": "Direct Assurance",
+  "scan_count": 8,
+  "last_scan": "2026-12-21",
+  "tier": "D",
+  "score": 46,
+  "sector": "finance-payments",
+  "listing": "traffic",
+  "scan_id": "4cd9c581-6da0-46d3-8db9-bf3d78847374"
  },
  {
   "domain": "homeexchange.com",
@@ -922,17 +933,6 @@
   "sector": "finance-payments",
   "listing": "traffic",
   "scan_id": "0bca474b-9f79-4324-90e8-d5cba217b31d"
- },
- {
-  "domain": "direct-assurance.fr",
-  "name": "Direct Assurance",
-  "scan_count": 7,
-  "last_scan": "2026-12-14",
-  "tier": "D",
-  "score": 44,
-  "sector": "finance-payments",
-  "listing": "traffic",
-  "scan_id": "e51e8c98-bd2f-4c58-b427-c286c1f32e28"
  },
  {
   "domain": "blackrock.com",
@@ -4400,17 +4400,6 @@
   "scan_id": "60b90f0d-f5c4-4175-8cec-b20b86682f69"
  },
  {
-  "domain": "ollies.com",
-  "name": "Ollie's",
-  "scan_count": 3,
-  "last_scan": "2026-12-17",
-  "tier": "B",
-  "score": 78,
-  "sector": "retail-ecommerce",
-  "listing": "ranked-company",
-  "scan_id": "dc7b3dd7-d3a3-48e3-b480-4d80f094a8be"
- },
- {
   "domain": "bazaarvoice.com",
   "name": "Bazaarvoice",
   "scan_count": 4,
@@ -4673,17 +4662,6 @@
   "sector": "retail-ecommerce",
   "listing": "traffic",
   "scan_id": "f88ef46a-8c2e-487c-b7b2-937329bd8408"
- },
- {
-  "domain": "onceuponafarmorganics.com",
-  "name": "Once Upon a Farm",
-  "scan_count": 3,
-  "last_scan": "2026-12-17",
-  "tier": "C",
-  "score": 68,
-  "sector": "retail-ecommerce",
-  "listing": "ranked-company",
-  "scan_id": "c041d9a0-993c-4ba1-96fc-5cdec63f3228"
  },
  {
   "domain": "loopreturns.com",
@@ -4994,6 +4972,17 @@
   "scan_id": "3f2f521e-5e09-4f75-9a28-ddbf14c99074"
  },
  {
+  "domain": "maisonsdumonde.com",
+  "name": "Maisons du Monde",
+  "scan_count": 3,
+  "last_scan": "2026-12-21",
+  "tier": "C",
+  "score": 54,
+  "sector": "retail-ecommerce",
+  "listing": "traffic",
+  "scan_id": "57c4526b-5a31-4249-9aab-7d59f7c3ce65"
+ },
+ {
   "domain": "homedepot.com",
   "name": "The Home Depot",
   "scan_count": 4,
@@ -5025,6 +5014,17 @@
   "sector": "retail-ecommerce",
   "listing": "traffic",
   "scan_id": "286f3ddb-24e8-4d9d-bfda-89817fa2a647"
+ },
+ {
+  "domain": "ldlc.com",
+  "name": "LDLC",
+  "scan_count": 3,
+  "last_scan": "2026-12-21",
+  "tier": "C",
+  "score": 52,
+  "sector": "retail-ecommerce",
+  "listing": "traffic",
+  "scan_id": "98cf588e-f959-4642-9720-abde3e52190d"
  },
  {
   "domain": "vinted.com",
@@ -5610,6 +5610,17 @@
   "scan_id": "919cca36-a979-4c50-9557-fd567604bd63"
  },
  {
+  "domain": "guy-hoquet.com",
+  "name": "Guy Hoquet",
+  "scan_count": 4,
+  "last_scan": "2026-12-22",
+  "tier": "C",
+  "score": 61,
+  "sector": "property-construction",
+  "listing": "traffic",
+  "scan_id": "9a69a257-6136-4870-90fa-b4ada242a3f5"
+ },
+ {
   "domain": "bluelinxco.com",
   "name": "BlueLinx",
   "scan_count": 1,
@@ -5729,17 +5740,6 @@
   "sector": "property-construction",
   "listing": "ranked-company",
   "scan_id": "3b5179ef-c888-4cfd-b992-213490eb54e9"
- },
- {
-  "domain": "bxp.com",
-  "name": "BXP",
-  "scan_count": 1,
-  "last_scan": "2026-12-15",
-  "tier": "C",
-  "score": 59,
-  "sector": "property-construction",
-  "listing": "ranked-company",
-  "scan_id": "3ce9d270-c152-4729-981a-44c6f842b559"
  },
  {
   "domain": "propertyware.com",
@@ -9779,6 +9779,17 @@
   "scan_id": "c37aab85-a9d9-4133-ace0-c41720b39bde"
  },
  {
+  "domain": "civitatis.com",
+  "name": "Civitatis",
+  "scan_count": 1,
+  "last_scan": "2026-12-22",
+  "tier": "C",
+  "score": 55,
+  "sector": "travel-hospitality",
+  "listing": "traffic",
+  "scan_id": "53095395-d6ec-4d97-aa1f-63c9cf18dbc7"
+ },
+ {
   "domain": "danhotels.com",
   "name": null,
   "scan_count": 1,
@@ -9968,13 +9979,13 @@
  {
   "domain": "homeexchange.fr",
   "name": "HomeExchange",
-  "scan_count": 3,
-  "last_scan": "2026-12-18",
+  "scan_count": 4,
+  "last_scan": "2026-12-21",
   "tier": "D",
   "score": 46,
   "sector": "travel-hospitality",
   "listing": "traffic",
-  "scan_id": "5c71319e-db57-4f75-a2e0-cc4ea0cfbd8f"
+  "scan_id": "46c8de77-a273-4fed-8ded-fdd9ff41b76c"
  },
  {
   "domain": "choiceadvantage.com",
@@ -10085,17 +10096,6 @@
   "sector": "travel-hospitality",
   "listing": "ranked-company",
   "scan_id": "e18a8891-f8e7-4925-bc62-125c8f4f1aee"
- },
- {
-  "domain": "helloworldlimited.com.au",
-  "name": null,
-  "scan_count": 1,
-  "last_scan": "2026-12-16",
-  "tier": "D",
-  "score": 39,
-  "sector": "travel-hospitality",
-  "listing": "ranked-company",
-  "scan_id": "027c0144-93eb-4961-bcf1-7e38db917f0e"
  },
  {
   "domain": "fairwoodholdings.com.hk",
@@ -20966,6 +20966,17 @@
   "scan_id": "99748456-79a8-4dd3-a3e6-f8282584dcc1"
  },
  {
+  "domain": "kaiko.com",
+  "name": "Kaiko",
+  "scan_count": 1,
+  "last_scan": "2026-12-22",
+  "tier": "B",
+  "score": 73,
+  "sector": "data-bi",
+  "listing": "traffic",
+  "scan_id": "7b498f04-8d0f-4701-8e90-70e2ef1fbfb7"
+ },
+ {
   "domain": "contentsquare.com",
   "name": "Contentsquare",
   "scan_count": 4,
@@ -21008,6 +21019,17 @@
   "sector": "data-bi",
   "listing": "traffic",
   "scan_id": "8e156862-79ba-4f27-88e3-c0f7d3d9ee50"
+ },
+ {
+  "domain": "blockworks.com",
+  "name": "Blockworks",
+  "scan_count": 1,
+  "last_scan": "2026-12-22",
+  "tier": "C",
+  "score": 69,
+  "sector": "data-bi",
+  "listing": "traffic",
+  "scan_id": "e21351f6-887c-4c6b-86f6-092cc9098b67"
  },
  {
   "domain": "fullstory.com",
@@ -21305,6 +21327,17 @@
   "sector": "data-bi",
   "listing": "ranked-company",
   "scan_id": "777f2323-76c9-49e9-9614-a23ed18d8ca5"
+ },
+ {
+  "domain": "cbinsights.com",
+  "name": "CB Insights",
+  "scan_count": 1,
+  "last_scan": "2026-12-22",
+  "tier": "C",
+  "score": 52,
+  "sector": "data-bi",
+  "listing": "traffic",
+  "scan_id": "a2ae1c61-1cb3-454d-9d95-8588513fa329"
  },
  {
   "domain": "databricks.com",

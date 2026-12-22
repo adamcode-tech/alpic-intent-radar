@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21",
+ "generated": "2026-12-22",
  "sequence": [
   {
    "day": 0,
@@ -40,10 +40,236 @@
  "leads": [
   {
    "rank": 1,
+   "company": "Langfuse",
+   "domain": "langfuse.com",
+   "github_org": "langfuse",
+   "account_score": 375.8,
+   "signal_families": [
+    "agent_docs_work",
+    "agent_failure_reported",
+    "agent_interface_shipped",
+    "mcp_in_production_issues"
+   ],
+   "n_signals": 11,
+   "person": {
+    "github": "jannikmaierhoefer",
+    "name": "Jannik Maierh\u00f6fer",
+    "bio": "",
+    "company_field": "Langfuse",
+    "location": "",
+    "x_handle": null,
+    "website": "https://github.com/langfuse/langfuse",
+    "role": "Engineer (inferred from repo activity)",
+    "role_source": "github_bio",
+    "linkedin": ""
+   },
+   "top_signal": {
+    "signal_id": "agent_interface_shipped",
+    "signal_label": "Team is shipping an agent interface (MCP server, llms.txt, AGENTS.md, agent skills, WebMCP)",
+    "weight": 10,
+    "why_now_template": "They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it.",
+    "org": "langfuse",
+    "repo": "langfuse/langfuse-docs",
+    "title": "docs(gateway): describe the AI Gateway beyond OpenAI and Anthropic in llms.txt and the self-hosting guide",
+    "url": "https://github.com/langfuse/langfuse-docs/pull/4935",
+    "date": "2026-12-21",
+    "state": "closed",
+    "merged": true,
+    "author": "jannikmaierhoefer",
+    "author_association": "MEMBER",
+    "comments": 4,
+    "reactions": 0,
+    "comments_url": "https://api.github.com/repos/langfuse/langfuse-docs/issues/4935/comments",
+    "excerpt": "<!-- claude-projects-attribution: {\"github_login\":\"jannikmaierhoefer\"} --> ## What Two places still described the AI Gateway as an OpenAI and Anthropic proxy, which hides it from agents and readers looking for a gateway with multiple providers, keys, budgets, and guardrails. - `scripts/generate_llms_txt.js` - Adds an AI Gateway entry to the \"When to use Langfuse\" list at the top of `llms.txt`. - R",
+    "score": 28.6
+   },
+   "other_signals": [
+    {
+     "signal_id": "agent_interface_shipped",
+     "title": "docs(gateway): place regional host comments inline in MCP Gateway JSON snippets",
+     "url": "https://github.com/langfuse/langfuse-docs/pull/4964",
+     "date": "2026-12-22"
+    },
+    {
+     "signal_id": "agent_interface_shipped",
+     "title": "docs(gateway): align MCP, rate limits, and group availability",
+     "url": "https://github.com/langfuse/langfuse-docs/pull/4952",
+     "date": "2026-12-21"
+    },
+    {
+     "signal_id": "agent_docs_work",
+     "title": "docs: mention the AI Gateway in the README",
+     "url": "https://github.com/langfuse/langfuse-js/pull/1165",
+     "date": "2026-12-22"
+    },
+    {
+     "signal_id": "agent_docs_work",
+     "title": "docs(handbook): update Pydantic AI token double-counting guidance",
+     "url": "https://github.com/langfuse/langfuse-docs/pull/4967",
+     "date": "2026-12-22"
+    }
+   ],
+   "why_now": "They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it. Evidence: 11 agent-related PRs/issues in 30 days (agent_docs_work, agent_failure_reported, agent_interface_shipped, mcp_in_production_issues).",
+   "opener": "Saw langfuse/langfuse-docs just merged \"docs(gateway): describe the AI Gateway beyond OpenAI and Anthropic in llms.txt and the sel\" (2026-12-21). Curious: once it's live, how will you know if Claude Code or Cursor actually complete tasks with it?",
+   "channel": "Email + LinkedIn search"
+  },
+  {
+   "rank": 2,
+   "company": "Mastra",
+   "domain": "mastra.ai",
+   "github_org": "mastra-ai",
+   "account_score": 357.8,
+   "signal_families": [
+    "agent_docs_work",
+    "agent_failure_reported",
+    "agent_interface_shipped",
+    "mcp_in_production_issues"
+   ],
+   "n_signals": 10,
+   "person": {
+    "github": "abhiaiyer91",
+    "name": "Abhi Aiyer",
+    "bio": "CTO/Co-Founder @mastra-ai",
+    "company_field": "mastra.ai",
+    "location": "San Francisco",
+    "x_handle": "AbhiAiyer",
+    "website": "mastra.ai",
+    "role": "Founder / exec",
+    "role_source": "github_bio",
+    "linkedin": ""
+   },
+   "top_signal": {
+    "signal_id": "agent_interface_shipped",
+    "signal_label": "Team is shipping an agent interface (MCP server, llms.txt, AGENTS.md, agent skills, WebMCP)",
+    "weight": 10,
+    "why_now_template": "They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it.",
+    "org": "mastra-ai",
+    "repo": "mastra-ai/mastra",
+    "title": "fix(core): keep channel webhook routes for agents exposed by MCP servers",
+    "url": "https://github.com/mastra-ai/mastra/pull/34164",
+    "date": "2026-12-22",
+    "state": "closed",
+    "merged": true,
+    "author": "abhiaiyer91",
+    "author_association": "MEMBER",
+    "comments": 5,
+    "reactions": 0,
+    "comments_url": "https://api.github.com/repos/mastra-ai/mastra/issues/34164/comments",
+    "excerpt": "Agents can receive messages from platforms such as Discord or Telegram through a webhook route that Mastra adds to the server. That route went missing when an agent was exposed by an MCP server and `new Mastra()` received both `mcpServers` and `server`. MCP servers register their agents, which adds the webhook routes, but the constructor then replaced the server config and discarded them. Listing ",
+    "score": 33.6
+   },
+   "other_signals": [
+    {
+     "signal_id": "agent_docs_work",
+     "title": "docs(playground-ui): add stories for the AI chat UI",
+     "url": "https://github.com/mastra-ai/mastra/pull/34240",
+     "date": "2026-12-22"
+    },
+    {
+     "signal_id": "agent_interface_shipped",
+     "title": "fix(core,mcp): trim trailing slashes in linear time",
+     "url": "https://github.com/mastra-ai/mastra/pull/34118",
+     "date": "2026-12-21"
+    },
+    {
+     "signal_id": "agent_interface_shipped",
+     "title": "fix(mcp): share one reconnect between parallel calls after a server exits",
+     "url": "https://github.com/mastra-ai/mastra/pull/34180",
+     "date": "2026-12-22"
+    },
+    {
+     "signal_id": "agent_failure_reported",
+     "title": "[BUG] `mastra scorers add` writes `model: openai('gpt-4o-mini')`, which OpenAI shuts down on 14 January 2027",
+     "url": "https://github.com/mastra-ai/mastra/issues/34153",
+     "date": "2026-12-22"
+    }
+   ],
+   "why_now": "They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it. Evidence: 10 agent-related PRs/issues in 30 days (agent_docs_work, agent_failure_reported, agent_interface_shipped, mcp_in_production_issues).",
+   "opener": "Saw mastra-ai/mastra just merged \"fix(core): keep channel webhook routes for agents exposed by MCP servers\" (2026-12-22). Curious: once it's live, how will you know if Claude Code or Cursor actually complete tasks with it?",
+   "channel": "Email (GitHub commit email / domain pattern) + X"
+  },
+  {
+   "rank": 3,
+   "company": "neondatabase",
+   "domain": "neon.tech",
+   "github_org": "neondatabase",
+   "account_score": 229.3,
+   "signal_families": [
+    "agent_docs_work",
+    "agent_failure_reported",
+    "agent_interface_shipped",
+    "mcp_in_production_issues"
+   ],
+   "n_signals": 10,
+   "person": {
+    "github": "andrelandgraf",
+    "name": "Andre Landgraf",
+    "bio": "Staff Developer Advocate @ Databricks (neon.com) | All Things Web Meetups",
+    "company_field": "Databricks",
+    "location": "Mountain View, California",
+    "x_handle": "andrelandgraf",
+    "website": "https://andrelandgraf.dev/",
+    "role": "Developer advocate / engineer, MCP server owner (to verify)",
+    "role_source": "repo ownership, to verify",
+    "linkedin": "",
+    "source": "repo ownership, to verify"
+   },
+   "top_signal": {
+    "signal_id": "agent_interface_shipped",
+    "signal_label": "Team is shipping an agent interface (MCP server, llms.txt, AGENTS.md, agent skills, WebMCP)",
+    "weight": 10,
+    "why_now_template": "They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it.",
+    "org": "neondatabase",
+    "repo": "neondatabase/website",
+    "title": "docs: neon mcp --category accepts every MCP category",
+    "url": "https://github.com/neondatabase/website/pull/7667",
+    "date": "2026-12-21",
+    "state": "closed",
+    "merged": true,
+    "author": "andrelandgraf",
+    "author_association": "MEMBER",
+    "comments": 2,
+    "reactions": 0,
+    "comments_url": "https://api.github.com/repos/neondatabase/website/issues/7667/comments",
+    "excerpt": "`neon` CLI 9.22.5 ([release](https://github.com/neondatabase/neon-pkgs/releases/tag/neon%409.22.5), from [neondatabase/neon-pkgs#1575](https://github.com/neondatabase/neon-pkgs/pull/1575)) makes `neon mcp --category` accept all 13 categories mcp.neon.tech serves. The `--category` bullet in `content/docs/cli/mcp.md` still said the flag accepts only 8 of them and told users to add `?category=<name>`",
+    "score": 23.24
+   },
+   "other_signals": [
+    {
+     "signal_id": "agent_docs_work",
+     "title": "docs: add AI Gateway guides for 14 more coding agents and chat apps",
+     "url": "https://github.com/neondatabase/website/pull/7684",
+     "date": "2026-12-22"
+    },
+    {
+     "signal_id": "agent_interface_shipped",
+     "title": "chore: sync agent skills from upstream (3.1.6)",
+     "url": "https://github.com/neondatabase/website/pull/7670",
+     "date": "2026-12-21"
+    },
+    {
+     "signal_id": "agent_interface_shipped",
+     "title": "fix(cli): accept every MCP category mcp.neon.tech serves",
+     "url": "https://github.com/neondatabase/neon-pkgs/pull/1575",
+     "date": "2026-12-21"
+    },
+    {
+     "signal_id": "agent_failure_reported",
+     "title": "AI Gateway: GPT models on chat completions reject OpenAI custom tools with `Missing 'function' in the tool specification`",
+     "url": "https://github.com/neondatabase/website/issues/7634",
+     "date": "2026-12-21"
+    }
+   ],
+   "why_now": "They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it. Evidence: 10 agent-related PRs/issues in 30 days (agent_docs_work, agent_failure_reported, agent_interface_shipped, mcp_in_production_issues).",
+   "opener": "Saw neondatabase/website just merged \"docs: neon mcp --category accepts every MCP category\" (2026-12-21). Curious: once it's live, how will you know if Claude Code or Cursor actually complete tasks with it?",
+   "channel": "Email (GitHub commit email / domain pattern) + X"
+  },
+  {
+   "rank": 4,
    "company": "n8n - Workflow Automation",
    "domain": "n8n.io",
    "github_org": "n8n-io",
-   "account_score": 243.8,
+   "account_score": 208.1,
    "signal_families": [
     "agent_failure_reported",
     "agent_interface_shipped",
@@ -68,19 +294,19 @@
     "weight": 10,
     "why_now_template": "They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it.",
     "org": "n8n-io",
-    "repo": "n8n-io/n8n-docs",
-    "title": "docs: Explain how to refresh stale MCP tools in ChatGPT (N8N-12362)",
-    "url": "https://github.com/n8n-io/n8n-docs/pull/5998",
-    "date": "2026-12-18",
-    "state": "closed",
-    "merged": true,
+    "repo": "n8n-io/n8n",
+    "title": "feat(core, editor): Add interactive apps to custom MCP servers",
+    "url": "https://github.com/n8n-io/n8n/pull/48314",
+    "date": "2026-12-21",
+    "state": "open",
+    "merged": false,
     "author": "scdekov",
     "author_association": "MEMBER",
-    "comments": 4,
+    "comments": 9,
     "reactions": 0,
-    "comments_url": "https://api.github.com/repos/n8n-io/n8n-docs/issues/5998/comments",
-    "excerpt": "## Summary ChatGPT can keep calling a tool after someone disables it in n8n. This can prevent workflow creation or updates even when reading workflows still works. Adds troubleshooting steps to [Set up and use n8n MCP server](https://docs.n8n.io/connect/connect-to-n8n-mcp-server). The section explains when to use **Manage app \u2192 Refresh tools** instead of reloading the page, when a workspace admin ",
-    "score": 24.79
+    "comments_url": "https://api.github.com/repos/n8n-io/n8n/issues/48314/comments",
+    "excerpt": "## Summary Add interactive MCP Apps to custom MCP servers in the editor, the Assistant, and instance MCP. A server version stores its app source and sample data. n8n combines the HTML fragment with the bundled MCP Apps SDK and a base stylesheet that follows the theme of the client. No separate app host or build service is necessary. **Build** - The Assistant suggests apps that fit the tools of the",
+    "score": 21.88
    },
    "other_signals": [
     {
@@ -90,859 +316,41 @@
      "date": "2026-12-18"
     },
     {
-     "signal_id": "agent_interface_shipped",
-     "title": "feat(core, editor): Add interactive apps to custom MCP servers",
-     "url": "https://github.com/n8n-io/n8n/pull/48314",
-     "date": "2026-12-21"
-    },
-    {
-     "signal_id": "agent_interface_shipped",
-     "title": "feat(core, editor)!: Rebuild instance MCP around scoped operations",
-     "url": "https://github.com/n8n-io/n8n/pull/48257",
-     "date": "2026-12-19"
-    },
-    {
      "signal_id": "agent_failure_reported",
      "title": "Microsoft Teams Agent integration fails because threadId exceeds PostgreSQL VARCHAR(255) limit",
      "url": "https://github.com/n8n-io/n8n/issues/48176",
      "date": "2026-12-18"
-    }
-   ],
-   "why_now": "They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it. Evidence: 9 agent-related PRs/issues in 30 days (agent_failure_reported, agent_interface_shipped, mcp_in_production_issues).",
-   "opener": "Saw n8n-io/n8n-docs just merged \"docs: Explain how to refresh stale MCP tools in ChatGPT (N8N-12362)\" (2026-12-18). Curious: once it's live, how will you know if Claude Code or Cursor actually complete tasks with it?",
-   "channel": "Email + LinkedIn search"
-  },
-  {
-   "rank": 2,
-   "company": "Langfuse",
-   "domain": "langfuse.com",
-   "github_org": "langfuse",
-   "account_score": 236.9,
-   "signal_families": [
-    "agent_docs_work",
-    "agent_failure_reported",
-    "agent_interface_shipped",
-    "mcp_in_production_issues"
-   ],
-   "n_signals": 9,
-   "person": {
-    "github": "jannikmaierhoefer",
-    "name": "Jannik Maierh\u00f6fer",
-    "bio": "",
-    "company_field": "Langfuse",
-    "location": "",
-    "x_handle": null,
-    "website": "https://github.com/langfuse/langfuse",
-    "role": "Engineer (inferred from repo activity)",
-    "role_source": "github_bio",
-    "linkedin": ""
-   },
-   "top_signal": {
-    "signal_id": "agent_interface_shipped",
-    "signal_label": "Team is shipping an agent interface (MCP server, llms.txt, AGENTS.md, agent skills, WebMCP)",
-    "weight": 10,
-    "why_now_template": "They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it.",
-    "org": "langfuse",
-    "repo": "langfuse/langfuse-docs",
-    "title": "docs(gateway): describe the AI Gateway beyond OpenAI and Anthropic in llms.txt and the self-hosting guide",
-    "url": "https://github.com/langfuse/langfuse-docs/pull/4935",
-    "date": "2026-12-21",
-    "state": "open",
-    "merged": false,
-    "author": "jannikmaierhoefer",
-    "author_association": "MEMBER",
-    "comments": 3,
-    "reactions": 0,
-    "comments_url": "https://api.github.com/repos/langfuse/langfuse-docs/issues/4935/comments",
-    "excerpt": "<!-- claude-projects-attribution: {\"github_login\":\"jannikmaierhoefer\"} --> ## What Two places still described the AI Gateway as an OpenAI and Anthropic proxy, which hides it from agents and readers looking for a gateway with multiple providers, keys, budgets, and guardrails. - `scripts/generate_llms_txt.js` - Adds an AI Gateway entry to the \"When to use Langfuse\" list at the top of `llms.txt`. - R",
-    "score": 23.2
-   },
-   "other_signals": [
-    {
-     "signal_id": "agent_docs_work",
-     "title": "docs(resources): add Pydantic AI observability and evals guide",
-     "url": "https://github.com/langfuse/langfuse-docs/pull/4945",
-     "date": "2026-12-21"
-    },
-    {
-     "signal_id": "agent_docs_work",
-     "title": "docs(resources): add Langfuse AI Gateway vs. LiteLLM Proxy guide",
-     "url": "https://github.com/langfuse/langfuse-docs/pull/4942",
-     "date": "2026-12-21"
-    },
-    {
-     "signal_id": "agent_docs_work",
-     "title": "docs(resources): add TypeScript LLM CI regression gates guide",
-     "url": "https://github.com/langfuse/langfuse-docs/pull/4939",
-     "date": "2026-12-21"
-    },
-    {
-     "signal_id": "agent_failure_reported",
-     "title": "bug(sdk-js): LangfuseVercelAiSdkIntegration drops experimental_decide and experimental_extract telemetry",
-     "url": "https://github.com/langfuse/langfuse/issues/21837",
-     "date": "2026-12-09"
-    }
-   ],
-   "why_now": "They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it. Evidence: 9 agent-related PRs/issues in 30 days (agent_docs_work, agent_failure_reported, agent_interface_shipped, mcp_in_production_issues).",
-   "opener": "Saw langfuse/langfuse-docs just opened \"docs(gateway): describe the AI Gateway beyond OpenAI and Anthropic in llms.txt and the sel\" (2026-12-21). Curious: once it's live, how will you know if Claude Code or Cursor actually complete tasks with it?",
-   "channel": "Email + LinkedIn search"
-  },
-  {
-   "rank": 3,
-   "company": "neondatabase",
-   "domain": "neon.tech",
-   "github_org": "neondatabase",
-   "account_score": 217.7,
-   "signal_families": [
-    "agent_docs_work",
-    "agent_failure_reported",
-    "agent_interface_shipped",
-    "mcp_in_production_issues"
-   ],
-   "n_signals": 9,
-   "person": {
-    "github": "danieltprice",
-    "name": "Daniel",
-    "bio": "Technical Writer @neondatabase @databricks",
-    "company_field": "Neon",
-    "location": "",
-    "x_handle": "dthomasprice",
-    "website": "https://neon.tech/",
-    "role": "Docs / Technical writing",
-    "role_source": "github_bio",
-    "linkedin": ""
-   },
-   "top_signal": {
-    "signal_id": "agent_docs_work",
-    "signal_label": "Docs being rewritten for coding agents (markdown routes, agent instructions, 'for LLMs' pages)",
-    "weight": 8,
-    "why_now_template": "Docs are being rewritten for agents. Without evals, every docs change is a guess.",
-    "org": "neondatabase",
-    "repo": "neondatabase/website",
-    "title": "docs: remove last-used claims from coding agent AI Gateway guides",
-    "url": "https://github.com/neondatabase/website/pull/7611",
-    "date": "2026-12-18",
-    "state": "closed",
-    "merged": true,
-    "author": "danieltprice",
-    "author_association": "COLLABORATOR",
-    "comments": 3,
-    "reactions": 0,
-    "comments_url": "https://api.github.com/repos/neondatabase/website/issues/7611/comments",
-    "excerpt": "Weekly changelog run (2026-12-18). Found while checking the AI Gateway coding agent guides. - Removed the claim that the Neon CLI shows when a coding agent's credential was last used, in the Claude Code, Cline, Codex, and OpenCode guides. Neon CLI 9.19.3 doesn't print it. - Replaced the \"neon status\" sample table with the `neon credentials list` output shape, and changed the confirm step to use th",
-    "score": 17.98
-   },
-   "other_signals": [
-    {
-     "signal_id": "agent_docs_work",
-     "title": "docs: add a supported agents catalog to the AI Gateway coding agents page",
-     "url": "https://github.com/neondatabase/website/pull/7640",
-     "date": "2026-12-21"
-    },
-    {
-     "signal_id": "agent_docs_work",
-     "title": "docs: add a coding agents hub to AI Gateway and link the agent guides",
-     "url": "https://github.com/neondatabase/website/pull/7639",
-     "date": "2026-12-21"
     },
     {
      "signal_id": "agent_interface_shipped",
-     "title": "fix: serve every agent skill file under the .well-known aliases",
-     "url": "https://github.com/neondatabase/website/pull/7624",
-     "date": "2026-12-18"
-    },
-    {
-     "signal_id": "agent_failure_reported",
-     "title": "AI Gateway: GPT models on chat completions reject OpenAI custom tools with `Missing 'function' in the tool specification`",
-     "url": "https://github.com/neondatabase/website/issues/7634",
+     "title": "refactor(core): Move MCP post-save metrics into the MCP module",
+     "url": "https://github.com/n8n-io/n8n/pull/48369",
      "date": "2026-12-21"
-    }
-   ],
-   "why_now": "Docs are being rewritten for agents. Without evals, every docs change is a guess. Evidence: 9 agent-related PRs/issues in 30 days (agent_docs_work, agent_failure_reported, agent_interface_shipped, mcp_in_production_issues).",
-   "opener": "Your 2026-12-18 PR \"docs: remove last-used claims from coding agent AI Gateway guides\" is rewriting docs for coding agents. We run Claude Code, Codex, Cursor and Gemini CLI against docs like yours and show which tasks pass and where they break.",
-   "channel": "Email (GitHub commit email / domain pattern) + X"
-  },
-  {
-   "rank": 4,
-   "company": "ClickHouse",
-   "domain": "clickhouse.com",
-   "github_org": "ClickHouse",
-   "account_score": 183.4,
-   "signal_families": [
-    "agent_failure_reported",
-    "agent_interface_shipped",
-    "mcp_in_production_issues"
-   ],
-   "n_signals": 8,
-   "person": {
-    "github": "zlareb1",
-    "name": "Mohammad Lareb Zafar",
-    "bio": "Building Knowledge Factory https://github.com/ClickHouse/loom for Agents",
-    "company_field": "ClickHouse",
-    "location": "India",
-    "x_handle": "zlareb",
-    "website": "https://github.com/ClickHouse/loom",
-    "role": "Engineer (inferred from repo activity)",
-    "role_source": "github_bio",
-    "linkedin": ""
-   },
-   "top_signal": {
-    "signal_id": "agent_interface_shipped",
-    "signal_label": "Team is shipping an agent interface (MCP server, llms.txt, AGENTS.md, agent skills, WebMCP)",
-    "weight": 10,
-    "why_now_template": "They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it.",
-    "org": "clickhouse",
-    "repo": "ClickHouse/loom",
-    "title": "The docs say a call without a token names its org on any server that is not single-user, MCP open mode included",
-    "url": "https://github.com/ClickHouse/loom/pull/5654",
-    "date": "2026-12-21",
-    "state": "closed",
-    "merged": true,
-    "author": "zlareb1",
-    "author_association": "MEMBER",
-    "comments": 1,
-    "reactions": 0,
-    "comments_url": "https://api.github.com/repos/ClickHouse/loom/issues/5654/comments",
-    "excerpt": "Related: https://github.com/ClickHouse/loom/pull/5647 ### Changelog category (leave one): - Not for changelog (changelog entry is not required) ### Changelog entry (one or two sentences a user of Loom can read without the diff; the release pull request collects these into the release notes): Not required: docs, docstrings, a settings comment and a log line only. ### Why #5647 refuses a call withou",
-    "score": 22.08
-   },
-   "other_signals": [
-    {
-     "signal_id": "agent_interface_shipped",
-     "title": "docs: fix llms.txt shared-memory link and expand U5/U6 guides",
-     "url": "https://github.com/ClickHouse/loom/pull/5620",
-     "date": "2026-12-21"
-    },
-    {
-     "signal_id": "agent_interface_shipped",
-     "title": "Every op is reachable over MCP under the reply ceiling, and a person preview names one sample turn whatever the read order",
-     "url": "https://github.com/ClickHouse/loom/pull/5722",
-     "date": "2026-12-21"
-    },
-    {
-     "signal_id": "agent_failure_reported",
-     "title": "`saveWindow` starts the brief hand-off past its deadline when its timer fires early",
-     "url": "https://github.com/ClickHouse/loom/issues/4807",
-     "date": "2026-12-17"
     },
     {
      "signal_id": "mcp_in_production_issues",
-     "title": "Expose Postgres JWT providers and MCP access in the CLI (#1635)",
-     "url": "https://github.com/ClickHouse/clickhousectl/issues/1639",
-     "date": "2026-12-21"
+     "title": "[BUG] get_node_types mcp tool returns one merged type for custom/community nodes with multiple versions (ignores @version conditions)",
+     "url": "https://github.com/n8n-io/n8n/issues/48177",
+     "date": "2026-12-18"
     }
    ],
-   "why_now": "They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it. Evidence: 8 agent-related PRs/issues in 30 days (agent_failure_reported, agent_interface_shipped, mcp_in_production_issues).",
-   "opener": "Saw ClickHouse/loom just merged \"The docs say a call without a token names its org on any server that is not single-user, M\" (2026-12-21). Curious: once it's live, how will you know if Claude Code or Cursor actually complete tasks with it?",
-   "channel": "Email (GitHub commit email / domain pattern) + X"
+   "why_now": "They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it. Evidence: 9 agent-related PRs/issues in 30 days (agent_failure_reported, agent_interface_shipped, mcp_in_production_issues).",
+   "opener": "Saw n8n-io/n8n just opened \"feat(core, editor): Add interactive apps to custom MCP servers\" (2026-12-21). Curious: once it's live, how will you know if Claude Code or Cursor actually complete tasks with it?",
+   "channel": "Email + LinkedIn search"
   },
   {
    "rank": 5,
-   "company": "Cube",
-   "domain": "cube.dev",
-   "github_org": "cube-js",
-   "account_score": 174.2,
+   "company": "Agora.io",
+   "domain": "agora.io",
+   "github_org": "AgoraIO",
+   "account_score": 197.0,
    "signal_families": [
     "agent_docs_work",
-    "agent_interface_shipped"
-   ],
-   "n_signals": 5,
-   "person": {
-    "github": "igorlukanin",
-    "name": "Igor Lukanin",
-    "bio": "Head of Product @cube-js. Cinephile, space exploration enthusiast \ud83d\udc68\u200d\ud83d\ude80",
-    "company_field": "Cube Dev",
-    "location": "Netherlands",
-    "x_handle": "igorlukanin",
-    "website": "",
-    "role": "Developer Relations lead (to verify)",
-    "role_source": "public profile, to verify via Apollo/Crustdata",
-    "linkedin": "",
-    "source": "public profile, to verify via Apollo/Crustdata"
-   },
-   "top_signal": {
-    "signal_id": "agent_interface_shipped",
-    "signal_label": "Team is shipping an agent interface (MCP server, llms.txt, AGENTS.md, agent skills, WebMCP)",
-    "weight": 10,
-    "why_now_template": "They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it.",
-    "org": "cube-js",
-    "repo": "cube-js/cube",
-    "title": "docs: Move dialog, workspace search and MCP interactive view screenshots",
-    "url": "https://github.com/cube-js/cube/pull/14212",
-    "date": "2026-12-19",
-    "state": "closed",
-    "merged": true,
-    "author": "igorlukanin",
-    "author_association": "MEMBER",
-    "comments": 6,
-    "reactions": 0,
-    "comments_url": "https://api.github.com/repos/cube-js/cube/issues/14212/comments",
-    "excerpt": "## Summary - **Folders, Moving content into folders:** retakes the **Move workbook** screenshot. The old one showed the Workspace page before it had the **Owner**, **Labels** and **Certified** filters. The new pair is cropped to the dialog: the folder tree under the **Workspace** root row, **Sales** expanded and **Regional** selected. - **Folders, Searching your workspace:** adds a screenshot of s",
-    "score": 31.62
-   },
-   "other_signals": [
-    {
-     "signal_id": "agent_interface_shipped",
-     "title": "docs: MCP connector tool titles, badges and search",
-     "url": "https://github.com/cube-js/cube/pull/14141",
-     "date": "2026-12-19"
-    },
-    {
-     "signal_id": "agent_interface_shipped",
-     "title": "docs: MCP server tools go by snake_case names",
-     "url": "https://github.com/cube-js/cube/pull/14118",
-     "date": "2026-12-19"
-    },
-    {
-     "signal_id": "agent_docs_work",
-     "title": "docs: SQL parameters in the Workbook Agent",
-     "url": "https://github.com/cube-js/cube/pull/14266",
-     "date": "2026-12-21"
-    },
-    {
-     "signal_id": "agent_docs_work",
-     "title": "docs: Dashboard Agent page rewrite",
-     "url": "https://github.com/cube-js/cube/pull/14242",
-     "date": "2026-12-19"
-    }
-   ],
-   "why_now": "They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it. Evidence: 5 agent-related PRs/issues in 30 days (agent_docs_work, agent_interface_shipped).",
-   "opener": "Saw cube-js/cube just merged \"docs: Move dialog, workspace search and MCP interactive view screenshots\" (2026-12-19). Curious: once it's live, how will you know if Claude Code or Cursor actually complete tasks with it?",
-   "channel": "Email (GitHub commit email / domain pattern) + X"
-  },
-  {
-   "rank": 6,
-   "company": "LangChain",
-   "domain": "www.langchain.com",
-   "github_org": "langchain-ai",
-   "account_score": 173.0,
-   "signal_families": [
     "agent_failure_reported",
     "agent_interface_shipped",
     "mcp_in_production_issues"
    ],
    "n_signals": 9,
-   "person": {
-    "github": "mdrxy",
-    "name": "Mason Daugherty",
-    "bio": "Engineering @langchain-ai",
-    "company_field": "",
-    "location": "Cambridge, MA",
-    "x_handle": "masondrxy",
-    "website": "mdrxy.com",
-    "role": "Engineer",
-    "role_source": "github_bio",
-    "linkedin": ""
-   },
-   "top_signal": {
-    "signal_id": "agent_interface_shipped",
-    "signal_label": "Team is shipping an agent interface (MCP server, llms.txt, AGENTS.md, agent skills, WebMCP)",
-    "weight": 10,
-    "why_now_template": "They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it.",
-    "org": "langchain-ai",
-    "repo": "langchain-ai/deepagents",
-    "title": "fix(code): keep conversation state out of the MCP tool middleware's trace span",
-    "url": "https://github.com/langchain-ai/deepagents/pull/8666",
-    "date": "2026-12-21",
-    "state": "closed",
-    "merged": true,
-    "author": "mdrxy",
-    "author_association": "MEMBER",
-    "comments": 0,
-    "reactions": 0,
-    "comments_url": "https://api.github.com/repos/langchain-ai/deepagents/issues/8666/comments",
-    "excerpt": "With an MCP server configured and tracing on, each tool call no longer uploads a copy of the whole conversation in its trace. --- ## Why The middleware that wraps MCP tool calls runs on every tool call, MCP or not. Its trace span recorded the full request, which includes the conversation state. Every other middleware in this package already leaves its inputs out of traces; this one is built with a",
-    "score": 19.2
-   },
-   "other_signals": [
-    {
-     "signal_id": "agent_interface_shipped",
-     "title": "feat(code): show deferred MCP tools in `dcode tools list`",
-     "url": "https://github.com/langchain-ai/deepagents/pull/8633",
-     "date": "2026-12-20"
-    },
-    {
-     "signal_id": "agent_interface_shipped",
-     "title": "fix(code): audit a fresh session with deferred MCP tools in `/context-doctor`",
-     "url": "https://github.com/langchain-ai/deepagents/pull/8631",
-     "date": "2026-12-20"
-    },
-    {
-     "signal_id": "mcp_in_production_issues",
-     "title": "[deepagents]: Browser use: worked example of Playwright MCP on a remote CDP browser",
-     "url": "https://github.com/langchain-ai/docs/issues/8836",
-     "date": "2026-12-15"
-    },
-    {
-     "signal_id": "mcp_in_production_issues",
-     "title": "Incompatibility in dependencies between mcp >= 2.3 and pydantic <=2.10",
-     "url": "https://github.com/langchain-ai/langchain/issues/42488",
-     "date": "2026-12-15"
-    }
-   ],
-   "why_now": "They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it. Evidence: 9 agent-related PRs/issues in 30 days (agent_failure_reported, agent_interface_shipped, mcp_in_production_issues).",
-   "opener": "Saw langchain-ai/deepagents just merged \"fix(code): keep conversation state out of the MCP tool middleware's trace span\" (2026-12-21). Curious: once it's live, how will you know if Claude Code or Cursor actually complete tasks with it?",
-   "channel": "Email (GitHub commit email / domain pattern) + X"
-  },
-  {
-   "rank": 7,
-   "company": "Arize AI",
-   "domain": "www.arize.com",
-   "github_org": "Arize-ai",
-   "account_score": 171.0,
-   "signal_families": [
-    "agent_docs_work",
-    "agent_failure_reported",
-    "agent_interface_shipped",
-    "mcp_in_production_issues"
-   ],
-   "n_signals": 7,
-   "person": {
-    "github": "mikeldking",
-    "name": "Mikyo King",
-    "bio": "Head of OSS @Arize-ai",
-    "company_field": "Arize AI",
-    "location": "San Francisco",
-    "x_handle": "mikeldking",
-    "website": "https://mikeldking.github.io",
-    "role": "Engineer (inferred from repo activity)",
-    "role_source": "github_bio",
-    "linkedin": ""
-   },
-   "top_signal": {
-    "signal_id": "agent_docs_work",
-    "signal_label": "Docs being rewritten for coding agents (markdown routes, agent instructions, 'for LLMs' pages)",
-    "weight": 8,
-    "why_now_template": "Docs are being rewritten for agents. Without evals, every docs change is a guess.",
-    "org": "arize-ai",
-    "repo": "Arize-ai/phoenix",
-    "title": "docs: merge the agent framework pages into code-backed pages",
-    "url": "https://github.com/Arize-ai/phoenix/pull/18975",
-    "date": "2026-12-19",
-    "state": "open",
-    "merged": false,
-    "author": "mikeldking",
-    "author_association": "COLLABORATOR",
-    "comments": 3,
-    "reactions": 0,
-    "comments_url": "https://api.github.com/repos/Arize-ai/phoenix/issues/18975/comments",
-    "excerpt": "## What Phase 3 of #14852, agent frameworks batch, stacked on #18974: 39 framework integrations now have one page each under `integrations/agent-frameworks/<framework>`, with a tab per language, and every Python and TypeScript code block comes from a type-checked example. - 88 old pages under `python/`, `typescript/`, `java/` and `dotnet/` become 38 new pages plus the pilot's LangChain page. Frame",
-    "score": 16.09
-   },
-   "other_signals": [
-    {
-     "signal_id": "agent_docs_work",
-     "title": "docs: merge the LLM provider pages into code-backed pages",
-     "url": "https://github.com/Arize-ai/phoenix/pull/18974",
-     "date": "2026-12-19"
-    },
-    {
-     "signal_id": "agent_interface_shipped",
-     "title": "docs: Audit and update llms.txt",
-     "url": "https://github.com/Arize-ai/phoenix/pull/18836",
-     "date": "2026-12-16"
-    },
-    {
-     "signal_id": "mcp_in_production_issues",
-     "title": "[BUG]: MCP tool schemas omit the title field for agent sessions",
-     "url": "https://github.com/Arize-ai/phoenix/issues/19010",
-     "date": "2026-12-21"
-    },
-    {
-     "signal_id": "mcp_in_production_issues",
-     "title": "Preview Phoenix MCP server changes in pull request artifacts",
-     "url": "https://github.com/Arize-ai/phoenix/issues/19001",
-     "date": "2026-12-20"
-    }
-   ],
-   "why_now": "Docs are being rewritten for agents. Without evals, every docs change is a guess. Evidence: 7 agent-related PRs/issues in 30 days (agent_docs_work, agent_failure_reported, agent_interface_shipped, mcp_in_production_issues).",
-   "opener": "Your 2026-12-19 PR \"docs: merge the agent framework pages into code-backed pages\" is rewriting docs for coding agents. We run Claude Code, Codex, Cursor and Gemini CLI against docs like yours and show which tasks pass and where they break.",
-   "channel": "Email (GitHub commit email / domain pattern) + X"
-  },
-  {
-   "rank": 8,
-   "company": "Upstash",
-   "domain": "upstash.com",
-   "github_org": "upstash",
-   "account_score": 160.7,
-   "signal_families": [
-    "agent_docs_work",
-    "agent_interface_shipped",
-    "mcp_in_production_issues"
-   ],
-   "n_signals": 7,
-   "person": {
-    "github": "fahreddinozcan",
-    "name": "Fahreddin \u00d6zcan",
-    "bio": "",
-    "company_field": "@Upstash",
-    "location": "Istanbul, Turkey",
-    "x_handle": null,
-    "website": "",
-    "role": "Engineer (inferred from repo activity)",
-    "role_source": "github_bio",
-    "linkedin": ""
-   },
-   "top_signal": {
-    "signal_id": "agent_interface_shipped",
-    "signal_label": "Team is shipping an agent interface (MCP server, llms.txt, AGENTS.md, agent skills, WebMCP)",
-    "weight": 10,
-    "why_now_template": "They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it.",
-    "org": "upstash",
-    "repo": "upstash/context7",
-    "title": "CTX7-4696: Expose optional enclosing declarations in MCP grep",
-    "url": "https://github.com/upstash/context7/pull/4246",
-    "date": "2026-12-17",
-    "state": "closed",
-    "merged": true,
-    "author": "fahreddinozcan",
-    "author_association": "COLLABORATOR",
-    "comments": 4,
-    "reactions": 0,
-    "comments_url": "https://api.github.com/repos/upstash/context7/issues/4246/comments",
-    "excerpt": "MCP clients can request enclosing declarations for grep matches. - Forward include_owner only when callers request it. - Reject the option for output modes without matching lines. - Preserve default calls and verify serialization over stdio. - Merge [#4245](https://github.com/upstash/context7/pull/4245) first.",
-    "score": 23.09
-   },
-   "other_signals": [
-    {
-     "signal_id": "agent_interface_shipped",
-     "title": "Deploy local MCP servers with a guided CLI, dashboard and tool docs",
-     "url": "https://github.com/upstash/mcp-box/pull/6",
-     "date": "2026-12-21"
-    },
-    {
-     "signal_id": "agent_interface_shipped",
-     "title": "CTX7-4779: Explain scan limits for short grep patterns in MCP",
-     "url": "https://github.com/upstash/context7/pull/4315",
-     "date": "2026-12-21"
-    },
-    {
-     "signal_id": "mcp_in_production_issues",
-     "title": "[Bug] Remote MCP tools/list response stalls at ~16 KB when experimental tools are enabled",
-     "url": "https://github.com/upstash/context7/issues/4294",
-     "date": "2026-12-20"
-    },
-    {
-     "signal_id": "agent_docs_work",
-     "title": "CTX7-4648: Guide agents by intent with the full experimental MCP catalog",
-     "url": "https://github.com/upstash/context7/pull/4219",
-     "date": "2026-12-16"
-    }
-   ],
-   "why_now": "They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it. Evidence: 7 agent-related PRs/issues in 30 days (agent_docs_work, agent_interface_shipped, mcp_in_production_issues).",
-   "opener": "Saw upstash/context7 just merged \"CTX7-4696: Expose optional enclosing declarations in MCP grep\" (2026-12-17). Curious: once it's live, how will you know if Claude Code or Cursor actually complete tasks with it?",
-   "channel": "Email + LinkedIn search"
-  },
-  {
-   "rank": 9,
-   "company": "Streamlit",
-   "domain": "streamlit.io",
-   "github_org": "streamlit",
-   "account_score": 158.5,
-   "signal_families": [
-    "agent_docs_work",
-    "agent_interface_shipped"
-   ],
-   "n_signals": 5,
-   "person": {
-    "github": "lukasmasuch",
-    "name": "Lukas Masuch",
-    "bio": "",
-    "company_field": "@streamlit",
-    "location": "Berlin",
-    "x_handle": "lukasmasuch",
-    "website": "https://lukasmasuch.com",
-    "role": "Engineer (inferred from repo activity)",
-    "role_source": "github_bio",
-    "linkedin": ""
-   },
-   "top_signal": {
-    "signal_id": "agent_interface_shipped",
-    "signal_label": "Team is shipping an agent interface (MCP server, llms.txt, AGENTS.md, agent skills, WebMCP)",
-    "weight": 10,
-    "why_now_template": "They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it.",
-    "org": "streamlit",
-    "repo": "streamlit/streamlit",
-    "title": "[docs] Reduce tokens the bundled agent skill loads per task",
-    "url": "https://github.com/streamlit/streamlit/pull/18437",
-    "date": "2026-12-18",
-    "state": "closed",
-    "merged": true,
-    "author": "lukasmasuch",
-    "author_association": "COLLABORATOR",
-    "comments": 10,
-    "reactions": 1,
-    "comments_url": "https://api.github.com/repos/streamlit/streamlit/issues/18437/comments",
-    "excerpt": "## Describe your changes Cuts what the bundled `developing-with-streamlit` agent skill loads before a code change from 18,460 to 9,129 tokens (tiktoken `o200k_base`), because long, repetitive required context trips up smaller models. It does this mostly by moving situational content into references and removing repeats, such as the \"When to Use\" list that restates the skill description. | Loaded b",
-    "score": 38.74
-   },
-   "other_signals": [
-    {
-     "signal_id": "agent_docs_work",
-     "title": "[docs] Reduce tokens the bundled agent skill loads per task",
-     "url": "https://github.com/streamlit/streamlit/pull/18437",
-     "date": "2026-12-18"
-    },
-    {
-     "signal_id": "agent_docs_work",
-     "title": "[docs] Shrink the bundled agent skill's routing section",
-     "url": "https://github.com/streamlit/streamlit/pull/18447",
-     "date": "2026-12-19"
-    },
-    {
-     "signal_id": "agent_interface_shipped",
-     "title": "[feature] Draw maps in the MCP Apps view with raster tiles",
-     "url": "https://github.com/streamlit/streamlit/pull/18443",
-     "date": "2026-12-18"
-    },
-    {
-     "signal_id": "agent_interface_shipped",
-     "title": "[feature] Run the frontend as an MCP Apps view from the CDN",
-     "url": "https://github.com/streamlit/streamlit/pull/18442",
-     "date": "2026-12-18"
-    }
-   ],
-   "why_now": "They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it. Evidence: 5 agent-related PRs/issues in 30 days (agent_docs_work, agent_interface_shipped).",
-   "opener": "Saw streamlit/streamlit just merged \"[docs] Reduce tokens the bundled agent skill loads per task\" (2026-12-18). Curious: once it's live, how will you know if Claude Code or Cursor actually complete tasks with it?",
-   "channel": "Email (GitHub commit email / domain pattern) + X"
-  },
-  {
-   "rank": 10,
-   "company": "Kestra",
-   "domain": "kestra.io",
-   "github_org": "kestra-io",
-   "account_score": 152.7,
-   "signal_families": [
-    "agent_docs_work",
-    "agent_failure_reported",
-    "agent_interface_shipped",
-    "mcp_in_production_issues"
-   ],
-   "n_signals": 5,
-   "person": {
-    "github": "iitzIrFan",
-    "name": "Irfan",
-    "bio": "\ud83c\udf93 Engineering Tomorrow, One Pull Request at a Time \ud83d\ude80\u2728",
-    "company_field": "@kestra-io",
-    "location": "India, Pune",
-    "x_handle": "iitzIrfan",
-    "website": "http://iitzirfan.com",
-    "role": "Engineer",
-    "role_source": "github_bio",
-    "linkedin": ""
-   },
-   "top_signal": {
-    "signal_id": "agent_interface_shipped",
-    "signal_label": "Team is shipping an agent interface (MCP server, llms.txt, AGENTS.md, agent skills, WebMCP)",
-    "weight": 10,
-    "why_now_template": "They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it.",
-    "org": "kestra-io",
-    "repo": "kestra-io/docs",
-    "title": "fix(docs): render llms-full.txt through the docs Markdown pipeline",
-    "url": "https://github.com/kestra-io/docs/pull/6786",
-    "date": "2026-12-21",
-    "state": "closed",
-    "merged": true,
-    "author": "iitzIrFan",
-    "author_association": "MEMBER",
-    "comments": 3,
-    "reactions": 0,
-    "comments_url": "https://api.github.com/repos/kestra-io/docs/issues/6786/comments",
-    "excerpt": "Closes #5877 ## Summary `llms-full.txt` joined each docs page's raw MDX source, so AI tools reading it got `<PluginCount />` instead of the plugin count, along with MDX `import` lines, `<ChildCard />` tags and repo-relative links such as `./02.kestra-mcp-resources/index.md`. It now renders every page through the same step as the docs `.md` pages, so each section of `llms-full.txt` is the same Mark",
-    "score": 27.84
-   },
-   "other_signals": [
-    {
-     "signal_id": "agent_docs_work",
-     "title": "fix(docs): render llms-full.txt through the docs Markdown pipeline",
-     "url": "https://github.com/kestra-io/docs/pull/6786",
-     "date": "2026-12-21"
-    },
-    {
-     "signal_id": "agent_failure_reported",
-     "title": "List the plugin in Anthropic's and OpenAI's plugin directories",
-     "url": "https://github.com/kestra-io/agent-skills/issues/72",
-     "date": "2026-12-10"
-    },
-    {
-     "signal_id": "mcp_in_production_issues",
-     "title": "[MCP Trigger] Allow Approval task to tell agent that human approval is needed",
-     "url": "https://github.com/kestra-io/kestra/issues/23937",
-     "date": "2026-12-17"
-    },
-    {
-     "signal_id": "mcp_in_production_issues",
-     "title": "MCP Connect tab: Codex config won't load, Cursor auth isn't expanded",
-     "url": "https://github.com/kestra-io/kestra/issues/23421",
-     "date": "2026-12-03"
-    }
-   ],
-   "why_now": "They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it. Evidence: 5 agent-related PRs/issues in 30 days (agent_docs_work, agent_failure_reported, agent_interface_shipped, mcp_in_production_issues).",
-   "opener": "Saw kestra-io/docs just merged \"fix(docs): render llms-full.txt through the docs Markdown pipeline\" (2026-12-21). Curious: once it's live, how will you know if Claude Code or Cursor actually complete tasks with it?",
-   "channel": "Email (GitHub commit email / domain pattern) + X"
-  },
-  {
-   "rank": 11,
-   "company": "Firecrawl",
-   "domain": "firecrawl.dev",
-   "github_org": "firecrawl",
-   "account_score": 142.5,
-   "signal_families": [
-    "agent_docs_work",
-    "agent_failure_reported",
-    "agent_interface_shipped",
-    "mcp_in_production_issues"
-   ],
-   "n_signals": 8,
-   "person": {
-    "github": "developersdigest",
-    "name": "Developers Digest",
-    "bio": "developers.digest.ai@gmail.com",
-    "company_field": "@firecrawl",
-    "location": "",
-    "x_handle": "devdigest",
-    "website": "https://www.developersdigest.tech/",
-    "role": "Engineer",
-    "role_source": "github_bio",
-    "linkedin": ""
-   },
-   "top_signal": {
-    "signal_id": "agent_interface_shipped",
-    "signal_label": "Team is shipping an agent interface (MCP server, llms.txt, AGENTS.md, agent skills, WebMCP)",
-    "weight": 10,
-    "why_now_template": "They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it.",
-    "org": "firecrawl",
-    "repo": "firecrawl/firecrawl-mcp-server",
-    "title": "feat: rename Vault MCP tools to firecrawl_alexandria_{save,status,remix}",
-    "url": "https://github.com/firecrawl/firecrawl-mcp-server/pull/872",
-    "date": "2026-12-18",
-    "state": "closed",
-    "merged": true,
-    "author": "developersdigest",
-    "author_association": "MEMBER",
-    "comments": 0,
-    "reactions": 0,
-    "comments_url": "https://api.github.com/repos/firecrawl/firecrawl-mcp-server/issues/872/comments",
-    "excerpt": "## Summary Renames the creator MCP tools from Vault naming to Alexandria naming: - `firecrawl_vault_save` -> `firecrawl_alexandria_save` (annotation title: `Save to Alexandria`) - `firecrawl_vault_status` -> `firecrawl_alexandria_status` (annotation title: `Alexandria status`) - `firecrawl_remix` -> `firecrawl_alexandria_remix` (annotation title: `Remix an Alexandria item`) - Updates tool descript",
-    "score": 15.5
-   },
-   "other_signals": [
-    {
-     "signal_id": "agent_interface_shipped",
-     "title": "docs(mcp): lead Get Started with Claude Code setup and add an FAQ",
-     "url": "https://github.com/firecrawl/firecrawl-docs/pull/1920",
-     "date": "2026-12-16"
-    },
-    {
-     "signal_id": "agent_interface_shipped",
-     "title": "feat(mcp): preserve _meta on tools/call results and Vault status/remix details",
-     "url": "https://github.com/firecrawl/firecrawl-mcp-server/pull/850",
-     "date": "2026-12-15"
-    },
-    {
-     "signal_id": "agent_docs_work",
-     "title": "docs(mcp): lead Get Started with Claude Code setup and add an FAQ",
-     "url": "https://github.com/firecrawl/firecrawl-docs/pull/1920",
-     "date": "2026-12-16"
-    },
-    {
-     "signal_id": "mcp_in_production_issues",
-     "title": "Submitting ClickHouse Loom (self-hosted MCP context plane) to DevDex Eval",
-     "url": "https://github.com/firecrawl/benchmark-devdex/issues/24",
-     "date": "2026-12-19"
-    }
-   ],
-   "why_now": "They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it. Evidence: 8 agent-related PRs/issues in 30 days (agent_docs_work, agent_failure_reported, agent_interface_shipped, mcp_in_production_issues).",
-   "opener": "Saw firecrawl/firecrawl-mcp-server just merged \"feat: rename Vault MCP tools to firecrawl_alexandria_{save,status,remix}\" (2026-12-18). Curious: once it's live, how will you know if Claude Code or Cursor actually complete tasks with it?",
-   "channel": "Email (GitHub commit email / domain pattern) + X"
-  },
-  {
-   "rank": 12,
-   "company": "Sentry",
-   "domain": "sentry.io",
-   "github_org": "getsentry",
-   "account_score": 135.2,
-   "signal_families": [
-    "agent_failure_reported",
-    "agent_interface_shipped",
-    "mcp_in_production_issues"
-   ],
-   "n_signals": 8,
-   "person": {
-    "github": "alexander-alderman-webb",
-    "name": "Alex Alderman Webb",
-    "bio": "",
-    "company_field": "Sentry",
-    "location": "Vienna",
-    "x_handle": null,
-    "website": "",
-    "role": "Engineer (inferred from repo activity)",
-    "role_source": "github_bio",
-    "linkedin": ""
-   },
-   "top_signal": {
-    "signal_id": "agent_interface_shipped",
-    "signal_label": "Team is shipping an agent interface (MCP server, llms.txt, AGENTS.md, agent skills, WebMCP)",
-    "weight": 10,
-    "why_now_template": "They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it.",
-    "org": "getsentry",
-    "repo": "getsentry/sentry-python",
-    "title": "test(mcp): Drop error message assertions",
-    "url": "https://github.com/getsentry/sentry-python/pull/8593",
-    "date": "2026-12-21",
-    "state": "closed",
-    "merged": true,
-    "author": "alexander-alderman-webb",
-    "author_association": "COLLABORATOR",
-    "comments": 2,
-    "reactions": 0,
-    "comments_url": "https://api.github.com/repos/getsentry/sentry-python/issues/8593/comments",
-    "excerpt": "The weekly update fails because the error formatting of MCP messages changed https://github.com/getsentry/sentry-python/pull/8590 Asserting that the execution failed adds no value because the handler fails by design.",
-    "score": 15.6
-   },
-   "other_signals": [
-    {
-     "signal_id": "agent_interface_shipped",
-     "title": "feat(mcp): Record the project IDs of each side quest",
-     "url": "https://github.com/getsentry/toolkit/pull/3416",
-     "date": "2026-12-21"
-    },
-    {
-     "signal_id": "mcp_in_production_issues",
-     "title": "Vercel AI: execute_tool spans stay \"ok\" when an MCP tool returns isError: true (while Sentry's own mcp.server span says error)",
-     "url": "https://github.com/getsentry/sentry-javascript/issues/27580",
-     "date": "2026-12-17"
-    },
-    {
-     "signal_id": "agent_interface_shipped",
-     "title": "fix(mcp): Name the right crons settings in the crons tip",
-     "url": "https://github.com/getsentry/toolkit/pull/3386",
-     "date": "2026-12-18"
-    },
-    {
-     "signal_id": "agent_failure_reported",
-     "title": "Bundled Pi model catalog outdated",
-     "url": "https://github.com/getsentry/warden/issues/661",
-     "date": "2026-12-15"
-    }
-   ],
-   "why_now": "They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it. Evidence: 8 agent-related PRs/issues in 30 days (agent_failure_reported, agent_interface_shipped, mcp_in_production_issues).",
-   "opener": "Saw getsentry/sentry-python just merged \"test(mcp): Drop error message assertions\" (2026-12-21). Curious: once it's live, how will you know if Claude Code or Cursor actually complete tasks with it?",
-   "channel": "Email + LinkedIn search"
-  },
-  {
-   "rank": 13,
-   "company": "Agora.io",
-   "domain": "agora.io",
-   "github_org": "AgoraIO",
-   "account_score": 132.8,
-   "signal_families": [
-    "agent_docs_work",
-    "agent_failure_reported",
-    "agent_interface_shipped",
-    "mcp_in_production_issues"
-   ],
-   "n_signals": 7,
    "person": {
     "github": "Jiayi-Ye02",
     "name": "Jiayi-Ye02",
@@ -973,44 +381,118 @@
     "reactions": 0,
     "comments_url": "https://api.github.com/repos/AgoraIO/docs-portal/issues/1734/comments",
     "excerpt": "## Summary - Use each English or Chinese page\u2019s own description as a single-line lead after the title and discovery/version metadata. Skip missing or blank summaries and introductions that already start with the same text. - Include the same text beside each published Markdown link in the section indexes under /llms.txt. Platform views inherit their canonical guide's summary. Index splitting count",
-    "score": 16.59
+    "score": 15.45
    },
    "other_signals": [
+    {
+     "signal_id": "agent_docs_work",
+     "title": "docs(ai): record the region and v2 support decisions",
+     "url": "https://github.com/AgoraIO/agora-agents-ts/pull/156",
+     "date": "2026-12-22"
+    },
+    {
+     "signal_id": "agent_docs_work",
+     "title": "docs(ai): record the region and v2 support decisions",
+     "url": "https://github.com/AgoraIO/agora-agents-python/pull/147",
+     "date": "2026-12-22"
+    },
+    {
+     "signal_id": "agent_docs_work",
+     "title": "docs(ai): record the region and v2 support decisions",
+     "url": "https://github.com/AgoraIO/agora-agents-go/pull/152",
+     "date": "2026-12-22"
+    },
     {
      "signal_id": "agent_failure_reported",
      "title": "[Docs]: Add Fish Audio Realtime-1 Mini and Gemini ASR models for Agents SDK v2.17",
      "url": "https://github.com/AgoraIO/docs-portal/issues/1675",
      "date": "2026-12-15"
-    },
-    {
-     "signal_id": "agent_docs_work",
-     "title": "docs: add a voice agent to an existing app with AI coding assistants",
-     "url": "https://github.com/AgoraIO/docs-portal/pull/1733",
-     "date": "2026-12-17"
-    },
-    {
-     "signal_id": "mcp_in_production_issues",
-     "title": "[P2] V3: Assess direct MCP tools for V3 Platform operations",
-     "url": "https://github.com/AgoraIO/cli/issues/108",
-     "date": "2026-12-18"
-    },
-    {
-     "signal_id": "agent_failure_reported",
-     "title": "[Docs]: Review English Analytics MCP setup and verification fixes (#1630)",
-     "url": "https://github.com/AgoraIO/docs-portal/issues/1632",
-     "date": "2026-12-09"
     }
    ],
-   "why_now": "They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it. Evidence: 7 agent-related PRs/issues in 30 days (agent_docs_work, agent_failure_reported, agent_interface_shipped, mcp_in_production_issues).",
+   "why_now": "They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it. Evidence: 9 agent-related PRs/issues in 30 days (agent_docs_work, agent_failure_reported, agent_interface_shipped, mcp_in_production_issues).",
    "opener": "Saw AgoraIO/docs-portal just merged \"feat: include English and Chinese page descriptions in Markdown and llms.txt section index\" (2026-12-17). Curious: once it's live, how will you know if Claude Code or Cursor actually complete tasks with it?",
    "channel": "Email + LinkedIn search"
   },
   {
-   "rank": 14,
-   "company": "Datadog, Inc.",
-   "domain": "datadoghq.com",
-   "github_org": "DataDog",
-   "account_score": 129.4,
+   "rank": 6,
+   "company": "Sentry",
+   "domain": "sentry.io",
+   "github_org": "getsentry",
+   "account_score": 172.4,
+   "signal_families": [
+    "agent_failure_reported",
+    "agent_interface_shipped",
+    "mcp_in_production_issues"
+   ],
+   "n_signals": 9,
+   "person": {
+    "github": "dcramer",
+    "name": "David Cramer",
+    "bio": "@getsentry",
+    "company_field": "@getsentry",
+    "location": "San Francisco, CA",
+    "x_handle": "zeeg",
+    "website": "https://cra.mr",
+    "role": "Engineer (inferred from repo activity)",
+    "role_source": "github_bio",
+    "linkedin": ""
+   },
+   "top_signal": {
+    "signal_id": "agent_interface_shipped",
+    "signal_label": "Team is shipping an agent interface (MCP server, llms.txt, AGENTS.md, agent skills, WebMCP)",
+    "weight": 10,
+    "why_now_template": "They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it.",
+    "org": "getsentry",
+    "repo": "getsentry/junior",
+    "title": "feat(mcp-gateway): Give other agents Junior's tools, accounts, and skills",
+    "url": "https://github.com/getsentry/junior/pull/5985",
+    "date": "2026-12-21",
+    "state": "closed",
+    "merged": true,
+    "author": "dcramer",
+    "author_association": "COLLABORATOR",
+    "comments": 2,
+    "reactions": 0,
+    "comments_url": "https://api.github.com/repos/getsentry/junior/issues/5985/comments",
+    "excerpt": "Adds an MCP server at `/api/mcp-gateway` that gives other agents, such as Claude Code and Codex, the MCP tools, connected accounts, and skills of Junior's plugins. A person signs in to it the same way as to Junior. Each call uses that person's account, or the service account where the plugin allows it, and the agent never gets a provider token. The gateway is off until a deployment lists the agent",
+    "score": 23.24
+   },
+   "other_signals": [
+    {
+     "signal_id": "agent_failure_reported",
+     "title": "AI Agents cost: Anthropic 1-hour cache writes priced at the 5-minute rate",
+     "url": "https://github.com/getsentry/sentry/issues/135693",
+     "date": "2026-12-21"
+    },
+    {
+     "signal_id": "agent_interface_shipped",
+     "title": "test(cloudflare): Move the cloudflare-mcp E2E app to an integration test",
+     "url": "https://github.com/getsentry/sentry-javascript/pull/27745",
+     "date": "2026-12-22"
+    },
+    {
+     "signal_id": "mcp_in_production_issues",
+     "title": "Vercel AI: execute_tool spans stay \"ok\" when an MCP tool returns isError: true (while Sentry's own mcp.server span says error)",
+     "url": "https://github.com/getsentry/sentry-javascript/issues/27580",
+     "date": "2026-12-17"
+    },
+    {
+     "signal_id": "mcp_in_production_issues",
+     "title": "Hosted MCP: 30-day OAuth expiration breaks unattended automations and Claude Code routines",
+     "url": "https://github.com/getsentry/toolkit/issues/3439",
+     "date": "2026-12-22"
+    }
+   ],
+   "why_now": "They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it. Evidence: 9 agent-related PRs/issues in 30 days (agent_failure_reported, agent_interface_shipped, mcp_in_production_issues).",
+   "opener": "Saw getsentry/junior just merged \"feat(mcp-gateway): Give other agents Junior's tools, accounts, and skills\" (2026-12-21). Curious: once it's live, how will you know if Claude Code or Cursor actually complete tasks with it?",
+   "channel": "Email (GitHub commit email / domain pattern) + X"
+  },
+  {
+   "rank": 7,
+   "company": "Firecrawl",
+   "domain": "firecrawl.dev",
+   "github_org": "firecrawl",
+   "account_score": 163.7,
    "signal_families": [
     "agent_docs_work",
     "agent_failure_reported",
@@ -1019,11 +501,11 @@
    ],
    "n_signals": 8,
    "person": {
-    "github": "hestonhoffman",
-    "name": "Heston Hoffman",
+    "github": "rakshith48",
+    "name": "Rakshith Ramprakash",
     "bio": "",
     "company_field": "",
-    "location": "Portland, OR",
+    "location": "Sydney",
     "x_handle": null,
     "website": "",
     "role": "Engineer (inferred from repo activity)",
@@ -1035,57 +517,274 @@
     "signal_label": "Team is shipping an agent interface (MCP server, llms.txt, AGENTS.md, agent skills, WebMCP)",
     "weight": 10,
     "why_now_template": "They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it.",
-    "org": "datadog",
-    "repo": "DataDog/documentation",
-    "title": "[DOCS-16702] Update Access Control for MCP",
-    "url": "https://github.com/DataDog/documentation/pull/43147",
-    "date": "2026-12-17",
+    "org": "firecrawl",
+    "repo": "firecrawl/firecrawl-mcp-server",
+    "title": "feat: remove firecrawl_agent tools from MCP",
+    "url": "https://github.com/firecrawl/firecrawl-mcp-server/pull/887",
+    "date": "2026-12-22",
     "state": "closed",
     "merged": true,
-    "author": "hestonhoffman",
+    "author": "rakshith48",
     "author_association": "COLLABORATOR",
-    "comments": 1,
+    "comments": 0,
     "reactions": 0,
-    "comments_url": "https://api.github.com/repos/DataDog/documentation/issues/43147/comments",
-    "excerpt": "## [DOCS-16702] [GovCloud] Access Control for MCP: mark as Not Supported on US1-FED and US2-FED **Jira:** [DOCS-16702](https://datadoghq.atlassian.net/browse/DOCS-16702) **Changes:** Placed `mcp_server` (front-matter) in hugo/content/en/account_management/rbac/mcp_access.md. [DOCS-16702]: https://datadoghq.atlassian.net/browse/DOCS-16702?atlOrigin=eyJpIjoiNWRkNTljNzYxNjVmNDY3MDlhMDU5Y2ZhYzA5YTRkZj",
-    "score": 16.59
+    "comments_url": "https://api.github.com/repos/firecrawl/firecrawl-mcp-server/issues/887/comments",
+    "excerpt": "## Why Per the Dec 22 2026 decision in [#team-core-platform](https://firecrawldev.slack.com/archives/C0CFT9J659Q/p1797892602812359), we are winding down `/agent` starting by removing it from MCP and ChatGPT now while giving existing API users time to migrate. The `/v2/agent` API endpoint itself is unchanged. ## What changed - **Removed tools:** dropped `firecrawl_agent` and `firecrawl_agent_status",
+    "score": 19.2
    },
    "other_signals": [
     {
      "signal_id": "agent_interface_shipped",
-     "title": "Add Datadog MCP server configuration",
-     "url": "https://github.com/DataDog/dd-sdk-kotlin-multiplatform/pull/380",
-     "date": "2026-12-17"
+     "title": "docs(mcp): add official Perplexity connector to MCP and Alexandria pages",
+     "url": "https://github.com/firecrawl/firecrawl-docs/pull/1957",
+     "date": "2026-12-22"
     },
     {
      "signal_id": "agent_interface_shipped",
-     "title": "Give AI agents the MCP Server endpoint near the top of the MCP pages",
-     "url": "https://github.com/DataDog/documentation/pull/43214",
-     "date": "2026-12-18"
-    },
-    {
-     "signal_id": "mcp_in_production_issues",
-     "title": "Request: add pyxcp 0.31.1/0.31.2 and zotero-mcp-server 0.18.1 (compromised releases, Dec 2026)",
-     "url": "https://github.com/DataDog/malicious-software-packages-dataset/issues/777",
-     "date": "2026-12-15"
+     "title": "feat(mcp): add opt-in creator card to firecrawl_search results",
+     "url": "https://github.com/firecrawl/firecrawl-mcp-server/pull/886",
+     "date": "2026-12-21"
     },
     {
      "signal_id": "agent_docs_work",
-     "title": "[APPSEC-72656] Document AI Guard MCP tool-call evaluation",
-     "url": "https://github.com/DataDog/documentation/pull/43256",
-     "date": "2026-12-21"
+     "title": "docs(mcp): lead Get Started with Claude Code setup and add an FAQ",
+     "url": "https://github.com/firecrawl/firecrawl-docs/pull/1920",
+     "date": "2026-12-16"
+    },
+    {
+     "signal_id": "mcp_in_production_issues",
+     "title": "Submitting ClickHouse Loom (self-hosted MCP context plane) to DevDex Eval",
+     "url": "https://github.com/firecrawl/benchmark-devdex/issues/24",
+     "date": "2026-12-19"
     }
    ],
    "why_now": "They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it. Evidence: 8 agent-related PRs/issues in 30 days (agent_docs_work, agent_failure_reported, agent_interface_shipped, mcp_in_production_issues).",
-   "opener": "Saw DataDog/documentation just merged \"[DOCS-16702] Update Access Control for MCP\" (2026-12-17). Curious: once it's live, how will you know if Claude Code or Cursor actually complete tasks with it?",
+   "opener": "Saw firecrawl/firecrawl-mcp-server just merged \"feat: remove firecrawl_agent tools from MCP\" (2026-12-22). Curious: once it's live, how will you know if Claude Code or Cursor actually complete tasks with it?",
    "channel": "Email + LinkedIn search"
   },
   {
-   "rank": 15,
+   "rank": 8,
+   "company": "Tyk Technologies",
+   "domain": "tyk.io",
+   "github_org": "TykTechnologies",
+   "account_score": 160.2,
+   "signal_families": [
+    "agent_docs_work",
+    "agent_interface_shipped",
+    "mcp_in_production_issues"
+   ],
+   "n_signals": 7,
+   "person": {
+    "github": "lonelycode",
+    "name": "Martin Buhr",
+    "bio": "",
+    "company_field": "Tyk Technologies",
+    "location": "London",
+    "x_handle": null,
+    "website": "https://tyk.io",
+    "role": "Founder & CEO (to verify)",
+    "role_source": "public profile, to verify via Apollo/Crustdata",
+    "linkedin": "",
+    "source": "public profile, to verify via Apollo/Crustdata"
+   },
+   "top_signal": {
+    "signal_id": "agent_interface_shipped",
+    "signal_label": "Team is shipping an agent interface (MCP server, llms.txt, AGENTS.md, agent skills, WebMCP)",
+    "weight": 10,
+    "why_now_template": "They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it.",
+    "org": "tyktechnologies",
+    "repo": "TykTechnologies/ai-studio",
+    "title": "feat(mcp): MCP servers say who governs access to them (TAS-125, znqr.46)",
+    "url": "https://github.com/TykTechnologies/ai-studio/pull/1708",
+    "date": "2026-12-22",
+    "state": "closed",
+    "merged": true,
+    "author": "lonelycode",
+    "author_association": "MEMBER",
+    "comments": 5,
+    "reactions": 1,
+    "comments_url": "https://api.github.com/repos/TykTechnologies/ai-studio/issues/1708/comments",
+    "excerpt": "## Summary TAS-125 (bead znqr.46). Admins and portal users can now see who governs access to each Tyk MCP server. The agent Suspend and Revoke confirmations say which of the agent's MCP servers the action does not reach. ### The rule: `models.MCPGovernanceMode` (models/mcp_governance.go) This is the only place the rule is written. znqr.71 calls it. **A server is as weakly governed as its weakest s",
+    "score": 22.8
+   },
+   "other_signals": [
+    {
+     "signal_id": "agent_docs_work",
+     "title": "docs(identity): an agent's minimum assurance has the edition and Microgateway checks (TAS-123)",
+     "url": "https://github.com/TykTechnologies/ai-studio/pull/1727",
+     "date": "2026-12-22"
+    },
+    {
+     "signal_id": "agent_docs_work",
+     "title": "docs(identity): agent identity overview, spec and changelog (TAS-84, znqr.50)",
+     "url": "https://github.com/TykTechnologies/ai-studio/pull/1713",
+     "date": "2026-12-22"
+    },
+    {
+     "signal_id": "agent_docs_work",
+     "title": "docs(identity): agent screens, chat-only project tools, user tokens on Microgateways (TAS-84)",
+     "url": "https://github.com/TykTechnologies/ai-studio/pull/1738",
+     "date": "2026-12-22"
+    },
+    {
+     "signal_id": "mcp_in_production_issues",
+     "title": "MCP proxy with OR authentication drops the WWW-Authenticate resource_metadata header on 401",
+     "url": "https://github.com/TykTechnologies/tyk/issues/9079",
+     "date": "2026-12-13"
+    }
+   ],
+   "why_now": "They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it. Evidence: 7 agent-related PRs/issues in 30 days (agent_docs_work, agent_interface_shipped, mcp_in_production_issues).",
+   "opener": "Saw TykTechnologies/ai-studio just merged \"feat(mcp): MCP servers say who governs access to them (TAS-125, znqr.46)\" (2026-12-22). Curious: once it's live, how will you know if Claude Code or Cursor actually complete tasks with it?",
+   "channel": "Email + LinkedIn search"
+  },
+  {
+   "rank": 9,
+   "company": "Cube",
+   "domain": "cube.dev",
+   "github_org": "cube-js",
+   "account_score": 149.6,
+   "signal_families": [
+    "agent_docs_work",
+    "agent_interface_shipped"
+   ],
+   "n_signals": 4,
+   "person": {
+    "github": "igorlukanin",
+    "name": "Igor Lukanin",
+    "bio": "Head of Product @cube-js. Cinephile, space exploration enthusiast \ud83d\udc68\u200d\ud83d\ude80",
+    "company_field": "Cube Dev",
+    "location": "Netherlands",
+    "x_handle": "igorlukanin",
+    "website": "",
+    "role": "Developer Relations lead (to verify)",
+    "role_source": "public profile, to verify via Apollo/Crustdata",
+    "linkedin": "",
+    "source": "public profile, to verify via Apollo/Crustdata"
+   },
+   "top_signal": {
+    "signal_id": "agent_interface_shipped",
+    "signal_label": "Team is shipping an agent interface (MCP server, llms.txt, AGENTS.md, agent skills, WebMCP)",
+    "weight": 10,
+    "why_now_template": "They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it.",
+    "org": "cube-js",
+    "repo": "cube-js/cube",
+    "title": "docs: GitHub in the MCP connector directory",
+    "url": "https://github.com/cube-js/cube/pull/14321",
+    "date": "2026-12-22",
+    "state": "closed",
+    "merged": true,
+    "author": "igorlukanin",
+    "author_association": "MEMBER",
+    "comments": 6,
+    "reactions": 0,
+    "comments_url": "https://api.github.com/repos/cube-js/cube/issues/14321/comments",
+    "excerpt": "## Summary The MCP connector directory has a GitHub card. This PR updates [MCP Connectors](https://docs.cube.dev/admin/ai/mcp-connectors#adding-a-connector) to match: - **Directory list:** adds GitHub to the list of directory connectors. - **Screenshot:** retakes the directory screenshot in light and dark with the GitHub card, framed with the docs screenshot helper, and adds GitHub to the alt text",
+    "score": 36.48
+   },
+   "other_signals": [
+    {
+     "signal_id": "agent_interface_shipped",
+     "title": "docs: Move dialog, workspace search and MCP interactive view screenshots",
+     "url": "https://github.com/cube-js/cube/pull/14212",
+     "date": "2026-12-19"
+    },
+    {
+     "signal_id": "agent_interface_shipped",
+     "title": "docs: MCP connector tool titles, badges and search",
+     "url": "https://github.com/cube-js/cube/pull/14141",
+     "date": "2026-12-19"
+    },
+    {
+     "signal_id": "agent_docs_work",
+     "title": "docs: agent query timeout on MCP result pages, chart CSV and Load all results",
+     "url": "https://github.com/cube-js/cube/pull/14303",
+     "date": "2026-12-21"
+    }
+   ],
+   "why_now": "They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it. Evidence: 4 agent-related PRs/issues in 30 days (agent_docs_work, agent_interface_shipped).",
+   "opener": "Saw cube-js/cube just merged \"docs: GitHub in the MCP connector directory\" (2026-12-22). Curious: once it's live, how will you know if Claude Code or Cursor actually complete tasks with it?",
+   "channel": "Email (GitHub commit email / domain pattern) + X"
+  },
+  {
+   "rank": 10,
+   "company": "LangChain",
+   "domain": "www.langchain.com",
+   "github_org": "langchain-ai",
+   "account_score": 144.5,
+   "signal_families": [
+    "agent_failure_reported",
+    "agent_interface_shipped",
+    "mcp_in_production_issues"
+   ],
+   "n_signals": 8,
+   "person": {
+    "github": "mdrxy",
+    "name": "Mason Daugherty",
+    "bio": "Engineering @langchain-ai",
+    "company_field": "",
+    "location": "Cambridge, MA",
+    "x_handle": "masondrxy",
+    "website": "mdrxy.com",
+    "role": "Engineer",
+    "role_source": "github_bio",
+    "linkedin": ""
+   },
+   "top_signal": {
+    "signal_id": "agent_interface_shipped",
+    "signal_label": "Team is shipping an agent interface (MCP server, llms.txt, AGENTS.md, agent skills, WebMCP)",
+    "weight": 10,
+    "why_now_template": "They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it.",
+    "org": "langchain-ai",
+    "repo": "langchain-ai/deepagents",
+    "title": "fix(code): review resolved MCP tool calls in Auto mode",
+    "url": "https://github.com/langchain-ai/deepagents/pull/8758",
+    "date": "2026-12-21",
+    "state": "closed",
+    "merged": true,
+    "author": "mdrxy",
+    "author_association": "MEMBER",
+    "comments": 0,
+    "reactions": 0,
+    "comments_url": "https://api.github.com/repos/langchain-ai/deepagents/issues/8758/comments",
+    "excerpt": "Auto mode now reviews MCP tools found through tool search instead of falling back to Manual because of a mismatched tool name. --- - Auto was building its approval plan for `call_tool`, but the approval check saw the resolved MCP tool name. - Run tool search inside Auto's model-call wrapper so the plan and the approval check see the same call. The regression test covers both allowing and denying t",
+    "score": 17.88
+   },
+   "other_signals": [
+    {
+     "signal_id": "agent_interface_shipped",
+     "title": "fix(code): keep conversation state out of the MCP tool middleware's trace span",
+     "url": "https://github.com/langchain-ai/deepagents/pull/8666",
+     "date": "2026-12-21"
+    },
+    {
+     "signal_id": "agent_interface_shipped",
+     "title": "test(code): give the MCP startup deadline tests time to reach the server",
+     "url": "https://github.com/langchain-ai/deepagents/pull/8736",
+     "date": "2026-12-21"
+    },
+    {
+     "signal_id": "mcp_in_production_issues",
+     "title": "[deepagents]: Browser use: worked example of Playwright MCP on a remote CDP browser",
+     "url": "https://github.com/langchain-ai/docs/issues/8836",
+     "date": "2026-12-15"
+    },
+    {
+     "signal_id": "mcp_in_production_issues",
+     "title": "Incompatibility in dependencies between mcp >= 2.3 and pydantic <=2.10",
+     "url": "https://github.com/langchain-ai/langchain/issues/42488",
+     "date": "2026-12-15"
+    }
+   ],
+   "why_now": "They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it. Evidence: 8 agent-related PRs/issues in 30 days (agent_failure_reported, agent_interface_shipped, mcp_in_production_issues).",
+   "opener": "Saw langchain-ai/deepagents just merged \"fix(code): review resolved MCP tool calls in Auto mode\" (2026-12-21). Curious: once it's live, how will you know if Claude Code or Cursor actually complete tasks with it?",
+   "channel": "Email (GitHub commit email / domain pattern) + X"
+  },
+  {
+   "rank": 11,
    "company": "crewAI",
    "domain": "crewai.com",
    "github_org": "crewAIInc",
-   "account_score": 129.4,
+   "account_score": 122.4,
    "signal_families": [
     "agent_failure_reported",
     "agent_interface_shipped",
@@ -1122,14 +821,14 @@
     "reactions": 0,
     "comments_url": "https://api.github.com/repos/crewAIInc/crewAI/issues/11059/comments",
     "excerpt": "crewAI installed the MCP SDK for five client calls and three transports, and the SDK brought a web server stack with it: 11 packages in every default install. crewAI now speaks the protocol with its own client on httpx and the standard library, so `mcp` leaves `crewai`'s dependencies (85 \u2192 74 installed packages). A tool result containing U+2028, U+2029 or U+0085 also no longer hangs the call on th",
-    "score": 14.52
+    "score": 13.52
    },
    "other_signals": [
     {
      "signal_id": "agent_failure_reported",
-     "title": "Docs: llm/tool hooks guide examples fail (missing imports, removed decorators)",
-     "url": "https://github.com/crewAIInc/crewAI/issues/10564",
-     "date": "2026-12-14"
+     "title": "[BUG] A2AServerConfig.auth is documented as defaulting to SimpleTokenAuth, but no auth is applied",
+     "url": "https://github.com/crewAIInc/crewAI/issues/11226",
+     "date": "2026-12-22"
     },
     {
      "signal_id": "agent_failure_reported",
@@ -1153,6 +852,300 @@
    "why_now": "They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it. Evidence: 7 agent-related PRs/issues in 30 days (agent_failure_reported, agent_interface_shipped, mcp_in_production_issues).",
    "opener": "Saw crewAIInc/crewAI just merged \"feat(mcp): replace the mcp sdk with crewai's own client\" (2026-12-20). Curious: once it's live, how will you know if Claude Code or Cursor actually complete tasks with it?",
    "channel": "Email (GitHub commit email / domain pattern) + X"
+  },
+  {
+   "rank": 12,
+   "company": "Upstash",
+   "domain": "upstash.com",
+   "github_org": "upstash",
+   "account_score": 105.3,
+   "signal_families": [
+    "agent_interface_shipped",
+    "mcp_in_production_issues"
+   ],
+   "n_signals": 6,
+   "person": {
+    "github": "alitariksahin",
+    "name": "Ali Tar\u0131k \u015eahin",
+    "bio": "DX - @upstash",
+    "company_field": "",
+    "location": "Istanbul/Turkey",
+    "x_handle": null,
+    "website": "",
+    "role": "Developer Experience",
+    "role_source": "github_bio",
+    "linkedin": ""
+   },
+   "top_signal": {
+    "signal_id": "agent_interface_shipped",
+    "signal_label": "Team is shipping an agent interface (MCP server, llms.txt, AGENTS.md, agent skills, WebMCP)",
+    "weight": 10,
+    "why_now_template": "They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it.",
+    "org": "upstash",
+    "repo": "upstash/mcp-box",
+    "title": "MCP Box 0.3.0 \u2014 Update servers from the project folder, manage settings from the CLI and share tool docs",
+    "url": "https://github.com/upstash/mcp-box/pull/8",
+    "date": "2026-12-22",
+    "state": "closed",
+    "merged": true,
+    "author": "alitariksahin",
+    "author_association": "COLLABORATOR",
+    "comments": 0,
+    "reactions": 0,
+    "comments_url": "https://api.github.com/repos/upstash/mcp-box/issues/8/comments",
+    "excerpt": "## What changes and why? MCP Box 0.3.0 lets developers and agents deploy, update and manage a local MCP server from its project folder. - Run `npx @upstash/mcp-box deploy` again to update a single linked server in place. The update keeps URLs, Redis and remote settings. Use `--name` for a separate deployment. An empty folder offers an editable weather example. - Manage tools, rate limits, runtime ",
+    "score": 19.2
+   },
+   "other_signals": [
+    {
+     "signal_id": "agent_interface_shipped",
+     "title": "CTX7-4822: Give MCP task clients a first code index sooner",
+     "url": "https://github.com/upstash/context7/pull/4325",
+     "date": "2026-12-22"
+    },
+    {
+     "signal_id": "agent_interface_shipped",
+     "title": "Deploy local MCP servers with a guided CLI, dashboard and tool docs",
+     "url": "https://github.com/upstash/mcp-box/pull/6",
+     "date": "2026-12-21"
+    },
+    {
+     "signal_id": "mcp_in_production_issues",
+     "title": "[Bug] Remote MCP tools/list response stalls at ~16 KB when experimental tools are enabled",
+     "url": "https://github.com/upstash/context7/issues/4294",
+     "date": "2026-12-20"
+    },
+    {
+     "signal_id": "mcp_in_production_issues",
+     "title": "Context7 MCP v4.9.15 is listed on mcpget, install verified",
+     "url": "https://github.com/upstash/context7/issues/4271",
+     "date": "2026-12-18"
+    }
+   ],
+   "why_now": "They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it. Evidence: 6 agent-related PRs/issues in 30 days (agent_interface_shipped, mcp_in_production_issues).",
+   "opener": "Saw upstash/mcp-box just merged \"MCP Box 0.3.0 \u2014 Update servers from the project folder, manage settings from the CLI and s\" (2026-12-22). Curious: once it's live, how will you know if Claude Code or Cursor actually complete tasks with it?",
+   "channel": "Email + LinkedIn search"
+  },
+  {
+   "rank": 13,
+   "company": "PostHog",
+   "domain": "posthog.com",
+   "github_org": "PostHog",
+   "account_score": 98.8,
+   "signal_families": [
+    "agent_failure_reported",
+    "agent_interface_shipped",
+    "mcp_in_production_issues"
+   ],
+   "n_signals": 5,
+   "person": {
+    "github": "rafaeelaudibert",
+    "name": "Rafael Audibert",
+    "bio": "26yo, Porto Alegre, Brazil, Product Engineer @ PostHog",
+    "company_field": "@posthog",
+    "location": "Porto Alegre/RS, Brazil",
+    "x_handle": "rafaaudibert",
+    "website": "https://www.rafaaudibert.dev",
+    "role": "Product",
+    "role_source": "github_bio",
+    "linkedin": ""
+   },
+   "top_signal": {
+    "signal_id": "agent_interface_shipped",
+    "signal_label": "Team is shipping an agent interface (MCP server, llms.txt, AGENTS.md, agent skills, WebMCP)",
+    "weight": 10,
+    "why_now_template": "They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it.",
+    "org": "posthog",
+    "repo": "PostHog/posthog.com",
+    "title": "docs(mcp): add Cloudflare and Okta hints for enterprise auth",
+    "url": "https://github.com/PostHog/posthog.com/pull/23931",
+    "date": "2026-12-21",
+    "state": "closed",
+    "merged": true,
+    "author": "rafaeelaudibert",
+    "author_association": "MEMBER",
+    "comments": 3,
+    "reactions": 1,
+    "comments_url": "https://api.github.com/repos/PostHog/posthog.com/issues/23931/comments",
+    "excerpt": "## Changes PostHog supports enterprise-managed authorization (EMA) with Okta. The docs do not tell Cloudflare customers how to use it. This PR adds that information. - The EMA page has a new **Cloudflare MCP server portals** section. It lists the PostHog, Cloudflare, and Okta steps, and links to Cloudflare's docs. - The issuer URL steps tell Okta customers to use the org URL, not a custom authoriz",
+    "score": 28.6
+   },
+   "other_signals": [
+    {
+     "signal_id": "mcp_in_production_issues",
+     "title": "Add Fidaryn Code to the supported code editors on the MCP docs page",
+     "url": "https://github.com/PostHog/posthog/issues/150472",
+     "date": "2026-12-17"
+    },
+    {
+     "signal_id": "agent_failure_reported",
+     "title": "Merge gate: deny when the hook throws, so a crash fails closed",
+     "url": "https://github.com/PostHog/hedge/issues/788",
+     "date": "2026-12-14"
+    },
+    {
+     "signal_id": "mcp_in_production_issues",
+     "title": "PostHog MCP not available in local sessions: `\"placement\": \"server\"` in `mcp.json`",
+     "url": "https://github.com/PostHog/ai-plugin/issues/353",
+     "date": "2026-12-21"
+    },
+    {
+     "signal_id": "mcp_in_production_issues",
+     "title": "Feature request: mcp analytics - link to a single session",
+     "url": "https://github.com/PostHog/posthog/issues/150485",
+     "date": "2026-12-18"
+    }
+   ],
+   "why_now": "They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it. Evidence: 5 agent-related PRs/issues in 30 days (agent_failure_reported, agent_interface_shipped, mcp_in_production_issues).",
+   "opener": "Saw PostHog/posthog.com just merged \"docs(mcp): add Cloudflare and Okta hints for enterprise auth\" (2026-12-21). Curious: once it's live, how will you know if Claude Code or Cursor actually complete tasks with it?",
+   "channel": "Email (GitHub commit email / domain pattern) + X"
+  },
+  {
+   "rank": 14,
+   "company": "ClickHouse",
+   "domain": "clickhouse.com",
+   "github_org": "ClickHouse",
+   "account_score": 97.1,
+   "signal_families": [
+    "agent_interface_shipped",
+    "mcp_in_production_issues"
+   ],
+   "n_signals": 6,
+   "person": {
+    "github": "alex-clickhouse",
+    "name": "Alex Soffronow Pagonidis",
+    "bio": "",
+    "company_field": "@ClickHouse",
+    "location": "",
+    "x_handle": null,
+    "website": "",
+    "role": "Engineer (inferred from repo activity)",
+    "role_source": "github_bio",
+    "linkedin": ""
+   },
+   "top_signal": {
+    "signal_id": "agent_interface_shipped",
+    "signal_label": "Team is shipping an agent interface (MCP server, llms.txt, AGENTS.md, agent skills, WebMCP)",
+    "weight": 10,
+    "why_now_template": "They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it.",
+    "org": "clickhouse",
+    "repo": "ClickHouse/nerve",
+    "title": "Onboarding: suggest MCP servers that fit the work",
+    "url": "https://github.com/ClickHouse/nerve/pull/932",
+    "date": "2026-12-22",
+    "state": "closed",
+    "merged": true,
+    "author": "alex-clickhouse",
+    "author_association": "COLLABORATOR",
+    "comments": 3,
+    "reactions": 0,
+    "comments_url": "https://api.github.com/repos/ClickHouse/nerve/issues/932/comments",
+    "excerpt": "## What The onboarding conversation suggests MCP servers that fit the agent's work. A new step in the hidden onboarding prompt, between the questions and the plan: 1. When the agent knows the work, it calls `get_agent_info` of the hosting platform's MCP server, while the explorer runs. The result lists the MCP servers that are offered to the agent, on or off. 2. Just before the plan, it suggests a",
+    "score": 17.4
+   },
+   "other_signals": [
+    {
+     "signal_id": "agent_interface_shipped",
+     "title": "The MCP reference states the tools/list schema size",
+     "url": "https://github.com/ClickHouse/loom/pull/5865",
+     "date": "2026-12-22"
+    },
+    {
+     "signal_id": "agent_interface_shipped",
+     "title": "Continue an Antigravity turn when an MCP server does not load",
+     "url": "https://github.com/ClickHouse/nerve/pull/933",
+     "date": "2026-12-22"
+    },
+    {
+     "signal_id": "mcp_in_production_issues",
+     "title": "Expose Postgres JWT providers and MCP access in the CLI (#1635)",
+     "url": "https://github.com/ClickHouse/clickhousectl/issues/1639",
+     "date": "2026-12-21"
+    },
+    {
+     "signal_id": "mcp_in_production_issues",
+     "title": "Serve an MCP Server Card at /mcp/server-card for pre-connection discovery",
+     "url": "https://github.com/ClickHouse/loom/issues/4368",
+     "date": "2026-12-16"
+    }
+   ],
+   "why_now": "They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it. Evidence: 6 agent-related PRs/issues in 30 days (agent_interface_shipped, mcp_in_production_issues).",
+   "opener": "Saw ClickHouse/nerve just merged \"Onboarding: suggest MCP servers that fit the work\" (2026-12-22). Curious: once it's live, how will you know if Claude Code or Cursor actually complete tasks with it?",
+   "channel": "Email + LinkedIn search"
+  },
+  {
+   "rank": 15,
+   "company": "Datadog, Inc.",
+   "domain": "datadoghq.com",
+   "github_org": "DataDog",
+   "account_score": 93.8,
+   "signal_families": [
+    "agent_failure_reported",
+    "agent_interface_shipped",
+    "mcp_in_production_issues"
+   ],
+   "n_signals": 7,
+   "person": {
+    "github": "hestonhoffman",
+    "name": "Heston Hoffman",
+    "bio": "",
+    "company_field": "",
+    "location": "Portland, OR",
+    "x_handle": null,
+    "website": "",
+    "role": "Engineer (inferred from repo activity)",
+    "role_source": "github_bio",
+    "linkedin": ""
+   },
+   "top_signal": {
+    "signal_id": "agent_interface_shipped",
+    "signal_label": "Team is shipping an agent interface (MCP server, llms.txt, AGENTS.md, agent skills, WebMCP)",
+    "weight": 10,
+    "why_now_template": "They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it.",
+    "org": "datadog",
+    "repo": "DataDog/documentation",
+    "title": "[DOCS-16702] Update Access Control for MCP",
+    "url": "https://github.com/DataDog/documentation/pull/43147",
+    "date": "2026-12-17",
+    "state": "closed",
+    "merged": true,
+    "author": "hestonhoffman",
+    "author_association": "COLLABORATOR",
+    "comments": 1,
+    "reactions": 0,
+    "comments_url": "https://api.github.com/repos/DataDog/documentation/issues/43147/comments",
+    "excerpt": "## [DOCS-16702] [GovCloud] Access Control for MCP: mark as Not Supported on US1-FED and US2-FED **Jira:** [DOCS-16702](https://datadoghq.atlassian.net/browse/DOCS-16702) **Changes:** Placed `mcp_server` (front-matter) in hugo/content/en/account_management/rbac/mcp_access.md. [DOCS-16702]: https://datadoghq.atlassian.net/browse/DOCS-16702?atlOrigin=eyJpIjoiNWRkNTljNzYxNjVmNDY3MDlhMDU5Y2ZhYzA5YTRkZj",
+    "score": 15.45
+   },
+   "other_signals": [
+    {
+     "signal_id": "agent_interface_shipped",
+     "title": "Add get_change_stories to MCP Server core tools",
+     "url": "https://github.com/DataDog/documentation/pull/43276",
+     "date": "2026-12-21"
+    },
+    {
+     "signal_id": "agent_interface_shipped",
+     "title": "Give AI agents the MCP Server endpoint near the top of the MCP pages",
+     "url": "https://github.com/DataDog/documentation/pull/43214",
+     "date": "2026-12-18"
+    },
+    {
+     "signal_id": "mcp_in_production_issues",
+     "title": "Request: add pyxcp 0.31.1/0.31.2 and zotero-mcp-server 0.18.1 (compromised releases, Dec 2026)",
+     "url": "https://github.com/DataDog/malicious-software-packages-dataset/issues/777",
+     "date": "2026-12-15"
+    },
+    {
+     "signal_id": "agent_failure_reported",
+     "title": "Traces(otlp): reconsider the deprecated apm_config.disable_rare_sampler",
+     "url": "https://github.com/DataDog/saluki/issues/3630",
+     "date": "2026-12-02"
+    }
+   ],
+   "why_now": "They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it. Evidence: 7 agent-related PRs/issues in 30 days (agent_failure_reported, agent_interface_shipped, mcp_in_production_issues).",
+   "opener": "Saw DataDog/documentation just merged \"[DOCS-16702] Update Access Control for MCP\" (2026-12-17). Curious: once it's live, how will you know if Claude Code or Cursor actually complete tasks with it?",
+   "channel": "Email + LinkedIn search"
   }
  ]
 }
