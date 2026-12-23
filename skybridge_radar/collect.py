@@ -9,6 +9,7 @@ import json
 import os
 import re
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 
@@ -17,12 +18,29 @@ from . import config
 API = "https://api.github.com"
 
 
-def _get(url):
+def _get(url, retries=5):
     headers = {"Accept": "application/vnd.github+json", "User-Agent": "skybridge-lead-radar"}
     if os.environ.get("GITHUB_TOKEN"):
         headers["Authorization"] = f"Bearer {os.environ['GITHUB_TOKEN']}"
-    with urllib.request.urlopen(urllib.request.Request(url, headers=headers), timeout=30) as r:
-        return json.load(r)
+    for attempt in range(retries):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=headers), timeout=30) as r:
+                return json.load(r)
+        except urllib.error.HTTPError as e:
+            # 403/429 = rate limit (primary or secondary): wait, then retry.
+            if e.code not in (403, 429) or attempt == retries - 1:
+                raise
+            retry_after = e.headers.get("retry-after")
+            reset = e.headers.get("x-ratelimit-reset")
+            if retry_after:
+                wait = int(retry_after)
+            elif e.headers.get("x-ratelimit-remaining") == "0" and reset:
+                wait = int(reset) - time.time()
+            else:
+                wait = 60 * (attempt + 1)
+            wait = min(120, max(10, wait))
+            print(f"      GitHub {e.code} rate limit, retry in {wait:.0f}s ({attempt + 1}/{retries - 1})")
+            time.sleep(wait)
 
 
 def search_items(kind, since):

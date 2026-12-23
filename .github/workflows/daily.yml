@@ -18,10 +18,12 @@ jobs:
           python-version: "3.12"
       - run: pip install -r requirements.txt
       - name: Signal A - B2B SaaS / DevTool repos
+        continue-on-error: true
         run: python3 run_all.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Signal B - Skybridge users
+        continue-on-error: true
         run: python3 run_skybridge.py --refresh --top 10
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
