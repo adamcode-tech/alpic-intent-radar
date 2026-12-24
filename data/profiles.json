@@ -1,21 +1,186 @@
-{"MarwanMashra":{"name":null,"bio":"AI Lead","company":null,"blog":"mashra.dev","twitter_username":null,"location":"France"},
-"marselsel":{"name":"Marcel-Felix Krause","bio":null,"company":"@teamyavio","blog":"","twitter_username":null,"location":"Berlin"},
-"catlan":{"name":"Christopher Atlan","bio":null,"company":"Letter Opener GmbH","blog":"https://winmail.help","twitter_username":null,"location":"Millstatt, Carinthia, Austria"},
-"benorama":{"name":"Benoit Hediard","bio":"GenAI Enthusiast | Ex-CTO & Co-Founder @Agorapulse | Angel Investor","company":null,"blog":"http://twitter.com/benorama","twitter_username":null,"location":"Nantes - FRANCE"},
-"akremziani":{"name":"Akrem Ziani","bio":"I build AI products and I sell them. Creator of Onzaris (ChatGPT app, MCP). 600+ B2B sales calls. FR/EN · Montréal","company":null,"blog":"https://akremziani.com","twitter_username":null,"location":"Montreal, QC"},
-"fernandezbaptiste":{"name":"Bap","bio":"DevRel @Tessl.io","company":"Tessl.io","blog":"https://www.baptistefernandez.tech/","twitter_username":"FernandezBap","location":"London"},
-"volkan":{"name":"Volkan Altan","bio":null,"company":null,"blog":"http://www.volkanaltan.com/","twitter_username":"volkanaltan","location":"Berlin, Germany"},
-"MatLBS":{"name":"Matéo Le Bras Sancho","bio":null,"company":null,"blog":"","twitter_username":null,"location":"Paris"},
-"atirna":{"name":"Atirna","bio":"forward deployment engineer\r\nexploring better ways to build software with agents","company":null,"blog":"","twitter_username":"atirna_","location":null},
-"goranai":{"name":"Goran","bio":"hey","company":null,"blog":"","twitter_username":null,"location":null},
-"eric-burel":{"name":"Eric Burel","bio":"Founder @lbke | Agentic AI | Professional trainer","company":"@lbke Lebrun Burel Knowledge Engineering","blog":"https://www.lbke.fr","twitter_username":null,"location":"France"},
-"pldesch-chift":{"name":"Pierre-Loïc de Schaetzen","bio":null,"company":null,"blog":"","twitter_username":null,"location":null},
-"utkarshrana35":{"name":"Utkarsh Rana","bio":"Experienced Full Stack Engineer with Focus on Building Scalable, Efficient, User-Friendly Applications | AWS | Java | Flink | Kafka | Microservice | React | TS","company":null,"blog":"","twitter_username":null,"location":"Uttarakhand, India"},
-"GrumpyHyena":{"name":null,"bio":null,"company":null,"blog":"","twitter_username":null,"location":null},
-"seedfunded":{"name":"seed","bio":"what to say","company":null,"blog":"https://www.npmjs.com/~npmaccofmine","twitter_username":null,"location":null},
-"MCPJam":{"name":"MCPJam","bio":"Test, debug, and evaluate MCP servers and apps","company":null,"blog":"mcpjam.com","twitter_username":"mcpjams","location":"United States of America"},
-"OptimNow":{"name":"Jean Latiere","bio":null,"company":"OptimNow","blog":"www.optimnow.io","twitter_username":null,"location":null},
-"madebywild":{"name":"wild","bio":"Award-Winning Digital Branding Studio from Vienna, Austria","company":"wild (digital branding studio)","blog":"wild.as","twitter_username":null,"location":"Vienna, Austria"},
-"heysalad-ai":{"name":"HeySalad Inc.","bio":"Love your food","company":"HeySalad Inc.","blog":"https://heysalad.io/","twitter_username":null,"location":null},
-"CleanExpo":{"name":"Phillip McGurk","bio":"Self Employed","company":"CARSI","blog":"https://unite-group.in","twitter_username":null,"location":"Boondall, Qld"},
-"bitmovin":{"name":"Bitmovin","bio":null,"company":null,"blog":"https://bitmovin.com","twitter_username":"bitmovin","location":null}}
+{
+ "MarwanMashra": {
+  "name": null,
+  "bio": "AI Lead",
+  "company": null,
+  "blog": "mashra.dev",
+  "twitter_username": null,
+  "location": "France"
+ },
+ "marselsel": {
+  "name": "Marcel-Felix Krause",
+  "bio": null,
+  "company": "@teamyavio",
+  "blog": "",
+  "twitter_username": null,
+  "location": "Berlin"
+ },
+ "catlan": {
+  "name": "Christopher Atlan",
+  "bio": null,
+  "company": "Letter Opener GmbH",
+  "blog": "https://winmail.help",
+  "twitter_username": null,
+  "location": "Millstatt, Carinthia, Austria"
+ },
+ "benorama": {
+  "name": "Benoit Hediard",
+  "bio": "GenAI Enthusiast | Ex-CTO & Co-Founder @Agorapulse | Angel Investor",
+  "company": null,
+  "blog": "http://twitter.com/benorama",
+  "twitter_username": null,
+  "location": "Nantes - FRANCE"
+ },
+ "akremziani": {
+  "name": "Akrem Ziani",
+  "bio": "I build AI products and I sell them. Creator of Onzaris (ChatGPT app, MCP). 600+ B2B sales calls. FR/EN · Montréal",
+  "company": null,
+  "blog": "https://akremziani.com",
+  "twitter_username": null,
+  "location": "Montreal, QC"
+ },
+ "fernandezbaptiste": {
+  "name": "Bap",
+  "bio": "DevRel @Tessl.io",
+  "company": "Tessl.io",
+  "blog": "https://www.baptistefernandez.tech/",
+  "twitter_username": "FernandezBap",
+  "location": "London"
+ },
+ "volkan": {
+  "name": "Volkan Altan",
+  "bio": null,
+  "company": null,
+  "blog": "http://www.volkanaltan.com/",
+  "twitter_username": "volkanaltan",
+  "location": "Berlin, Germany"
+ },
+ "MatLBS": {
+  "name": "Matéo Le Bras Sancho",
+  "bio": null,
+  "company": null,
+  "blog": "",
+  "twitter_username": null,
+  "location": "Paris"
+ },
+ "atirna": {
+  "name": "Atirna",
+  "bio": "forward deployment engineer\r\nexploring better ways to build software with agents",
+  "company": null,
+  "blog": "",
+  "twitter_username": "atirna_",
+  "location": null
+ },
+ "goranai": {
+  "name": "Goran",
+  "bio": "hey",
+  "company": null,
+  "blog": "",
+  "twitter_username": null,
+  "location": null
+ },
+ "eric-burel": {
+  "name": "Eric Burel",
+  "bio": "Founder @lbke | Agentic AI | Professional trainer",
+  "company": "@lbke Lebrun Burel Knowledge Engineering",
+  "blog": "https://www.lbke.fr",
+  "twitter_username": null,
+  "location": "France"
+ },
+ "pldesch-chift": {
+  "name": "Pierre-Loïc de Schaetzen",
+  "bio": null,
+  "company": null,
+  "blog": "",
+  "twitter_username": null,
+  "location": null
+ },
+ "utkarshrana35": {
+  "name": "Utkarsh Rana",
+  "bio": "Experienced Full Stack Engineer with Focus on Building Scalable, Efficient, User-Friendly Applications | AWS | Java | Flink | Kafka | Microservice | React | TS",
+  "company": null,
+  "blog": "",
+  "twitter_username": null,
+  "location": "Uttarakhand, India"
+ },
+ "GrumpyHyena": {
+  "name": null,
+  "bio": null,
+  "company": null,
+  "blog": "",
+  "twitter_username": null,
+  "location": null
+ },
+ "seedfunded": {
+  "name": "seed",
+  "bio": "what to say",
+  "company": null,
+  "blog": "https://www.npmjs.com/~npmaccofmine",
+  "twitter_username": null,
+  "location": null
+ },
+ "MCPJam": {
+  "name": "MCPJam",
+  "bio": "Test, debug, and evaluate MCP servers and apps",
+  "company": null,
+  "blog": "mcpjam.com",
+  "twitter_username": "mcpjams",
+  "location": "United States of America"
+ },
+ "OptimNow": {
+  "name": "Jean Latiere",
+  "bio": null,
+  "company": "OptimNow",
+  "blog": "www.optimnow.io",
+  "twitter_username": null,
+  "location": null
+ },
+ "madebywild": {
+  "name": "wild",
+  "bio": "Award-Winning Digital Branding Studio from Vienna, Austria",
+  "company": "wild (digital branding studio)",
+  "blog": "wild.as",
+  "twitter_username": null,
+  "location": "Vienna, Austria"
+ },
+ "heysalad-ai": {
+  "name": "HeySalad Inc.",
+  "bio": "Love your food",
+  "company": "HeySalad Inc.",
+  "blog": "https://heysalad.io/",
+  "twitter_username": null,
+  "location": null
+ },
+ "CleanExpo": {
+  "name": "Phillip McGurk",
+  "bio": "Self Employed",
+  "company": "CARSI",
+  "blog": "https://unite-group.in",
+  "twitter_username": null,
+  "location": "Boondall, Qld"
+ },
+ "bitmovin": {
+  "name": "Bitmovin",
+  "bio": null,
+  "company": null,
+  "blog": "https://bitmovin.com",
+  "twitter_username": "bitmovin",
+  "location": null
+ },
+ "redjohn-sudo": {
+  "name": "root",
+  "bio": null,
+  "company": null,
+  "blog": "",
+  "twitter_username": null,
+  "location": "Paris"
+ },
+ "zuraiz-anjum": {
+  "name": "Zuraiz Anjum ",
+  "bio": "I'm an AI Engineer with production experience across LLM systems, backend engineering, and applied ML — from agentic pipelines to full-stack SaaS platforms. ",
+  "company": null,
+  "blog": "",
+  "twitter_username": null,
+  "location": null
+ }
+}

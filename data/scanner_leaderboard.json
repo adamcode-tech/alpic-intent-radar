@@ -99,17 +99,6 @@
   "scan_id": "5f827cf2-0efc-44c7-a295-3c09c16df06e"
  },
  {
-  "domain": "axa.fr",
-  "name": "AXA",
-  "scan_count": 17,
-  "last_scan": "2026-12-16",
-  "tier": "C",
-  "score": 63,
-  "sector": "finance-payments",
-  "listing": "traffic",
-  "scan_id": "09e693d4-2c15-43df-b6cd-26ae0b5af855"
- },
- {
   "domain": "fram.fr",
   "name": "Fram",
   "scan_count": 18,
@@ -121,6 +110,17 @@
   "scan_id": "e22c4f00-b58d-4fc0-9ac4-d1741c75064b"
  },
  {
+  "domain": "brevo.com",
+  "name": "Brevo",
+  "scan_count": 7,
+  "last_scan": "2026-12-14",
+  "tier": "C",
+  "score": 62,
+  "sector": "sales-marketing",
+  "listing": "traffic",
+  "scan_id": "c8dc11a7-8d96-4cea-b553-4cdb56827711"
+ },
+ {
   "domain": "pennylane.com",
   "name": "Pennylane",
   "scan_count": 10,
@@ -130,6 +130,17 @@
   "sector": "finance-payments",
   "listing": "traffic",
   "scan_id": "552e5db5-7e39-4866-98df-75cd29807127"
+ },
+ {
+  "domain": "axa.fr",
+  "name": "AXA",
+  "scan_count": 21,
+  "last_scan": "2026-12-23",
+  "tier": "C",
+  "score": 59,
+  "sector": "finance-payments",
+  "listing": "traffic",
+  "scan_id": "ac53116c-3c59-46eb-a5cc-9549406e1878"
  },
  {
   "domain": "wecasa.fr",
@@ -273,17 +284,6 @@
   "sector": "finance-payments",
   "listing": "traffic",
   "scan_id": "8045a124-b55b-4fce-a987-448a1cc5d120"
- },
- {
-  "domain": "abacusgm.com",
-  "name": "Abacus Global Management, Inc.",
-  "scan_count": 1,
-  "last_scan": "2026-12-16",
-  "tier": "C",
-  "score": 68,
-  "sector": "finance-payments",
-  "listing": "ranked-company",
-  "scan_id": "93bfead4-e6c5-4fe5-a1ef-2bf6336c3e71"
  },
  {
   "domain": "paxos.com",
@@ -955,6 +955,17 @@
   "sector": "finance-payments",
   "listing": "ranked-company",
   "scan_id": "1c31f637-bbc3-4ab7-b01d-90636cfa4e56"
+ },
+ {
+  "domain": "credit-agricole.fr",
+  "name": "Crédit Agricole",
+  "scan_count": 2,
+  "last_scan": "2026-12-23",
+  "tier": "D",
+  "score": 43,
+  "sector": "finance-payments",
+  "listing": "ranked-company",
+  "scan_id": "de3b9db9-679e-4843-acf4-4fc655e3cb28"
  },
  {
   "domain": "screener.in",
@@ -2081,13 +2092,13 @@
  {
   "domain": "doctolib.fr",
   "name": "Doctolib",
-  "scan_count": 6,
-  "last_scan": "2026-12-09",
+  "scan_count": 7,
+  "last_scan": "2026-12-23",
   "tier": "D",
-  "score": 39,
+  "score": 40,
   "sector": "health-life-sciences",
   "listing": "traffic",
-  "scan_id": "c719338b-ac84-4815-8a40-efb0162ef83c"
+  "scan_id": "c70761d8-260f-40ea-bbf2-2817c917af0e"
  },
  {
   "domain": "abcellera.com",
@@ -5588,6 +5599,17 @@
   "scan_id": "af7ad62f-af8d-4049-9edf-9070d086d63e"
  },
  {
+  "domain": "guy-hoquet.com",
+  "name": "Guy Hoquet",
+  "scan_count": 5,
+  "last_scan": "2026-12-22",
+  "tier": "C",
+  "score": 61,
+  "sector": "property-construction",
+  "listing": "traffic",
+  "scan_id": "08ccfde2-9452-42e4-a82f-74bf04243458"
+ },
+ {
   "domain": "compass.com",
   "name": "Compass",
   "scan_count": 4,
@@ -5608,17 +5630,6 @@
   "sector": "property-construction",
   "listing": "ranked-company",
   "scan_id": "919cca36-a979-4c50-9557-fd567604bd63"
- },
- {
-  "domain": "guy-hoquet.com",
-  "name": "Guy Hoquet",
-  "scan_count": 4,
-  "last_scan": "2026-12-22",
-  "tier": "C",
-  "score": 61,
-  "sector": "property-construction",
-  "listing": "traffic",
-  "scan_id": "9a69a257-6136-4870-90fa-b4ada242a3f5"
  },
  {
   "domain": "bluelinxco.com",
@@ -7887,6 +7898,17 @@
   "scan_id": "0c3ddf68-05b3-4c5d-8d2c-5abae51d2bac"
  },
  {
+  "domain": "formula1.com",
+  "name": "Formula 1® - The Official F1® Website",
+  "scan_count": 2,
+  "last_scan": "2026-12-22",
+  "tier": "C",
+  "score": 52,
+  "sector": "media-entertainment",
+  "listing": "traffic",
+  "scan_id": "da5397b5-6808-4afa-a5ac-3628105763cd"
+ },
+ {
   "domain": "riotgames.com",
   "name": "Riot Games",
   "scan_count": 4,
@@ -8516,13 +8538,13 @@
  {
   "domain": "agorapulse.com",
   "name": "agorapulse",
-  "scan_count": 4,
-  "last_scan": "2026-12-14",
+  "scan_count": 5,
+  "last_scan": "2026-12-22",
   "tier": "B",
   "score": 80,
   "sector": "sales-marketing",
   "listing": "traffic",
-  "scan_id": "b4c24208-46fd-4532-8766-4e07427bfb86"
+  "scan_id": "e4ee12ba-a2e4-4590-b398-f1a6c385429b"
  },
  {
   "domain": "aniview.com",
@@ -8897,17 +8919,6 @@
   "sector": "sales-marketing",
   "listing": "traffic",
   "scan_id": "0beb9637-03be-475e-9748-0d34dd9b374d"
- },
- {
-  "domain": "brevo.com",
-  "name": "Brevo",
-  "scan_count": 7,
-  "last_scan": "2026-12-14",
-  "tier": "C",
-  "score": 62,
-  "sector": "sales-marketing",
-  "listing": "traffic",
-  "scan_id": "c8dc11a7-8d96-4cea-b553-4cdb56827711"
  },
  {
   "domain": "onesignal.com",
@@ -9449,6 +9460,17 @@
   "scan_id": "5b0a1ce1-0cf1-4e26-b123-bda28de770a7"
  },
  {
+  "domain": "fattal.co.il",
+  "name": "Fattal",
+  "scan_count": 1,
+  "last_scan": "2026-12-23",
+  "tier": "B",
+  "score": 80,
+  "sector": "travel-hospitality",
+  "listing": "traffic",
+  "scan_id": "d89d37aa-b161-4f34-8cc9-e77f628305cc"
+ },
+ {
   "domain": "orior.ch",
   "name": "ORIOR AG",
   "scan_count": 3,
@@ -9869,24 +9891,13 @@
  {
   "domain": "accor.com",
   "name": "Accor",
-  "scan_count": 2,
-  "last_scan": "2026-12-15",
+  "scan_count": 4,
+  "last_scan": "2026-12-22",
   "tier": "C",
-  "score": 52,
+  "score": 50,
   "sector": "travel-hospitality",
   "listing": "traffic",
-  "scan_id": "57807a8d-5596-4662-b120-41a1b5506830"
- },
- {
-  "domain": "groupepvcp.com",
-  "name": "Groupe PVCP",
-  "scan_count": 1,
-  "last_scan": "2026-12-15",
-  "tier": "C",
-  "score": 52,
-  "sector": "travel-hospitality",
-  "listing": "ranked-company",
-  "scan_id": "f3bd1f7c-68d0-4a88-b2b4-9c02e6ec581e"
+  "scan_id": "0b408150-bd9e-47e3-a6e4-fbc2c5217bbc"
  },
  {
   "domain": "bjsrestaurants.com",
@@ -11044,6 +11055,17 @@
   "scan_id": "e8233a55-1c5d-4122-8423-eb8abaaa2a9f"
  },
  {
+  "domain": "calix.com",
+  "name": "Calix",
+  "scan_count": 1,
+  "last_scan": "2026-12-15",
+  "tier": "D",
+  "score": 41,
+  "sector": "cloud-infrastructure",
+  "listing": "ranked-company",
+  "scan_id": "6ecf30a7-9609-4695-8e67-0f75eef36a46"
+ },
+ {
   "domain": "virtualmin.com",
   "name": "Virtualmin",
   "scan_count": 4,
@@ -11141,6 +11163,17 @@
   "sector": "cloud-infrastructure",
   "listing": "ranked-company",
   "scan_id": "f13c4668-8361-4e5f-a580-46496c3a3ce3"
+ },
+ {
+  "domain": "cableone.biz",
+  "name": "Cable One",
+  "scan_count": 1,
+  "last_scan": "2026-12-16",
+  "tier": "D",
+  "score": 37,
+  "sector": "cloud-infrastructure",
+  "listing": "ranked-company",
+  "scan_id": "e0ad41a1-f025-4510-a67c-553aeb1b3bdf"
  },
  {
   "domain": "adtran.com",
@@ -22185,17 +22218,6 @@
   "sector": "identity-access",
   "listing": "ranked-company",
   "scan_id": "c0a627fc-c124-4bb2-a6a8-aab18272b450"
- },
- {
-  "domain": "dashlane.com",
-  "name": "Dashlane",
-  "scan_count": 4,
-  "last_scan": "2026-12-14",
-  "tier": "D",
-  "score": 43,
-  "sector": "identity-access",
-  "listing": "traffic",
-  "scan_id": "b6f37956-b49d-439f-a0ff-a80bd55b76c4"
  },
  {
   "domain": "truststamp.ai",

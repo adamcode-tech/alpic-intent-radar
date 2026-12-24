@@ -1,151 +1,152 @@
-# Alpic intent radar, 2026-12-22
+# Alpic intent radar, 2026-12-24
 
-## 1. Jannik Maierhöfer - Engineer (inferred from repo activity) @ Langfuse (score 375.8)
-- Signal: [docs(gateway): describe the AI Gateway beyond OpenAI and Anthropic in llms.txt and the self-hosting guide](https://github.com/langfuse/langfuse-docs/pull/4935) - 2026-12-21 (agent_interface_shipped)
-- Also: [docs(gateway): place regional host comments inline in MCP Gateway JSON snippets](https://github.com/langfuse/langfuse-docs/pull/4964) - 2026-12-22 (agent_interface_shipped)
-- Also: [docs(gateway): align MCP, rate limits, and group availability](https://github.com/langfuse/langfuse-docs/pull/4952) - 2026-12-21 (agent_interface_shipped)
-- Also: [docs: mention the AI Gateway in the README](https://github.com/langfuse/langfuse-js/pull/1165) - 2026-12-22 (agent_docs_work)
-- Also: [docs(handbook): update Pydantic AI token double-counting guidance](https://github.com/langfuse/langfuse-docs/pull/4967) - 2026-12-22 (agent_docs_work)
-- Why now: They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it. Evidence: 11 agent-related PRs/issues in 30 days (agent_docs_work, agent_failure_reported, agent_interface_shipped, mcp_in_production_issues).
-- Opener: Saw langfuse/langfuse-docs just merged "docs(gateway): describe the AI Gateway beyond OpenAI and Anthropic in llms.txt and the sel" (2026-12-21). Curious: once it's live, how will you know if Claude Code or Cursor actually complete tasks with it?
-- Channel: Email + LinkedIn search
-
-## 2. Abhi Aiyer - Founder / exec @ Mastra (score 357.8)
-- Signal: [fix(core): keep channel webhook routes for agents exposed by MCP servers](https://github.com/mastra-ai/mastra/pull/34164) - 2026-12-22 (agent_interface_shipped)
-- Also: [docs(playground-ui): add stories for the AI chat UI](https://github.com/mastra-ai/mastra/pull/34240) - 2026-12-22 (agent_docs_work)
-- Also: [fix(core,mcp): trim trailing slashes in linear time](https://github.com/mastra-ai/mastra/pull/34118) - 2026-12-21 (agent_interface_shipped)
-- Also: [fix(mcp): share one reconnect between parallel calls after a server exits](https://github.com/mastra-ai/mastra/pull/34180) - 2026-12-22 (agent_interface_shipped)
+## 1. Abhi Aiyer - Founder / exec @ Mastra (score 198.3)
+- Signal: [feat(mcp): let MCPServer turn off notification subscriptions](https://github.com/mastra-ai/mastra/pull/34431) - 2026-12-24 (agent_interface_shipped)
+- Also: [fix(mcp): fall back to dynamic OAuth registration when metadata documents are unsupported](https://github.com/mastra-ai/mastra/pull/34390) - 2026-12-23 (agent_interface_shipped)
+- Also: [Factory: repository skills fail to load when .claude/skills is a symlink to .agents/skills (SandboxFilesystem has no realpath)](https://github.com/mastra-ai/mastra/issues/34504) - 2026-12-24 (agent_failure_reported)
 - Also: [[BUG] `mastra scorers add` writes `model: openai('gpt-4o-mini')`, which OpenAI shuts down on 14 January 2027](https://github.com/mastra-ai/mastra/issues/34153) - 2026-12-22 (agent_failure_reported)
-- Why now: They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it. Evidence: 10 agent-related PRs/issues in 30 days (agent_docs_work, agent_failure_reported, agent_interface_shipped, mcp_in_production_issues).
-- Opener: Saw mastra-ai/mastra just merged "fix(core): keep channel webhook routes for agents exposed by MCP servers" (2026-12-22). Curious: once it's live, how will you know if Claude Code or Cursor actually complete tasks with it?
+- Also: [[BUG] Gemini 3/4: buildMessagesFromChunks drops/overwrites tool-call google.thoughtSignature when merging server:GOOGLE_SEARCH_WEB tool-result, causing HTTP 400 on step 2](https://github.com/mastra-ai/mastra/issues/34082) - 2026-12-21 (agent_failure_reported)
+- Why now: They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it. Evidence: 8 agent-related PRs/issues in 30 days (agent_failure_reported, agent_interface_shipped, mcp_in_production_issues).
+- Opener: Saw mastra-ai/mastra just opened "feat(mcp): let MCPServer turn off notification subscriptions" (2026-12-24). Curious: once it's live, how will you know if Claude Code or Cursor actually complete tasks with it?
 - Channel: Email (GitHub commit email / domain pattern) + X
 
-## 3. Andre Landgraf - Developer advocate / engineer, MCP server owner (to verify) @ neondatabase (score 229.3)
-- Signal: [docs: neon mcp --category accepts every MCP category](https://github.com/neondatabase/website/pull/7667) - 2026-12-21 (agent_interface_shipped)
-- Also: [docs: add AI Gateway guides for 14 more coding agents and chat apps](https://github.com/neondatabase/website/pull/7684) - 2026-12-22 (agent_docs_work)
-- Also: [chore: sync agent skills from upstream (3.1.6)](https://github.com/neondatabase/website/pull/7670) - 2026-12-21 (agent_interface_shipped)
-- Also: [fix(cli): accept every MCP category mcp.neon.tech serves](https://github.com/neondatabase/neon-pkgs/pull/1575) - 2026-12-21 (agent_interface_shipped)
-- Also: [AI Gateway: GPT models on chat completions reject OpenAI custom tools with `Missing 'function' in the tool specification`](https://github.com/neondatabase/website/issues/7634) - 2026-12-21 (agent_failure_reported)
-- Why now: They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it. Evidence: 10 agent-related PRs/issues in 30 days (agent_docs_work, agent_failure_reported, agent_interface_shipped, mcp_in_production_issues).
-- Opener: Saw neondatabase/website just merged "docs: neon mcp --category accepts every MCP category" (2026-12-21). Curious: once it's live, how will you know if Claude Code or Cursor actually complete tasks with it?
-- Channel: Email (GitHub commit email / domain pattern) + X
-
-## 4. Svetoslav Dekov - Engineer (inferred from repo activity) @ n8n - Workflow Automation (score 208.1)
-- Signal: [feat(core, editor): Add interactive apps to custom MCP servers](https://github.com/n8n-io/n8n/pull/48314) - 2026-12-21 (agent_interface_shipped)
+## 2. Svetoslav Dekov - Engineer (inferred from repo activity) @ n8n - Workflow Automation (score 181.6)
+- Signal: [feat(core): Collapse unsupported MCP workflow previews and test their impact](https://github.com/n8n-io/n8n/pull/48540) - 2026-12-22 (agent_interface_shipped)
 - Also: [[BUG] get_node_types mcp tool returns one merged type for custom/community nodes with multiple versions (ignores @version conditions)](https://github.com/n8n-io/n8n/issues/48177) - 2026-12-18 (agent_failure_reported)
+- Also: [Data Table tool returns only 50 rows without telling the AI Agent, so its answers are wrong](https://github.com/n8n-io/n8n/issues/48568) - 2026-12-23 (agent_failure_reported)
 - Also: [Microsoft Teams Agent integration fails because threadId exceeds PostgreSQL VARCHAR(255) limit](https://github.com/n8n-io/n8n/issues/48176) - 2026-12-18 (agent_failure_reported)
-- Also: [refactor(core): Move MCP post-save metrics into the MCP module](https://github.com/n8n-io/n8n/pull/48369) - 2026-12-21 (agent_interface_shipped)
 - Also: [[BUG] get_node_types mcp tool returns one merged type for custom/community nodes with multiple versions (ignores @version conditions)](https://github.com/n8n-io/n8n/issues/48177) - 2026-12-18 (mcp_in_production_issues)
-- Why now: They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it. Evidence: 9 agent-related PRs/issues in 30 days (agent_failure_reported, agent_interface_shipped, mcp_in_production_issues).
-- Opener: Saw n8n-io/n8n just opened "feat(core, editor): Add interactive apps to custom MCP servers" (2026-12-21). Curious: once it's live, how will you know if Claude Code or Cursor actually complete tasks with it?
+- Why now: They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it. Evidence: 8 agent-related PRs/issues in 30 days (agent_failure_reported, agent_interface_shipped, mcp_in_production_issues).
+- Opener: Saw n8n-io/n8n just merged "feat(core): Collapse unsupported MCP workflow previews and test their impact" (2026-12-22). Curious: once it's live, how will you know if Claude Code or Cursor actually complete tasks with it?
 - Channel: Email + LinkedIn search
 
-## 5. Jiayi-Ye02 - Engineer (inferred from repo activity) @ Agora.io (score 197.0)
-- Signal: [feat: include English and Chinese page descriptions in Markdown and llms.txt section indexes](https://github.com/AgoraIO/docs-portal/pull/1734) - 2026-12-17 (agent_interface_shipped)
+## 3. Daniel - Docs / Technical writing @ neondatabase (score 176.5)
+- Signal: [chore: sync agent skills from upstream](https://github.com/neondatabase/website/pull/7779) - 2026-12-24 (agent_interface_shipped)
+- Also: [docs: add AI Gateway guides for 7 more coding agents and chat apps](https://github.com/neondatabase/website/pull/7792) - 2026-12-24 (agent_docs_work)
+- Also: [docs: add AI Gateway guides for 13 more coding agents and chat apps](https://github.com/neondatabase/website/pull/7723) - 2026-12-22 (agent_docs_work)
+- Also: [AI Gateway: GPT models on chat completions reject OpenAI custom tools with `Missing 'function' in the tool specification`](https://github.com/neondatabase/website/issues/7634) - 2026-12-21 (agent_failure_reported)
+- Also: [Neon MCP Server is listed on mcpget, endpoint verified](https://github.com/neondatabase/mcp-server-neon/issues/553) - 2026-12-19 (mcp_in_production_issues)
+- Why now: They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it. Evidence: 8 agent-related PRs/issues in 30 days (agent_docs_work, agent_failure_reported, agent_interface_shipped, mcp_in_production_issues).
+- Opener: Saw neondatabase/website just merged "chore: sync agent skills from upstream" (2026-12-24). Curious: once it's live, how will you know if Claude Code or Cursor actually complete tasks with it?
+- Channel: Email (GitHub commit email / domain pattern) + X
+
+## 4. Jiayi-Ye02 - Engineer (inferred from repo activity) @ Agora.io (score 171.6)
+- Signal: [docs: add a voice agent to an existing Next.js app with a coding agent](https://github.com/AgoraIO/docs-portal/pull/1779) - 2026-12-23 (agent_docs_work)
+- Also: [feat: include English and Chinese page descriptions in Markdown and llms.txt section indexes](https://github.com/AgoraIO/docs-portal/pull/1734) - 2026-12-17 (agent_interface_shipped)
 - Also: [docs(ai): record the region and v2 support decisions](https://github.com/AgoraIO/agora-agents-ts/pull/156) - 2026-12-22 (agent_docs_work)
 - Also: [docs(ai): record the region and v2 support decisions](https://github.com/AgoraIO/agora-agents-python/pull/147) - 2026-12-22 (agent_docs_work)
-- Also: [docs(ai): record the region and v2 support decisions](https://github.com/AgoraIO/agora-agents-go/pull/152) - 2026-12-22 (agent_docs_work)
 - Also: [[Docs]: Add Fish Audio Realtime-1 Mini and Gemini ASR models for Agents SDK v2.17](https://github.com/AgoraIO/docs-portal/issues/1675) - 2026-12-15 (agent_failure_reported)
-- Why now: They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it. Evidence: 9 agent-related PRs/issues in 30 days (agent_docs_work, agent_failure_reported, agent_interface_shipped, mcp_in_production_issues).
-- Opener: Saw AgoraIO/docs-portal just merged "feat: include English and Chinese page descriptions in Markdown and llms.txt section index" (2026-12-17). Curious: once it's live, how will you know if Claude Code or Cursor actually complete tasks with it?
+- Why now: Docs are being rewritten for agents. Without evals, every docs change is a guess. Evidence: 9 agent-related PRs/issues in 30 days (agent_docs_work, agent_failure_reported, agent_interface_shipped, mcp_in_production_issues).
+- Opener: Your 2026-12-23 PR "docs: add a voice agent to an existing Next.js app with a coding agent" is rewriting docs for coding agents. We run Claude Code, Codex, Cursor and Gemini CLI against docs like yours and show which tasks pass and where they break.
 - Channel: Email + LinkedIn search
 
-## 6. David Cramer - Engineer (inferred from repo activity) @ Sentry (score 172.4)
-- Signal: [feat(mcp-gateway): Give other agents Junior's tools, accounts, and skills](https://github.com/getsentry/junior/pull/5985) - 2026-12-21 (agent_interface_shipped)
-- Also: [AI Agents cost: Anthropic 1-hour cache writes priced at the 5-minute rate](https://github.com/getsentry/sentry/issues/135693) - 2026-12-21 (agent_failure_reported)
-- Also: [test(cloudflare): Move the cloudflare-mcp E2E app to an integration test](https://github.com/getsentry/sentry-javascript/pull/27745) - 2026-12-22 (agent_interface_shipped)
-- Also: [Vercel AI: execute_tool spans stay "ok" when an MCP tool returns isError: true (while Sentry's own mcp.server span says error)](https://github.com/getsentry/sentry-javascript/issues/27580) - 2026-12-17 (mcp_in_production_issues)
-- Also: [Hosted MCP: 30-day OAuth expiration breaks unattended automations and Claude Code routines](https://github.com/getsentry/toolkit/issues/3439) - 2026-12-22 (mcp_in_production_issues)
-- Why now: They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it. Evidence: 9 agent-related PRs/issues in 30 days (agent_failure_reported, agent_interface_shipped, mcp_in_production_issues).
-- Opener: Saw getsentry/junior just merged "feat(mcp-gateway): Give other agents Junior's tools, accounts, and skills" (2026-12-21). Curious: once it's live, how will you know if Claude Code or Cursor actually complete tasks with it?
+## 5. Mikyo King - Engineer (inferred from repo activity) @ Arize AI (score 166.2)
+- Signal: [docs: Audit and update llms.txt](https://github.com/Arize-ai/phoenix/pull/19113) - 2026-12-23 (agent_interface_shipped)
+- Also: [[BUG]: Eleven onboarding snippets on the project page pin `gpt-4o-mini`, which OpenAI shuts down on 14 January 2027](https://github.com/Arize-ai/phoenix/issues/19047) - 2026-12-22 (agent_failure_reported)
+- Also: [[BUG]: MCP tool schemas omit the title field for agent sessions](https://github.com/Arize-ai/phoenix/issues/19010) - 2026-12-21 (mcp_in_production_issues)
+- Also: [[js][claude-agent-sdk] OSS Scanner findings: 4 security findings and 4 bugs](https://github.com/Arize-ai/openinference/issues/4731) - 2026-12-15 (agent_failure_reported)
+- Also: [Preview Phoenix MCP server changes in pull request artifacts](https://github.com/Arize-ai/phoenix/issues/19001) - 2026-12-20 (mcp_in_production_issues)
+- Why now: They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it. Evidence: 8 agent-related PRs/issues in 30 days (agent_docs_work, agent_failure_reported, agent_interface_shipped, mcp_in_production_issues).
+- Opener: Saw Arize-ai/phoenix just merged "docs: Audit and update llms.txt" (2026-12-23). Curious: once it's live, how will you know if Claude Code or Cursor actually complete tasks with it?
 - Channel: Email (GitHub commit email / domain pattern) + X
 
-## 7. Rakshith Ramprakash - Engineer (inferred from repo activity) @ Firecrawl (score 163.7)
-- Signal: [feat: remove firecrawl_agent tools from MCP](https://github.com/firecrawl/firecrawl-mcp-server/pull/887) - 2026-12-22 (agent_interface_shipped)
+## 6. Mohammad Lareb Zafar - Engineer (inferred from repo activity) @ ClickHouse (score 161.2)
+- Signal: [Include code-link staleness (`code_state`, `changed_since`) in `memory.list` entries](https://github.com/ClickHouse/loom/issues/6199) - 2026-12-23 (agent_failure_reported)
+- Also: [Copied memory text is fenced on memory get, list, search and chain over MCP; chain sentences omit it](https://github.com/ClickHouse/loom/pull/6798) - 2026-12-24 (agent_interface_shipped)
+- Also: [Strip empty string values from MCP tool schema enums to prevent Gemini API rejection](https://github.com/ClickHouse/loom/issues/6202) - 2026-12-23 (mcp_in_production_issues)
+- Also: [Code navigation & MCP: per-file content_hash drift banners, fast-tier observer/fn-pointer edges, and non-error unindexed guidance](https://github.com/ClickHouse/loom/issues/5638) - 2026-12-21 (agent_failure_reported)
+- Also: [The agent-framework migration guide names a surface for every step, and its worked example runs as a test](https://github.com/ClickHouse/loom/pull/6923) - 2026-12-24 (agent_docs_work)
+- Why now: A real agent failure is now public on their repo. That is the exact problem Alpic's agent testing reproduces at scale. Evidence: 7 agent-related PRs/issues in 30 days (agent_docs_work, agent_failure_reported, agent_interface_shipped, mcp_in_production_issues).
+- Opener: Noticed the issue "Include code-link staleness (`code_state`, `changed_since`) in `memory.list` entries" on ClickHouse/loom (2026-12-23): an agent getting your API wrong in public. We can replay that exact task across 4 agents x N runs and tell you which doc/SDK fix makes it pass.
+- Channel: Email (GitHub commit email / domain pattern) + X
+
+## 7. hiba-firecrawl - Engineer (inferred from repo activity) @ Firecrawl (score 159.1)
+- Signal: [docs(mcp): remove firecrawl_agent and firecrawl_agent_status from MCP docs](https://github.com/firecrawl/firecrawl-docs/pull/1962) - 2026-12-23 (agent_interface_shipped)
 - Also: [docs(mcp): add official Perplexity connector to MCP and Alexandria pages](https://github.com/firecrawl/firecrawl-docs/pull/1957) - 2026-12-22 (agent_interface_shipped)
-- Also: [feat(mcp): add opt-in creator card to firecrawl_search results](https://github.com/firecrawl/firecrawl-mcp-server/pull/886) - 2026-12-21 (agent_interface_shipped)
-- Also: [docs(mcp): lead Get Started with Claude Code setup and add an FAQ](https://github.com/firecrawl/firecrawl-docs/pull/1920) - 2026-12-16 (agent_docs_work)
-- Also: [Submitting ClickHouse Loom (self-hosted MCP context plane) to DevDex Eval](https://github.com/firecrawl/benchmark-devdex/issues/24) - 2026-12-19 (mcp_in_production_issues)
-- Why now: They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it. Evidence: 8 agent-related PRs/issues in 30 days (agent_docs_work, agent_failure_reported, agent_interface_shipped, mcp_in_production_issues).
-- Opener: Saw firecrawl/firecrawl-mcp-server just merged "feat: remove firecrawl_agent tools from MCP" (2026-12-22). Curious: once it's live, how will you know if Claude Code or Cursor actually complete tasks with it?
+- Also: [docs(mcp): lead with the server URL, product titles, tool arguments and troubleshooting](https://github.com/firecrawl/firecrawl-docs/pull/1965) - 2026-12-23 (agent_interface_shipped)
+- Also: [docs: Cursor is now called Grok Build](https://github.com/firecrawl/firecrawl-docs/pull/1964) - 2026-12-23 (agent_docs_work)
+- Also: [Hosted v2 MCP server (mcp.firecrawl.dev/v2/mcp) has unclosed nested input schemas and oversized tool definitions](https://github.com/firecrawl/firecrawl-mcp-server/issues/899) - 2026-12-24 (mcp_in_production_issues)
+- Why now: They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it. Evidence: 7 agent-related PRs/issues in 30 days (agent_docs_work, agent_interface_shipped, mcp_in_production_issues).
+- Opener: Saw firecrawl/firecrawl-docs just merged "docs(mcp): remove firecrawl_agent and firecrawl_agent_status from MCP docs" (2026-12-23). Curious: once it's live, how will you know if Claude Code or Cursor actually complete tasks with it?
 - Channel: Email + LinkedIn search
 
-## 8. Martin Buhr - Founder & CEO (to verify) @ Tyk Technologies (score 160.2)
-- Signal: [feat(mcp): MCP servers say who governs access to them (TAS-125, znqr.46)](https://github.com/TykTechnologies/ai-studio/pull/1708) - 2026-12-22 (agent_interface_shipped)
-- Also: [docs(identity): an agent's minimum assurance has the edition and Microgateway checks (TAS-123)](https://github.com/TykTechnologies/ai-studio/pull/1727) - 2026-12-22 (agent_docs_work)
-- Also: [docs(identity): agent identity overview, spec and changelog (TAS-84, znqr.50)](https://github.com/TykTechnologies/ai-studio/pull/1713) - 2026-12-22 (agent_docs_work)
-- Also: [docs(identity): agent screens, chat-only project tools, user tokens on Microgateways (TAS-84)](https://github.com/TykTechnologies/ai-studio/pull/1738) - 2026-12-22 (agent_docs_work)
+## 8. Martin Buhr - Founder & CEO (to verify) @ Tyk Technologies (score 152.9)
+- Signal: [docs: Tyk 5.17 MCP identity, governance labels, aggregators and ID-JAG (TAS-125, TAS-123)](https://github.com/TykTechnologies/ai-studio/pull/1796) - 2026-12-23 (agent_interface_shipped)
+- Also: [docs(policies): agent policies, managed machines and the setup in the Portal (TAS-100, TAS-101, TAS-102)](https://github.com/TykTechnologies/ai-studio/pull/1944) - 2026-12-24 (agent_docs_work)
+- Also: [[2.3.2] fix(mcp): Tyk key changes work by key hash](https://github.com/TykTechnologies/ai-studio/pull/1812) - 2026-12-23 (agent_interface_shipped)
+- Also: [fix(mcp): no key hint when the stored key ID cannot be read](https://github.com/TykTechnologies/ai-studio/pull/1877) - 2026-12-23 (agent_interface_shipped)
 - Also: [MCP proxy with OR authentication drops the WWW-Authenticate resource_metadata header on 401](https://github.com/TykTechnologies/tyk/issues/9079) - 2026-12-13 (mcp_in_production_issues)
 - Why now: They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it. Evidence: 7 agent-related PRs/issues in 30 days (agent_docs_work, agent_interface_shipped, mcp_in_production_issues).
-- Opener: Saw TykTechnologies/ai-studio just merged "feat(mcp): MCP servers say who governs access to them (TAS-125, znqr.46)" (2026-12-22). Curious: once it's live, how will you know if Claude Code or Cursor actually complete tasks with it?
+- Opener: Saw TykTechnologies/ai-studio just merged "docs: Tyk 5.17 MCP identity, governance labels, aggregators and ID-JAG (TAS-125, TAS-123)" (2026-12-23). Curious: once it's live, how will you know if Claude Code or Cursor actually complete tasks with it?
 - Channel: Email + LinkedIn search
 
-## 9. Igor Lukanin - Developer Relations lead (to verify) @ Cube (score 149.6)
+## 9. Igor Lukanin - Developer Relations lead (to verify) @ Cube (score 152.3)
 - Signal: [docs: GitHub in the MCP connector directory](https://github.com/cube-js/cube/pull/14321) - 2026-12-22 (agent_interface_shipped)
-- Also: [docs: Move dialog, workspace search and MCP interactive view screenshots](https://github.com/cube-js/cube/pull/14212) - 2026-12-19 (agent_interface_shipped)
-- Also: [docs: MCP connector tool titles, badges and search](https://github.com/cube-js/cube/pull/14141) - 2026-12-19 (agent_interface_shipped)
-- Also: [docs: agent query timeout on MCP result pages, chart CSV and Load all results](https://github.com/cube-js/cube/pull/14303) - 2026-12-21 (agent_docs_work)
-- Why now: They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it. Evidence: 4 agent-related PRs/issues in 30 days (agent_docs_work, agent_interface_shipped).
+- Also: [docs: Allow all checkbox for MCP connector tools](https://github.com/cube-js/cube/pull/14407) - 2026-12-23 (agent_interface_shipped)
+- Also: [docs: AI through MCP and the Chat API without the AI chat in Cube](https://github.com/cube-js/cube/pull/14453) - 2026-12-23 (agent_interface_shipped)
+- Also: [docs: what the warning on a dashboard's agent picker means](https://github.com/cube-js/cube/pull/14472) - 2026-12-23 (agent_docs_work)
+- Also: [docs: CSV export of AI requests](https://github.com/cube-js/cube/pull/14466) - 2026-12-23 (agent_docs_work)
+- Why now: They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it. Evidence: 6 agent-related PRs/issues in 30 days (agent_docs_work, agent_interface_shipped).
 - Opener: Saw cube-js/cube just merged "docs: GitHub in the MCP connector directory" (2026-12-22). Curious: once it's live, how will you know if Claude Code or Cursor actually complete tasks with it?
 - Channel: Email (GitHub commit email / domain pattern) + X
 
-## 10. Mason Daugherty - Engineer @ LangChain (score 144.5)
-- Signal: [fix(code): review resolved MCP tool calls in Auto mode](https://github.com/langchain-ai/deepagents/pull/8758) - 2026-12-21 (agent_interface_shipped)
-- Also: [fix(code): keep conversation state out of the MCP tool middleware's trace span](https://github.com/langchain-ai/deepagents/pull/8666) - 2026-12-21 (agent_interface_shipped)
-- Also: [test(code): give the MCP startup deadline tests time to reach the server](https://github.com/langchain-ai/deepagents/pull/8736) - 2026-12-21 (agent_interface_shipped)
-- Also: [[deepagents]: Browser use: worked example of Playwright MCP on a remote CDP browser](https://github.com/langchain-ai/docs/issues/8836) - 2026-12-15 (mcp_in_production_issues)
-- Also: [Incompatibility in dependencies between mcp >= 2.3 and pydantic <=2.10](https://github.com/langchain-ai/langchain/issues/42488) - 2026-12-15 (mcp_in_production_issues)
-- Why now: They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it. Evidence: 8 agent-related PRs/issues in 30 days (agent_failure_reported, agent_interface_shipped, mcp_in_production_issues).
-- Opener: Saw langchain-ai/deepagents just merged "fix(code): review resolved MCP tool calls in Auto mode" (2026-12-21). Curious: once it's live, how will you know if Claude Code or Cursor actually complete tasks with it?
-- Channel: Email (GitHub commit email / domain pattern) + X
-
-## 11. João Moura - Founder / exec @ crewAI (score 122.4)
-- Signal: [feat(mcp): replace the mcp sdk with crewai's own client](https://github.com/crewAIInc/crewAI/pull/11059) - 2026-12-20 (agent_interface_shipped)
-- Also: [[BUG] A2AServerConfig.auth is documented as defaulting to SimpleTokenAuth, but no auth is applied](https://github.com/crewAIInc/crewAI/issues/11226) - 2026-12-22 (agent_failure_reported)
-- Also: [[BUG] OpenAI structured streaming silently drops tool calls in both synchronous and asynchronous completions](https://github.com/crewAIInc/crewAI/issues/10920) - 2026-12-18 (agent_failure_reported)
-- Also: [[BUG] Non-streaming OpenAI Responses calls silently return empty text and update conversation state when status is failed](https://github.com/crewAIInc/crewAI/issues/10907) - 2026-12-18 (agent_failure_reported)
-- Also: [[BUG] MCP tool calls fail when an argument has format date-time, date, uri or uuid](https://github.com/crewAIInc/crewAI/issues/11102) - 2026-12-20 (mcp_in_production_issues)
+## 10. Lotte Verheyden - Engineer (inferred from repo activity) @ Langfuse (score 147.8)
+- Signal: [docs(gateway): place regional host comments inline in MCP Gateway JSON snippets](https://github.com/langfuse/langfuse-docs/pull/4964) - 2026-12-22 (agent_interface_shipped)
+- Also: [docs(gateway): list MCP Gateway and Analytics in the llms.txt index](https://github.com/langfuse/langfuse-docs/pull/4981) - 2026-12-22 (agent_interface_shipped)
+- Also: [Docs MCP endpoint (langfuse.com/api/mcp) missing tool titles, annotations, and strict input schemas](https://github.com/langfuse/langfuse/issues/22943) - 2026-12-24 (mcp_in_production_issues)
+- Also: [AI Gateway MCP policies: typing a word can still allow whole servers (4.103.0)](https://github.com/langfuse/langfuse/issues/22830) - 2026-12-22 (mcp_in_production_issues)
+- Also: [bug(sdk-js): LangfuseVercelAiSdkIntegration drops experimental_decide and experimental_extract telemetry](https://github.com/langfuse/langfuse/issues/21837) - 2026-12-09 (agent_failure_reported)
 - Why now: They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it. Evidence: 7 agent-related PRs/issues in 30 days (agent_failure_reported, agent_interface_shipped, mcp_in_production_issues).
-- Opener: Saw crewAIInc/crewAI just merged "feat(mcp): replace the mcp sdk with crewai's own client" (2026-12-20). Curious: once it's live, how will you know if Claude Code or Cursor actually complete tasks with it?
+- Opener: Saw langfuse/langfuse-docs just merged "docs(gateway): place regional host comments inline in MCP Gateway JSON snippets" (2026-12-22). Curious: once it's live, how will you know if Claude Code or Cursor actually complete tasks with it?
 - Channel: Email (GitHub commit email / domain pattern) + X
 
-## 12. Ali Tarık Şahin - Developer Experience @ Upstash (score 105.3)
-- Signal: [MCP Box 0.3.0 — Update servers from the project folder, manage settings from the CLI and share tool docs](https://github.com/upstash/mcp-box/pull/8) - 2026-12-22 (agent_interface_shipped)
-- Also: [CTX7-4822: Give MCP task clients a first code index sooner](https://github.com/upstash/context7/pull/4325) - 2026-12-22 (agent_interface_shipped)
-- Also: [Deploy local MCP servers with a guided CLI, dashboard and tool docs](https://github.com/upstash/mcp-box/pull/6) - 2026-12-21 (agent_interface_shipped)
-- Also: [[Bug] Remote MCP tools/list response stalls at ~16 KB when experimental tools are enabled](https://github.com/upstash/context7/issues/4294) - 2026-12-20 (mcp_in_production_issues)
-- Also: [Context7 MCP v4.9.15 is listed on mcpget, install verified](https://github.com/upstash/context7/issues/4271) - 2026-12-18 (mcp_in_production_issues)
-- Why now: They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it. Evidence: 6 agent-related PRs/issues in 30 days (agent_interface_shipped, mcp_in_production_issues).
-- Opener: Saw upstash/mcp-box just merged "MCP Box 0.3.0 — Update servers from the project folder, manage settings from the CLI and s" (2026-12-22). Curious: once it's live, how will you know if Claude Code or Cursor actually complete tasks with it?
-- Channel: Email + LinkedIn search
-
-## 13. Rafael Audibert - Product @ PostHog (score 98.8)
-- Signal: [docs(mcp): add Cloudflare and Okta hints for enterprise auth](https://github.com/PostHog/posthog.com/pull/23931) - 2026-12-21 (agent_interface_shipped)
-- Also: [Add Fidaryn Code to the supported code editors on the MCP docs page](https://github.com/PostHog/posthog/issues/150472) - 2026-12-17 (mcp_in_production_issues)
-- Also: [Merge gate: deny when the hook throws, so a crash fails closed](https://github.com/PostHog/hedge/issues/788) - 2026-12-14 (agent_failure_reported)
-- Also: [PostHog MCP not available in local sessions: `"placement": "server"` in `mcp.json`](https://github.com/PostHog/ai-plugin/issues/353) - 2026-12-21 (mcp_in_production_issues)
-- Also: [Feature request: mcp analytics - link to a single session](https://github.com/PostHog/posthog/issues/150485) - 2026-12-18 (mcp_in_production_issues)
-- Why now: They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it. Evidence: 5 agent-related PRs/issues in 30 days (agent_failure_reported, agent_interface_shipped, mcp_in_production_issues).
-- Opener: Saw PostHog/posthog.com just merged "docs(mcp): add Cloudflare and Okta hints for enterprise auth" (2026-12-21). Curious: once it's live, how will you know if Claude Code or Cursor actually complete tasks with it?
+## 11. Carson Sievert - Senior / staff engineer @ Posit, PBC (score 140.8)
+- Signal: [docs(mcp): rewrite the MCP article around the basics and a complete MCP Console app](https://github.com/posit-dev/chatlas/pull/548) - 2026-12-22 (agent_interface_shipped)
+- Also: [feat: let OpenAI and Anthropic use remote MCP servers with tool_mcp_connector()](https://github.com/posit-dev/chatlas/pull/561) - 2026-12-22 (agent_interface_shipped)
+- Also: [Posit Assistant on Windows: Codex Agent fails on first message because Codex CLI 0.179.0 rejects `tools.view_image`](https://github.com/posit-dev/assistant-feedback/issues/167) - 2026-12-21 (agent_failure_reported)
+- Also: [fix(mcp): register all of a server's tools, not just the first page](https://github.com/posit-dev/chatlas/pull/550) - 2026-12-22 (agent_interface_shipped)
+- Also: [Codex Agent fails on first message in Posit Assistant in RStudio on Windows: Codex 0.179.0 rejects `tools.view_image`](https://github.com/posit-dev/assistant-feedback/issues/166) - 2026-12-21 (agent_failure_reported)
+- Why now: They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it. Evidence: 9 agent-related PRs/issues in 30 days (agent_failure_reported, agent_interface_shipped, mcp_in_production_issues).
+- Opener: Saw posit-dev/chatlas just merged "docs(mcp): rewrite the MCP article around the basics and a complete MCP Console app" (2026-12-22). Curious: once it's live, how will you know if Claude Code or Cursor actually complete tasks with it?
 - Channel: Email (GitHub commit email / domain pattern) + X
 
-## 14. Alex Soffronow Pagonidis - Engineer (inferred from repo activity) @ ClickHouse (score 97.1)
-- Signal: [Onboarding: suggest MCP servers that fit the work](https://github.com/ClickHouse/nerve/pull/932) - 2026-12-22 (agent_interface_shipped)
-- Also: [The MCP reference states the tools/list schema size](https://github.com/ClickHouse/loom/pull/5865) - 2026-12-22 (agent_interface_shipped)
-- Also: [Continue an Antigravity turn when an MCP server does not load](https://github.com/ClickHouse/nerve/pull/933) - 2026-12-22 (agent_interface_shipped)
-- Also: [Expose Postgres JWT providers and MCP access in the CLI (#1635)](https://github.com/ClickHouse/clickhousectl/issues/1639) - 2026-12-21 (mcp_in_production_issues)
-- Also: [Serve an MCP Server Card at /mcp/server-card for pre-connection discovery](https://github.com/ClickHouse/loom/issues/4368) - 2026-12-16 (mcp_in_production_issues)
-- Why now: They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it. Evidence: 6 agent-related PRs/issues in 30 days (agent_interface_shipped, mcp_in_production_issues).
-- Opener: Saw ClickHouse/nerve just merged "Onboarding: suggest MCP servers that fit the work" (2026-12-22). Curious: once it's live, how will you know if Claude Code or Cursor actually complete tasks with it?
-- Channel: Email + LinkedIn search
+## 12. João Moura - Founder / exec @ crewAI (score 132.6)
+- Signal: [fix(checkpoint): keep keys of tools and MCP servers out of checkpoints](https://github.com/crewAIInc/crewAI/pull/11369) - 2026-12-24 (agent_interface_shipped)
+- Also: [perf(mcp): list an agent's mcp servers at once instead of one by one](https://github.com/crewAIInc/crewAI/pull/11280) - 2026-12-22 (agent_interface_shipped)
+- Also: [[BUG] A2AServerConfig.auth is documented as defaulting to SimpleTokenAuth, but no auth is applied](https://github.com/crewAIInc/crewAI/issues/11226) - 2026-12-22 (agent_failure_reported)
+- Also: [[FEATURE] Docs example: connect CrewAI to hosted Streamable HTTP MCP servers (Magic Hour)](https://github.com/crewAIInc/crewAI/issues/10877) - 2026-12-18 (mcp_in_production_issues)
+- Also: [[BUG] OpenAI structured streaming silently drops tool calls in both synchronous and asynchronous completions](https://github.com/crewAIInc/crewAI/issues/10920) - 2026-12-18 (agent_failure_reported)
+- Why now: They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it. Evidence: 8 agent-related PRs/issues in 30 days (agent_failure_reported, agent_interface_shipped, mcp_in_production_issues).
+- Opener: Saw crewAIInc/crewAI just merged "fix(checkpoint): keep keys of tools and MCP servers out of checkpoints" (2026-12-24). Curious: once it's live, how will you know if Claude Code or Cursor actually complete tasks with it?
+- Channel: Email (GitHub commit email / domain pattern) + X
 
-## 15. Heston Hoffman - Engineer (inferred from repo activity) @ Datadog, Inc. (score 93.8)
-- Signal: [[DOCS-16702] Update Access Control for MCP](https://github.com/DataDog/documentation/pull/43147) - 2026-12-17 (agent_interface_shipped)
+## 13. Matt Rossman - Engineer (inferred from repo activity) @ Supabase (score 109.1)
+- Signal: [feat(framework): trace MCP messages in Braintrust evals](https://github.com/supabase/evals/pull/619) - 2026-12-16 (agent_interface_shipped)
+- Also: [SQL editor and CLI: columns with the same name are merged, giving wrong rows](https://github.com/supabase/supabase/issues/55811) - 2026-12-23 (agent_failure_reported)
+- Also: [Agents change the connected project when the app belongs to another one](https://github.com/supabase/mcp/issues/790) - 2026-12-23 (agent_failure_reported)
+- Also: [chore: require a structured form for community MCP issues](https://github.com/supabase/mcp/pull/736) - 2026-12-16 (agent_interface_shipped)
+- Also: [bug(mcp-ui): unreadable issue rows from version skew display 'No issues found' and report 0 issues on reload](https://github.com/supabase/mcp/issues/762) - 2026-12-21 (mcp_in_production_issues)
+- Why now: They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it. Evidence: 7 agent-related PRs/issues in 30 days (agent_failure_reported, agent_interface_shipped, mcp_in_production_issues).
+- Opener: Saw supabase/evals just merged "feat(framework): trace MCP messages in Braintrust evals" (2026-12-16). Curious: once it's live, how will you know if Claude Code or Cursor actually complete tasks with it?
+- Channel: Email (GitHub commit email / domain pattern) + X
+
+## 14. Thomas Lebeau - Engineer (inferred from repo activity) @ Datadog, Inc. (score 105.0)
+- Signal: [chore(repo): Share agent skills through .agents/skills](https://github.com/DataDog/browser-sdk/pull/5482) - 2026-12-22 (agent_interface_shipped)
+- Also: [Add Xcode MCP](https://github.com/DataDog/dd-sdk-kotlin-multiplatform/pull/390) - 2026-12-23 (agent_interface_shipped)
 - Also: [Add get_change_stories to MCP Server core tools](https://github.com/DataDog/documentation/pull/43276) - 2026-12-21 (agent_interface_shipped)
-- Also: [Give AI agents the MCP Server endpoint near the top of the MCP pages](https://github.com/DataDog/documentation/pull/43214) - 2026-12-18 (agent_interface_shipped)
 - Also: [Request: add pyxcp 0.31.1/0.31.2 and zotero-mcp-server 0.18.1 (compromised releases, Dec 2026)](https://github.com/DataDog/malicious-software-packages-dataset/issues/777) - 2026-12-15 (mcp_in_production_issues)
 - Also: [Traces(otlp): reconsider the deprecated apm_config.disable_rare_sampler](https://github.com/DataDog/saluki/issues/3630) - 2026-12-02 (agent_failure_reported)
 - Why now: They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it. Evidence: 7 agent-related PRs/issues in 30 days (agent_failure_reported, agent_interface_shipped, mcp_in_production_issues).
-- Opener: Saw DataDog/documentation just merged "[DOCS-16702] Update Access Control for MCP" (2026-12-17). Curious: once it's live, how will you know if Claude Code or Cursor actually complete tasks with it?
+- Opener: Saw DataDog/browser-sdk just opened "chore(repo): Share agent skills through .agents/skills" (2026-12-22). Curious: once it's live, how will you know if Claude Code or Cursor actually complete tasks with it?
+- Channel: Email + LinkedIn search
+
+## 15. hugocasa - Engineer (inferred from repo activity) @ Windmill Labs, Inc (score 97.1)
+- Signal: [feat: limit the role MCP setting to Windmill MCP](https://github.com/windmill-labs/windmill/pull/13389) - 2026-12-22 (agent_interface_shipped)
+- Also: [feat: run the user's drafts in AI chat and MCP flow tests](https://github.com/windmill-labs/windmill/pull/13409) - 2026-12-23 (agent_interface_shipped)
+- Also: [fix: require aud on external MCP tokens when an audience is set](https://github.com/windmill-labs/windmill/pull/13361) - 2026-12-21 (agent_interface_shipped)
+- Also: [AI agent steps should pass MCP tool image results to the model as images, not base64](https://github.com/windmill-labs/windmill/issues/12811) - 2026-12-02 (mcp_in_production_issues)
+- Also: [MCP Client call returns truncated tool results](https://github.com/windmill-labs/windmill/issues/12626) - 2026-11-24 (mcp_in_production_issues)
+- Why now: They just put engineering time into an agent-facing surface, but nothing in the repo shows they measure whether agents actually succeed with it. Evidence: 5 agent-related PRs/issues in 30 days (agent_interface_shipped, mcp_in_production_issues).
+- Opener: Saw windmill-labs/windmill just merged "feat: limit the role MCP setting to Windmill MCP" (2026-12-22). Curious: once it's live, how will you know if Claude Code or Cursor actually complete tasks with it?
 - Channel: Email + LinkedIn search
 
