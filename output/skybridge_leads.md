@@ -1,4 +1,4 @@
-# Skybridge GitHub leads (2026-12-24)
+# Skybridge GitHub leads (2026-12-25)
 
 | # | Score | Name | Role | Company | Signal | Date | Why now |
 |---|---|---|---|---|---|---|---|
